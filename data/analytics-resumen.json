@@ -1,12 +1,8 @@
 {
-  "actualizado": "2026-11-29T10:16:38.789Z",
-  "visitas24h": 32,
-  "paginasVistas24h": 32,
+  "actualizado": "2026-11-29T18:47:32.557Z",
+  "visitas24h": 175,
+  "paginasVistas24h": 176,
   "topPaginas": [
-    {
-      "ruta": "/boletin-oficial/",
-      "vistas": 13
-    },
     {
       "ruta": "/",
       "vistas": 13
@@ -16,11 +12,15 @@
       "vistas": 13
     },
     {
+      "ruta": "/boletin-oficial/",
+      "vistas": 11
+    },
+    {
       "ruta": "/agenda/",
       "vistas": 8
     },
     {
-      "ruta": "/noticias/",
+      "ruta": "/guia-util/farmacias/calendario/",
       "vistas": 4
     }
   ]

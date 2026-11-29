@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-28T21:09:47.854Z",
-  "visitas24h": 4,
-  "paginasVistas24h": 4,
+  "actualizado": "2026-11-29T02:01:17.543Z",
+  "visitas24h": 33,
+  "paginasVistas24h": 33,
   "topPaginas": [
     {
       "ruta": "/",
@@ -13,7 +13,7 @@
     },
     {
       "ruta": "/planes/",
-      "vistas": 11
+      "vistas": 12
     },
     {
       "ruta": "/agenda/",

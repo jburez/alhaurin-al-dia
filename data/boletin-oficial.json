@@ -936,6 +936,18 @@
     "detectado_en": "2026-11-25T19:12:44.095615+01:00"
   },
   {
+    "id": "sede-Procedimiento Genérico-bandohorariobaresnavidades2026",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "10248/2025",
+    "resumen": "Bando horario bares navidades 2026",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/b86ee5d6-6fa5-47e9-9487-552e14013ef8",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Procedimiento Genérico",
+    "detectado_en": "2026-11-30T21:31:53.645095+01:00"
+  },
+  {
     "id": "sede-Padrón Municipal de Habitantes-anunciodecretoinicioprocedbajaoficiopadr",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1078,6 +1090,18 @@
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Elecciones",
     "detectado_en": "2026-10-12T18:33:22.629251+02:00"
+  },
+  {
+    "id": "sede-Elaboración y Aprobación del Presupuesto-anuncioenbopaprobacióninicialdelpresupue",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "24433/2026",
+    "resumen": "Anuncio en BOP aprobación inicial del presupuesto de 2027",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/48687d53-1d2a-47f2-978e-8f1efd64c709",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Elaboración y Aprobación del Presupuesto",
+    "detectado_en": "2026-11-30T21:31:53.645064+01:00"
   },
   {
     "id": "sede-Disposiciones Normativas-consultapublicapreviadelproyectodeordena",

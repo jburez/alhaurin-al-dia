@@ -1792,6 +1792,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=XS2MDbBh2bg"
   },
+  "guid:atv-alhaurin-youtube:yt:video:XsKvve69at0": {
+    "ai_attempts": 0,
+    "content_hash": "ce512d9303720a80ccbb17367802b3e03fa0950b",
+    "date_modified": null,
+    "date_published": "2026-12-01T14:19:55+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del martes 1 de diciembre de 2026 en el Informativo de ATV. 1. PRESUPUESTOS 2027 El equipo de gobierno valora positivamente la aprobación del presupuesto municipal de 2027, que asciende a casi 46 millones de euros e incluye la congelación de impuestos, nuevas inversiones, creación de empleo y fondos para proyectos estratégicos. 2.\n\nCODENAF Y ECILIMP CODENAF y ECILIMP ultiman la segunda edición del curso de atención a personas en situación de dependencia para mujeres inmigrantes. 3. EL PP VALORA LAS ELECCIONES El PP de Alhaurín el Grande ha valorado los resultados de las elecciones generales del 29 de noviembre en una rueda de prensa en la que ha comparecido Toñi Ledesma, presidenta local de la formación. 4.\n\nACTIVIDADES RESTAURACIÓN WWF WWF ha llevado a cabo recientemente dos actividades enmarcadas en el programa de restauración forestal de la Cañada de la Dehesilla. Una ha consistido en una recogida de bellotas y otra en la siembra y cuidado de las plantas por parte de jóvenes. 5.",
+      "descripcion": "1. PRESUPUESTOS 2027 El equipo de gobierno valora positivamente la aprobación del presupuesto municipal de 2027, que asciende a casi 46 millones de euros e incluye la congelación de impuestos, nuevas inversiones, creación de.",
+      "seo_keywords": [],
+      "titulo": "Presupuestos 2027 el equipo de gobierno valora positivamente la aprobación"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-xskvve69at0-65803008",
+    "last_ai_attempt": null,
+    "pagina": "noticias/presupuestos-2027-el-equipo-de-gobierno-valora-positivamente-la-aprobacion.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=XsKvve69at0"
+  },
   "guid:atv-alhaurin-youtube:yt:video:YAYzth0YiJQ": {
     "ai_attempts": 0,
     "content_hash": "80a8dbea188d0734b3ca67a3167e8f76a349f1f3",
@@ -1928,6 +1947,25 @@
     "pagina": "noticias/ampliado-el-plazo-el-area-de-participacion-ciudadana-amplia-el-plazo.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=_dtTmQKMBms"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:_g80fhB4tJs": {
+    "ai_attempts": 0,
+    "content_hash": "e2f39cac05a96fd3d6b9a25859c4980ed647b1cb",
+    "date_modified": null,
+    "date_published": "2026-12-01T15:00:10+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "Pleno extraordinario del mes de noviembre de 2026 del Ayuntamiento de Alhaurín el Grande.",
+      "descripcion": "Pleno extraordinario del mes de noviembre de 2026 del Ayuntamiento de Alhaurín el Grande.",
+      "seo_keywords": [],
+      "titulo": "Pleno extraordinario del mes de noviembre de 2026 del Ayuntamiento de Alhaurín el Grande"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-g80fhb4tjs-e74e3792",
+    "last_ai_attempt": null,
+    "pagina": "noticias/pleno-extraordinario-del-mes-de-noviembre-de-2026-del-ayuntamiento-de-alhaurin-el-grande.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=_g80fhB4tJs"
   },
   "guid:atv-alhaurin-youtube:yt:video:_yf6PayBXVc": {
     "ai_attempts": 4,
@@ -2918,12 +2956,12 @@
   "guid:atv-alhaurin-youtube:yt:video:vqkz46rpEDA": {
     "ai_attempts": 0,
     "content_hash": "1880d53763072a0ce6ea1387b4680248a41e8961",
-    "date_modified": null,
+    "date_modified": "2026-12-02T02:26:11.484462+00:00",
     "date_published": "2026-11-30T15:30:32+00:00",
     "editorial": {
       "categoria": "Vídeos",
-      "cuerpo": "Villa del Guadalhorce dio la bienvenida a la Navidad el pasado 22 de noviembre con una jornada organizada por el Ayuntamiento de Alhaurín el Grande, que reunió música, baile y actividades infantiles. La celebración contó también con la colaboración de la asociación Un Sí por la Vida y culminó con el encendido del alumbrado navideño, en una tarde de convivencia que tuvo una gran acogida entre los vecinos.",
-      "descripcion": "Villa del Guadalhorce dio la bienvenida a la Navidad el pasado 22 de noviembre con una jornada organizada por el Ayuntamiento de Alhaurín el Grande, que reunió música, baile y actividades infantiles. La celebración contó también.",
+      "cuerpo": "Villa del Guadalhorce dio la bienvenida a la Navidad el pasado 22 de noviembre con una jornada organizada por el Ayuntamiento de Alhaurín el Grande, que reunió música, baile y actividades infantiles. La celebración contó, también, con la colaboración de la asociación Un Sí por la Vida y culminó con el encendido del alumbrado navideño, en una tarde de convivencia que tuvo una gran acogida entre los vecinos.",
+      "descripcion": "Villa del Guadalhorce dio la bienvenida a la Navidad el pasado 22 de noviembre con una jornada organizada por el Ayuntamiento de Alhaurín el Grande, que reunió música, baile y actividades infantiles. La celebración contó.",
       "seo_keywords": [],
       "titulo": "Encendido de las luces de Navidad en Villa del Guadalhorce 2026"
     },
@@ -4368,6 +4406,44 @@
     "pagina": "noticias/alhaurin-el-grande-aprueba-un-presupuesto-municipal-historico-para-2027-de-46-millones-2.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-aprueba-un-presupuesto-municipal-historico-para-2027-de-46-millones-de-euros-contemplando-la-congelacion-de-tasas-e-impuestos-por-segundo-ano-consecutivo/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225254": {
+    "ai_attempts": 0,
+    "content_hash": "e56abf9c63f77b791cc1e55c6ef0dbbdac42ad18",
+    "date_modified": null,
+    "date_published": "2026-12-01T10:54:21+00:00",
+    "editorial": {
+      "categoria": "Fiestas y Tradiciones",
+      "cuerpo": "El Ayuntamiento de Alhaurín el Grande, mediante Bando de Alcaldía, establece medidas especiales para los establecimientos hosteleros con motivo de las fiestas navideñas de 2026. Entre ellas, se amplían los.",
+      "descripcion": "El Ayuntamiento de Alhaurín el Grande, mediante Bando de Alcaldía, establece medidas especiales para los establecimientos hosteleros con motivo de las fiestas navideñas de 2026. Entre ellas, se amplían los.",
+      "seo_keywords": [],
+      "titulo": "Bando de Alcaldía"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22525-56daac8b",
+    "last_ai_attempt": null,
+    "pagina": "noticias/bando-de-alcaldia.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/bando-de-alcaldia-navidad-2026/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225261": {
+    "ai_attempts": 0,
+    "content_hash": "7390d07b554cb179ed7ca522cc89f6fa5425d66a",
+    "date_modified": null,
+    "date_published": "2026-11-26T13:27:55+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "La iniciativa permitirá a los clientes de los establecimientos participantes optar al sorteo de un viaje a Disneyland París para cuatro personas o un premio de 3.000 euros, a través.",
+      "descripcion": "La iniciativa permitirá a los clientes de los establecimientos participantes optar al sorteo de un viaje a Disneyland París para cuatro personas o un premio de 3.000 euros, a través.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande y Fedelhorce ponen en marcha una nueva campaña de Navidad"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22526-60a157aa",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-y-fedelhorce-ponen-en-marcha-una-nueva-campana-de-navidad.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-y-fedelhorce-ponen-en-marcha-una-nueva-campana-de-navidad-para-impulsar-las-compras-en-el-comercio-local/"
   },
   "guid:cd-alhaurino:https://web.clubdeportivoalhaurino.com/?p=1054": {
     "ai_attempts": 0,
@@ -6181,6 +6257,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.malagahoy.es/malaga/familia-alhaurin-grande-pide-ayuda_0_2007796200.html"
   },
+  "guid:malaga-hoy:https://www.malagahoy.es/malaga/imbroda-vitroplant-apuesta-familiar-ciencia-vida-futuro-plantas_0_2008599142.html": {
+    "ai_attempts": 0,
+    "content_hash": "b6b1cfa765bc612052284dab5f64b6c68bf7f3eb",
+    "date_modified": null,
+    "date_published": "2026-11-29T05:28:43+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "Desde Coín, en pleno Valle del Guadalhorce, las hermanas Elizabeth y Beatriz Imbroda están al frente de este proyecto.",
+      "descripcion": "Desde Coín, en pleno Valle del Guadalhorce, las hermanas Elizabeth y Beatriz Imbroda están al frente de este proyecto.",
+      "seo_keywords": [],
+      "titulo": "Imbroda Vitroplant, una apuesta familiar por la ciencia que inyecta futuro al campo"
+    },
+    "ia_exitosa": false,
+    "id": "guid-malaga-hoy-https-www-malagahoy-es-malaga-imbroda-vitroplant-apues-8e3ab9d7",
+    "last_ai_attempt": null,
+    "pagina": "noticias/imbroda-vitroplant-una-apuesta-familiar-por-la-ciencia-que-inyecta-futuro-al-campo.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.malagahoy.es/malaga/imbroda-vitroplant-apuesta-familiar-ciencia-vida-futuro-plantas_0_2008599142.html"
+  },
   "guid:malaga-hoy:https://www.malagahoy.es/malaga/incendio-calcina-nave-alhaurin-grande-viviendas_0_2007830817.html": {
     "ai_attempts": 0,
     "content_hash": "e5bc3ef5d88484c4271af1774f8754affc01551d",
@@ -6857,6 +6952,44 @@
     "pagina": "noticias/marcha-en-alhaurin-el-grande-por-la-eliminacion-de-la-violencia-de-genero-con-el-recuerdo.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://revistalugardeencuentro.com/2026/11/25/marcha-en-alhaurin-el-grande-por-la-eliminacion-de-la-violencia-de-genero/"
+  },
+  "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/2026/12/01/campana-navidena-en-alhaurin-el-grande-sorteos-y-apoyo-al-comercio-local": {
+    "ai_attempts": 0,
+    "content_hash": "6f3f7cee16f3b58cff066379414181d02b552ba0",
+    "date_modified": null,
+    "date_published": "2026-12-01T19:09:40+00:00",
+    "editorial": {
+      "categoria": "Comercio y Empresa",
+      "cuerpo": "Tiempo de lectura aprox: 1 minutos, 7 segundosLos clientes de los comercios participantes podrán participar en un sorteo de un viaje a Disneyland París para cuatro personas o un premio de 3.000 euros mediante la aplicación móvil FedelApp El Ayuntamiento de Alhaurín el Grande, en colaboración con Fedelhorce, ha lanzado una nueva campaña navideña con La entrada Campaña navideña en Alhaurín el Grande: sorteos y apoyo.",
+      "descripcion": "Tiempo de lectura aprox: 1 minutos, 7 segundosLos clientes de los comercios participantes podrán participar en un sorteo de un viaje a Disneyland París para cuatro personas o un premio de 3.000 euros mediante la aplicación móvil.",
+      "seo_keywords": [],
+      "titulo": "Campaña navideña en Alhaurín el Grande: sorteos y apoyo al comercio local"
+    },
+    "ia_exitosa": false,
+    "id": "guid-revista-lugar-de-encuentro-https-revistalugardeencuentro-com-2026-887f97ab",
+    "last_ai_attempt": null,
+    "pagina": "noticias/campana-navidena-en-alhaurin-el-grande-sorteos-y-apoyo-al-comercio-local.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://revistalugardeencuentro.com/2026/12/01/campana-navidena-en-alhaurin-el-grande-sorteos-y-apoyo-al-comercio-local/"
+  },
+  "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/2026/12/01/medidas-especiales-para-hosteleria-en-alhaurin-el-grande-2026": {
+    "ai_attempts": 0,
+    "content_hash": "54d7e09a7b369cf69ca67e4f6a50cf7d42261b12",
+    "date_modified": null,
+    "date_published": "2026-12-01T19:10:17+00:00",
+    "editorial": {
+      "categoria": "Comercio y Empresa",
+      "cuerpo": "Tiempo de lectura aprox: 1 minutos, 3 segundosEl Ayuntamiento de Alhaurín el Grande ha emitido un Bando de Alcaldía que establece medidas especiales para los establecimientos hosteleros con motivo de las fiestas navideñas de 2026.\n\nEntre estas medidas, se incluye la ampliación de los horarios de cierre en determinadas noches de diciembre. Además, se permitirá La entrada Medidas especiales para hostelería en la navidad de Alhaurín el Grande 2026 se publicó primero en Revista Lugar de Encuentro.",
+      "descripcion": "Tiempo de lectura aprox: 1 minutos, 3 segundosEl Ayuntamiento de Alhaurín el Grande ha emitido un Bando de Alcaldía que establece medidas especiales para los establecimientos hosteleros con motivo de las fiestas navideñas de.",
+      "seo_keywords": [],
+      "titulo": "Medidas especiales para hostelería en la navidad de Alhaurín el Grande 2026"
+    },
+    "ia_exitosa": false,
+    "id": "guid-revista-lugar-de-encuentro-https-revistalugardeencuentro-com-2026-5a8d618b",
+    "last_ai_attempt": null,
+    "pagina": "noticias/medidas-especiales-para-hosteleria-en-la-navidad-de-alhaurin-el-grande-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://revistalugardeencuentro.com/2026/12/01/medidas-especiales-para-hosteleria-en-alhaurin-el-grande-2026/"
   },
   "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/?p=207461": {
     "ai_attempts": 0,

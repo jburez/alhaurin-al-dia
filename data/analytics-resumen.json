@@ -1,16 +1,8 @@
 {
-  "actualizado": "2026-12-01T11:21:25.955Z",
-  "visitas24h": 305,
-  "paginasVistas24h": 305,
+  "actualizado": "2026-12-02T09:13:44.323Z",
+  "visitas24h": 2,
+  "paginasVistas24h": 2,
   "topPaginas": [
-    {
-      "ruta": "/boletin-oficial/",
-      "vistas": 13
-    },
-    {
-      "ruta": "/",
-      "vistas": 12
-    },
     {
       "ruta": "/planes/",
       "vistas": 10
@@ -20,8 +12,16 @@
       "vistas": 7
     },
     {
-      "ruta": "/agenda/",
+      "ruta": "/",
       "vistas": 5
+    },
+    {
+      "ruta": "/noticias/el-ayuntamiento-de-alhaurin-el-grande-lanza-ayudas-para-bares-y-restaurantes-que-apuesten",
+      "vistas": 3
+    },
+    {
+      "ruta": "/noticias/xliii-noche-flamenca-en-alhaurin-el-grande-reune-a-430-aficionados-en-una-velada-unica",
+      "vistas": 3
     }
   ]
 }

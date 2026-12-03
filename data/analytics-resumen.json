@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-12-02T09:13:44.323Z",
-  "visitas24h": 2,
-  "paginasVistas24h": 2,
+  "actualizado": "2026-12-03T11:35:48.553Z",
+  "visitas24h": 8,
+  "paginasVistas24h": 16,
   "topPaginas": [
     {
       "ruta": "/planes/",
-      "vistas": 10
+      "vistas": 13
     },
     {
       "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 7
+      "vistas": 9
     },
     {
       "ruta": "/",
@@ -20,7 +20,7 @@
       "vistas": 3
     },
     {
-      "ruta": "/noticias/xliii-noche-flamenca-en-alhaurin-el-grande-reune-a-430-aficionados-en-una-velada-unica",
+      "ruta": "/boletin-oficial/",
       "vistas": 3
     }
   ]

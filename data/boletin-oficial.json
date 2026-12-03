@@ -732,6 +732,18 @@
     "detectado_en": "2026-10-11T15:49:58.506740+02:00"
   },
   {
+    "id": "sede-Selecciones de Personal y Provisiones de Puestos-bopmaanunciodefinitivoadmitidosexcluidos",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "10475/2024",
+    "resumen": "BOPMA Anuncio definitivo admitidos/ excluidos y fecha fase oposición NN.TT especialidad Informática",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/2c8d7e11-1e0d-4e78-9d64-3c6242e6076d",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Selecciones de Personal y Provisiones de Puestos",
+    "detectado_en": "2026-12-03T10:28:50.257054+01:00"
+  },
+  {
     "id": "sede-Propuesta de Gasto-certificado20260593certifpto3jgl23102026",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1354,6 +1366,18 @@
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Convocatoria de La Junta de Gobierno Local",
     "detectado_en": "2026-10-14T14:41:55.838116+02:00"
+  },
+  {
+    "id": "sede-Convocatoria de La Junta de Gobierno Local-decreto20267071decretoconvocatoriajgl041",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "JGL/2026/40",
+    "resumen": "DECRETO 2026-7071 [DECRETO CONVOCATORIA JGL 04-12-2026]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/cf472bec-7be2-4890-b184-deeb94b81b3e",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de La Junta de Gobierno Local",
+    "detectado_en": "2026-12-03T10:28:50.257089+01:00"
   },
   {
     "id": "sede-Convocatoria de El Pleno-actanº132026deplenoordinario30092026dili",

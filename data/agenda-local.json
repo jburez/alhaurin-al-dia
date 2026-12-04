@@ -1,6 +1,7 @@
 {
-  "actualizado": "2026-12-04T07:23:19.568Z",
-  "resumen": "Agenda local de Alhaurín el Grande. 192 eventos próximos.",
+  "actualizado": "2026-12-04T09:08:11.953364+01:00",
+  "resumen": "Agenda local de Alhaurín el Grande. 195 eventos próximos.",
+  "ical_url": "",
   "eventos": [
     {
       "id": "alhaurinhoy-13900",
@@ -1233,6 +1234,22 @@
       "fuente": "alhaurinhoy"
     },
     {
+      "id": "alhaurinhoy-9797",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "30° Aniversario Zeppelin Bar🥂 🎶 DABUTEN 🎶",
+      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
+      "lugar": "",
+      "inicio": "2026-11-23T18:00:00.000Z",
+      "fin": null,
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-dabueten-%f0%9f%8e%b6/",
+      "activo": true,
+      "fuente": "alhaurinhoy",
+      "gestionado": true
+    },
+    {
       "id": "alhaurinhoy-9489",
       "tipo": "Cultos y procesiones",
       "icono": "⛪",
@@ -1818,6 +1835,22 @@
       "fuente": "alhaurinhoy"
     },
     {
+      "id": "alhaurinhoy-9794",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
+      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
+      "lugar": "",
+      "inicio": "2026-11-28T17:00:00.000Z",
+      "fin": null,
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
+      "activo": true,
+      "fuente": "alhaurinhoy",
+      "gestionado": true
+    },
+    {
       "id": "alhaurinhoy-9934",
       "tipo": "Evento",
       "icono": "📅",
@@ -2118,6 +2151,21 @@
       "fuente": "alhaurinhoy"
     },
     {
+      "id": "alhaurinhoy-14267",
+      "tipo": "Evento",
+      "icono": "📅",
+      "titulo": "Pasarela de la Sonrisa ✨",
+      "descripcion": "𝗧𝗘 𝗥𝗘𝗖𝗢𝗥𝗗𝗔𝗠𝗢𝗦 𝗤𝗨𝗘 𝗛𝗢𝗬 𝗘𝗦 𝗡𝗨𝗘𝗦𝗧𝗥𝗔 𝗣𝗔𝗦𝗔𝗥𝗘𝗟𝗔 𝗗𝗘 𝗟𝗔 𝗦𝗢𝗡𝗥𝗜𝗦𝗔 🎭 Hoy a las 18:00, en el Salón de Actos de la Biblioteca Municipal. Con la colaboración especial del Ayuntamiento de Alhaurín el Grande @ayto...",
+      "lugar": "",
+      "inicio": "2026-12-03T18:00:00+02:00",
+      "fin": "",
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/pasarela-de-la-sonrisa-%e2%9c%a8/",
+      "activo": true,
+      "fuente": "alhaurinhoy"
+    },
+    {
       "id": "alhaurinhoy-14110",
       "tipo": "Evento",
       "icono": "📅",
@@ -2159,6 +2207,21 @@
       "estado": "neutral",
       "cta": "Ver en alhaurinhoy.es",
       "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84merienda-navidena%f0%9f%8e%84/",
+      "activo": true,
+      "fuente": "alhaurinhoy"
+    },
+    {
+      "id": "alhaurinhoy-14264",
+      "tipo": "Motor",
+      "icono": "🏍️",
+      "titulo": "8°Aniversario 🥂 DEJA VU 🎶🎸",
+      "descripcion": "🤘🔥 ¡MOTOBAR K2 CUMPLE 8 AÑOS Y QUEREMOS CELEBRARLO CONTIGO! Ocho años de motos, música, carretera, amigos y muchísimos momentos compartidos. ¡Y esto hay que celebrarlo como se merece! 🎸 Este vierne...",
+      "lugar": "",
+      "inicio": "2026-12-04T20:00:00+02:00",
+      "fin": "",
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/8aniversario-%f0%9f%a5%82-deja-vu-%f0%9f%8e%b6%f0%9f%8e%b8/",
       "activo": true,
       "fuente": "alhaurinhoy"
     },
@@ -2354,6 +2417,21 @@
       "estado": "neutral",
       "cta": "Ver en alhaurinhoy.es",
       "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84taller-%f0%9f%8d%95-cine-pizza-palomitas%f0%9f%8e%84/",
+      "activo": true,
+      "fuente": "alhaurinhoy"
+    },
+    {
+      "id": "alhaurinhoy-14261",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "La Pastoral Del Puerto 🎶",
+      "descripcion": "🎶✨ La música y la tradición llegan a Letty & Cantos ✨🎶 El próximo 10 de diciembre a las 20:30 h tendremos el placer de disfrutar de la actuación de La Pastoral Del Puerto en Bar-Cafetería Letty & C...",
+      "lugar": "",
+      "inicio": "2026-12-10T20:30:00+02:00",
+      "fin": "",
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/la-pastoral-del-puerto-%f0%9f%8e%b6/",
       "activo": true,
       "fuente": "alhaurinhoy"
     },
@@ -2628,6 +2706,21 @@
       "fuente": "alhaurinhoy"
     },
     {
+      "id": "alhaurinhoy-14213",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "🎄Poblado 🎅🏽 Papá Noel🎄",
+      "descripcion": "¡Un mundo de magia e ilusión te espera en el Poblado Navideño! 🎄❤ ¡Prepárate para vivir la Navidad a lo grande! ❤️ Los días 19 y 20 de diciembre, el Recinto Ferial se llena de magia, ilusión y dive...",
+      "lugar": "",
+      "inicio": "2026-12-20T19:00:00+02:00",
+      "fin": "",
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84poblado-%f0%9f%8e%85%f0%9f%8f%bd-papa-noel%f0%9f%8e%84/",
+      "activo": true,
+      "fuente": "alhaurinhoy"
+    },
+    {
       "id": "alhaurinhoy-9786",
       "tipo": "Gastronomía",
       "icono": "🍽️",
@@ -2836,54 +2929,6 @@
       "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84%e2%9c%a8-bienvenida-2027-%e2%9c%a8%f0%9f%8e%84/",
       "activo": true,
       "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-12366",
-      "tipo": "Cine",
-      "icono": "🎬",
-      "titulo": "Cine de Verano 🎬 SIN INSTRUCCIONES",
-      "descripcion": "🎬 ¡ATENCIÓN! ¡Cartelera actualizada de las Noches de Cine en Alhaurín el Grande! 🍿✨ 🌙 Entrada gratuita. 🪑 Trae tu silla y disfruta del mejor cine de verano al aire libre. 🌭 Además, habrá puestos de...",
-      "lugar": "",
-      "inicio": "2026-07-21T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/cine-de-verano-%f0%9f%8e%ac-sin-instrucciones/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9794",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-28T17:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9797",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar🥂 🎶 DABUTEN 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-23T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-dabueten-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
     }
   ]
 }

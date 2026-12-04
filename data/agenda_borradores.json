@@ -769,6 +769,18 @@
       "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
     },
     {
+      "id": "alhaurinhoy-14264",
+      "estado": "pista",
+      "origen": "alhaurinhoy",
+      "titulo": "8°Aniversario DEJA VU",
+      "fecha_inicio": "2026-12-04",
+      "hora": "20:00",
+      "texto_fuente": "¡MOTOBAR K2 CUMPLE 8 AÑOS Y QUEREMOS CELEBRARLO CONTIGO! Ocho años de motos, música, carretera, amigos y muchísimos momentos compartidos. ¡Y esto hay que celebrarlo como se merece! Este vierne...",
+      "url_fuente": "https://www.alhaurinhoy.es/Eventos/8aniversario-%f0%9f%a5%82-deja-vu-%f0%9f%8e%b6%f0%9f%8e%b8/",
+      "ficha": "",
+      "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
+    },
+    {
       "id": "alhaurinhoy-10121",
       "estado": "pista",
       "origen": "alhaurinhoy",
@@ -921,6 +933,18 @@
       "hora": "20:00",
       "texto_fuente": "Jueves 10 de diciembre: Tarde de Cine, Pizza & Palomitas Casa de la Juventud (El Chorro) 18:00 h. Jóvenes de 14 a 17 años. Inscripción Concejalía de Juventud 665 98 26 18.",
       "url_fuente": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84taller-%f0%9f%8d%95-cine-pizza-palomitas%f0%9f%8e%84/",
+      "ficha": "",
+      "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
+    },
+    {
+      "id": "alhaurinhoy-14261",
+      "estado": "pista",
+      "origen": "alhaurinhoy",
+      "titulo": "La Pastoral Del Puerto",
+      "fecha_inicio": "2026-12-10",
+      "hora": "20:30",
+      "texto_fuente": "La música y la tradición llegan a Letty & Cantos El próximo 10 de diciembre a las 20:30 h tendremos el placer de disfrutar de la actuación de La Pastoral Del Puerto en Bar-Cafetería Letty & C...",
+      "url_fuente": "https://www.alhaurinhoy.es/Eventos/la-pastoral-del-puerto-%f0%9f%8e%b6/",
       "ficha": "",
       "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
     },
@@ -1174,6 +1198,18 @@
       "texto_fuente": "CONCIERTO DE NAVIDAD 2024 El próximo viernes 20 de diciembre, a las 21:00 horas en el Teatro Municipal «Antonio Gala», tendrá lugar el tradicional Concierto de Navidad a cargo de la Banda de Música...",
       "url_fuente": "https://www.alhaurinhoy.es/Eventos/concierto-de-navidad-3/",
       "ficha": "/planes/e-2834/",
+      "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
+    },
+    {
+      "id": "alhaurinhoy-14213",
+      "estado": "pista",
+      "origen": "alhaurinhoy",
+      "titulo": "Poblado Papá Noel",
+      "fecha_inicio": "2026-12-20",
+      "hora": "19:00",
+      "texto_fuente": "¡Un mundo de magia e ilusión te espera en el Poblado Navideño! ¡Prepárate para vivir la Navidad a lo grande! Los días 19 y 20 de diciembre, el Recinto Ferial se llena de magia, ilusión y dive...",
+      "url_fuente": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84poblado-%f0%9f%8e%85%f0%9f%8f%bd-papa-noel%f0%9f%8e%84/",
+      "ficha": "",
       "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
     },
     {

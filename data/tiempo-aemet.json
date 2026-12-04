@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T08:11:02+01:00",
+  "actualizado": "2026-12-04T20:14:13+01:00",
   "fuente": "AEMET",
   "fuente_prediccion": "AEMET XML (municipios)",
   "municipio": "Alhaurín el Grande",
@@ -8,7 +8,7 @@
     "icono": "☀️",
     "titulo": "Tiempo",
     "valor": "Máx. 19º",
-    "detalle": "Despejado · Máx. 19º / Mín. 8º · Lluvia 0%",
+    "detalle": "Despejado · Máx. 19º / Mín. 9º · Lluvia 0%",
     "estado": "ok",
     "fuente": "AEMET",
     "cta": "Ver AEMET",
@@ -19,11 +19,11 @@
     "dia_semana": "Viernes",
     "fecha_corta": "4/12",
     "t_max": "19",
-    "t_min": "8",
+    "t_min": "9",
     "icono": "☀️",
     "descripcion": "Despejado",
     "lluvia": "0%",
-    "viento": "SE 10 km/h",
+    "viento": "Flojo",
     "uv": "2"
   },
   "semana": [
@@ -32,11 +32,11 @@
       "dia_semana": "Viernes",
       "fecha_corta": "4/12",
       "t_max": "19",
-      "t_min": "8",
+      "t_min": "9",
       "icono": "☀️",
       "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "SE 10 km/h",
+      "viento": "Flojo",
       "uv": "2"
     },
     {
@@ -48,19 +48,19 @@
       "icono": "☁️",
       "descripcion": "Nuboso",
       "lluvia": "0%",
-      "viento": "S 10 km/h",
+      "viento": "S 5 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-06",
       "dia_semana": "Domingo",
       "fecha_corta": "6/12",
-      "t_max": "17",
+      "t_max": "18",
       "t_min": "7",
       "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia escasa",
-      "lluvia": "50%",
-      "viento": "E 5 km/h",
+      "descripcion": "Nuboso con lluvia",
+      "lluvia": "100%",
+      "viento": "C 0 km/h",
       "uv": "2"
     },
     {
@@ -68,34 +68,46 @@
       "dia_semana": "Lunes",
       "fecha_corta": "7/12",
       "t_max": "19",
-      "t_min": "7",
+      "t_min": "8",
       "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia escasa",
-      "lluvia": "55%",
-      "viento": "C 0 km/h",
+      "descripcion": "Intervalos nubosos con lluvia",
+      "lluvia": "80%",
+      "viento": "NE 5 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-08",
       "dia_semana": "Martes",
       "fecha_corta": "8/12",
-      "t_max": "20",
-      "t_min": "7",
-      "icono": "⛅",
-      "descripcion": "Intervalos nubosos",
-      "lluvia": "35%",
-      "viento": "C 0 km/h",
+      "t_max": "19",
+      "t_min": "8",
+      "icono": "🌧️",
+      "descripcion": "Intervalos nubosos con lluvia escasa",
+      "lluvia": "70%",
+      "viento": "E 10 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-09",
       "dia_semana": "Miércoles",
       "fecha_corta": "9/12",
-      "t_max": "19",
-      "t_min": "6",
+      "t_max": "18",
+      "t_min": "7",
       "icono": "⛅",
       "descripcion": "Intervalos nubosos",
-      "lluvia": "20%",
+      "lluvia": "40%",
+      "viento": "E 5 km/h",
+      "uv": ""
+    },
+    {
+      "fecha": "2026-12-10",
+      "dia_semana": "Jueves",
+      "fecha_corta": "10/12",
+      "t_max": "19",
+      "t_min": "5",
+      "icono": "☀️",
+      "descripcion": "Despejado",
+      "lluvia": "5%",
       "viento": "C 0 km/h",
       "uv": ""
     }
@@ -145,20 +157,20 @@
     "fuente": "SAIH Hidrosur (Junta de Andalucía)",
     "fuente_url": "https://www.redhidrosurmedioambiente.es/saih/informe/embalses",
     "total_capacidad_hm3": 403.1,
-    "total_embalsado_hm3": 309.8,
-    "porcentaje": "76.9%",
+    "total_embalsado_hm3": 309.4,
+    "porcentaje": "76.8%",
     "pantanos": [
       {
         "nombre": "Conde de Guadalhorce",
         "capacidad": "66.5 hm³",
         "embalsado": "37.5 hm³",
-        "porcentaje": "56.5%"
+        "porcentaje": "56.4%"
       },
       {
         "nombre": "Embalse del Guadalhorce",
         "capacidad": "125.7 hm³",
-        "embalsado": "102.6 hm³",
-        "porcentaje": "81.6%"
+        "embalsado": "102.4 hm³",
+        "porcentaje": "81.5%"
       },
       {
         "nombre": "Guadalteba",
@@ -170,7 +182,7 @@
         "nombre": "La Concepción",
         "capacidad": "57.5 hm³",
         "embalsado": "26.1 hm³",
-        "porcentaje": "45.4%"
+        "porcentaje": "45.3%"
       }
     ]
   }

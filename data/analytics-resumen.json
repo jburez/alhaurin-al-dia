@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-03T11:35:48.553Z",
-  "visitas24h": 8,
-  "paginasVistas24h": 16,
+  "actualizado": "2026-12-04T07:23:24.039Z",
+  "visitas24h": 11,
+  "paginasVistas24h": 15,
   "topPaginas": [
     {
       "ruta": "/planes/",
@@ -9,18 +9,18 @@
     },
     {
       "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 9
+      "vistas": 8
     },
     {
       "ruta": "/",
-      "vistas": 5
+      "vistas": 6
+    },
+    {
+      "ruta": "/farmacia-de-guardia/",
+      "vistas": 4
     },
     {
       "ruta": "/noticias/el-ayuntamiento-de-alhaurin-el-grande-lanza-ayudas-para-bares-y-restaurantes-que-apuesten",
-      "vistas": 3
-    },
-    {
-      "ruta": "/boletin-oficial/",
       "vistas": 3
     }
   ]

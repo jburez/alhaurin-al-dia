@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-04T16:10:35.270Z",
-  "visitas24h": 6,
-  "paginasVistas24h": 6,
+  "actualizado": "2026-12-04T23:12:37.785Z",
+  "visitas24h": 4,
+  "paginasVistas24h": 4,
   "topPaginas": [
     {
       "ruta": "/planes/",
-      "vistas": 13
+      "vistas": 8
     },
     {
       "ruta": "/guia-util/farmacias/calendario/",
@@ -13,14 +13,14 @@
     },
     {
       "ruta": "/",
-      "vistas": 5
+      "vistas": 6
     },
     {
       "ruta": "/farmacia-de-guardia/",
       "vistas": 4
     },
     {
-      "ruta": "/noticias/xliii-noche-flamenca-en-alhaurin-el-grande-reune-a-430-aficionados-en-una-velada-unica",
+      "ruta": "/noticias/actualidad-en-alhaurin-el-grande-nuevas-subvenciones-iluminacion-y-homenaje-a-diego",
       "vistas": 3
     }
   ]

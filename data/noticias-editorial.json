@@ -334,6 +334,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=4ZqfrM8AXk0"
   },
+  "guid:atv-alhaurin-youtube:yt:video:51sUgi0UZfw": {
+    "ai_attempts": 0,
+    "content_hash": "47157026ead310a3231334d5bcea9bf0b1dd8566",
+    "date_modified": null,
+    "date_published": "2026-12-04T19:36:13+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "El vigésimo séptimo Festival de bandas de música Villa de Alhaurín el Grande, organizado por la Hermandad de Nuestro Padre Jesús Nazareno, tuvo lugar en el teatro el pasado domingo 22 de noviembre, en el marco de la festividad de Santa Cecilia.\n\nLa formación invitada fue la Asociación Músico Cultural Nuestra Señora de Gracia de Moclinejo, fundada en 1991, dirigida actualmente por el alhaurino Miguel Ángel Ramírez. Y la banda de Nuestro Padre Jesús Nazareno, ejerció como anfitriona.\n\nLa banda invitaada interpretó el pasodoble \"Moclinejo\", de Carlos Rodríguez Torres; el vals \"Olas del Danubio\", de Ion Ivanovici; la selección de zarzuelas \"Las del manojo de rosas\", de Pablo Sorozábal; y el poema sinfónico \"Marcha eslava\", de Piotr Ilich Chaikovski.",
+      "descripcion": "El vigésimo séptimo Festival de bandas de música Villa de Alhaurín el Grande, organizado por la Hermandad de Nuestro Padre Jesús Nazareno, tuvo lugar en el teatro el pasado domingo 22 de noviembre, en el marco de la festividad de.",
+      "seo_keywords": [],
+      "titulo": "Concierto Santa Cecila 2026 Hermandad Ntro. Padre Jesús Nazareno XXVII Festival de Bandas"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-51sugi0uzfw-e7035fe6",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-santa-cecila-2026-hermandad-ntro-padre-jesus-nazareno-xxvii-festival-de-bandas.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=51sUgi0UZfw"
+  },
   "guid:atv-alhaurin-youtube:yt:video:5RyGzFwBiZ8": {
     "ai_attempts": 0,
     "content_hash": "9c7033e2f156e9784c36850654802d37a26f5643",
@@ -4845,6 +4864,25 @@
     "pagina": "noticias/alhaurin-el-grande-cobra-1-77-millones-en-recibos-atrasados-del-ibi-de-una-urbanizacion.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.diariosur.es/interior/alhaurin-grande-cobra-177-millones-recibos-atrasados-20261029215553-nt.html"
+  },
+  "guid:diario-sur-malaga:https://www.diariosur.es/interior/alhaurin-grande-saca-calle-legado-investigador-ayudo-20261204133521-nt.html": {
+    "ai_attempts": 0,
+    "content_hash": "e580f0612e9c512d11d736644b990b217f3ea826",
+    "date_modified": null,
+    "date_published": "2026-12-05T12:35:22+00:00",
+    "editorial": {
+      "categoria": "Obras y Servicios",
+      "cuerpo": "La localidad dedica un mural a Manuel Rodríguez de Berlanga, promueve su nombramiento como Hijo Adoptivo y estrenará unas jornadas de patrimonio.",
+      "descripcion": "La localidad dedica un mural a Manuel Rodríguez de Berlanga, promueve su nombramiento como Hijo Adoptivo y estrenará unas jornadas de patrimonio.",
+      "seo_keywords": [],
+      "titulo": "La localidad dedica un mural a Manuel Rodríguez de Berlanga, promueve su nombramiento"
+    },
+    "ia_exitosa": false,
+    "id": "guid-diario-sur-malaga-https-www-diariosur-es-interior-alhaurin-grande-707c0da0",
+    "last_ai_attempt": null,
+    "pagina": "noticias/la-localidad-dedica-un-mural-a-manuel-rodriguez-de-berlanga-promueve-su-nombramiento.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.diariosur.es/interior/alhaurin-grande-saca-calle-legado-investigador-ayudo-20261204133521-nt.html"
   },
   "guid:diario-sur-malaga:https://www.diariosur.es/interior/alhaurin-grande-saca-plazas-fijas-anuncia-seis-funcionario-20260904121655-nt.html": {
     "ai_attempts": 0,

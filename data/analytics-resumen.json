@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-06T10:52:13.043Z",
-  "visitas24h": 4,
-  "paginasVistas24h": 4,
+  "actualizado": "2026-12-06T18:57:57.497Z",
+  "visitas24h": 9,
+  "paginasVistas24h": 10,
   "topPaginas": [
     {
-      "ruta": "/guia-util/farmacias/calendario/",
+      "ruta": "/planes/",
       "vistas": 9
     },
     {
-      "ruta": "/planes/",
+      "ruta": "/guia-util/farmacias/calendario/",
       "vistas": 7
     },
     {
@@ -16,11 +16,11 @@
       "vistas": 6
     },
     {
-      "ruta": "/farmacia-de-guardia/",
-      "vistas": 4
+      "ruta": "/noticias/alhaurin-el-grande-homenajea-a-sete-fernandez-por-su-papel-en-la-victoria-del-mundial-2026",
+      "vistas": 3
     },
     {
-      "ruta": "/noticias/actualidad-en-alhaurin-el-grande-nuevas-subvenciones-iluminacion-y-homenaje-a-diego",
+      "ruta": "/guia-util/farmacias/jose-luis-quintela/",
       "vistas": 3
     }
   ]

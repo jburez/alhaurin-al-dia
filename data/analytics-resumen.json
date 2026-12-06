@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-12-06T02:35:16.131Z",
-  "visitas24h": 1,
-  "paginasVistas24h": 1,
+  "actualizado": "2026-12-06T10:52:13.043Z",
+  "visitas24h": 4,
+  "paginasVistas24h": 4,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 8
+      "vistas": 9
     },
     {
       "ruta": "/planes/",
-      "vistas": 6
+      "vistas": 7
     },
     {
       "ruta": "/",
@@ -20,7 +20,7 @@
       "vistas": 4
     },
     {
-      "ruta": "/noticias/casa-pena-recibe-reconocimiento-tras-mas-de-40-anos-en-la-hosteleria-de-alhaurin-el-grande",
+      "ruta": "/noticias/actualidad-en-alhaurin-el-grande-nuevas-subvenciones-iluminacion-y-homenaje-a-diego",
       "vistas": 3
     }
   ]

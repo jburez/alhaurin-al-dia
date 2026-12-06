@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-05T21:29:40.410Z",
-  "visitas24h": 2,
-  "paginasVistas24h": 2,
+  "actualizado": "2026-12-06T02:35:16.131Z",
+  "visitas24h": 1,
+  "paginasVistas24h": 1,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/calendario/",
@@ -9,7 +9,7 @@
     },
     {
       "ruta": "/planes/",
-      "vistas": 7
+      "vistas": 6
     },
     {
       "ruta": "/",
@@ -20,7 +20,7 @@
       "vistas": 4
     },
     {
-      "ruta": "/noticias/el-ayuntamiento-de-alhaurin-el-grande-lanza-ayudas-para-bares-y-restaurantes-que-apuesten",
+      "ruta": "/noticias/casa-pena-recibe-reconocimiento-tras-mas-de-40-anos-en-la-hosteleria-de-alhaurin-el-grande",
       "vistas": 3
     }
   ]

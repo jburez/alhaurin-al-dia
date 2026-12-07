@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T18:57:57.497Z",
+  "actualizado": "2026-12-07T00:56:35.371Z",
   "visitas24h": 9,
   "paginasVistas24h": 10,
   "topPaginas": [
@@ -8,19 +8,19 @@
       "vistas": 9
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 7
-    },
-    {
       "ruta": "/",
       "vistas": 6
+    },
+    {
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 4
     },
     {
       "ruta": "/noticias/alhaurin-el-grande-homenajea-a-sete-fernandez-por-su-papel-en-la-victoria-del-mundial-2026",
       "vistas": 3
     },
     {
-      "ruta": "/guia-util/farmacias/jose-luis-quintela/",
+      "ruta": "/noticias/el-ayuntamiento-de-alhaurin-el-grande-lanza-ayudas-para-bares-y-restaurantes-que-apuesten",
       "vistas": 3
     }
   ]

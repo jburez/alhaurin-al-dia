@@ -11,8 +11,8 @@
     "fin": "2026-12-06T23:59:00+01:00",
     "fuente": "AEMET",
     "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261206205115_AFAZ612903PRP10623.xml",
-    "estado_ciclo_vida": "actualizado",
-    "actualizado_en": "2026-12-07T00:18:07+00:00",
+    "estado_ciclo_vida": "finalizado",
+    "actualizado_en": "2026-12-07T22:55:50+00:00",
     "historial": [
       {
         "nivel": "amarillo",
@@ -31,6 +31,15 @@
         "fin": "2026-12-06T23:59:00+01:00",
         "estado_ciclo_vida": "finalizado",
         "actualizado_en": "2026-12-06T17:55:29+00:00"
+      },
+      {
+        "nivel": "naranja",
+        "titulo": "Aviso. Nivel naranja. Lluvias. Sol y Guadalhorce",
+        "descripcion": "Aviso de precipitación acumulada en una hora de nivel naranja de 21:00 06-12-2026 CET (UTC+1) a 23:59 06-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-06T21:00:00+01:00",
+        "fin": "2026-12-06T23:59:00+01:00",
+        "estado_ciclo_vida": "actualizado",
+        "actualizado_en": "2026-12-07T00:18:07+00:00"
       }
     ]
   },
@@ -46,9 +55,19 @@
     "fin": "2026-12-07T09:59:00+01:00",
     "fuente": "AEMET",
     "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261206205115_AFAZ612903PRP10709.xml",
-    "estado_ciclo_vida": "creado",
-    "actualizado_en": "2026-12-07T00:18:07+00:00",
-    "historial": []
+    "estado_ciclo_vida": "finalizado",
+    "actualizado_en": "2026-12-07T22:55:50+00:00",
+    "historial": [
+      {
+        "nivel": "amarillo",
+        "titulo": "Aviso. Nivel amarillo. Lluvias. Sol y Guadalhorce",
+        "descripcion": "Aviso de precipitación acumulada en una hora de nivel amarillo de 00:00 07-12-2026 CET (UTC+1) a 09:59 07-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-07T00:00:00+01:00",
+        "fin": "2026-12-07T09:59:00+01:00",
+        "estado_ciclo_vida": "creado",
+        "actualizado_en": "2026-12-07T00:18:07+00:00"
+      }
+    ]
   },
   {
     "id": "aemet-AFAZ612903PRP20709",
@@ -62,9 +81,19 @@
     "fin": "2026-12-07T09:59:00+01:00",
     "fuente": "AEMET",
     "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261206175550_AFAZ612903PRP20709.xml",
-    "estado_ciclo_vida": "creado",
-    "actualizado_en": "2026-12-07T00:18:07+00:00",
-    "historial": []
+    "estado_ciclo_vida": "finalizado",
+    "actualizado_en": "2026-12-07T22:55:50+00:00",
+    "historial": [
+      {
+        "nivel": "amarillo",
+        "titulo": "Aviso. Nivel amarillo. Lluvias. Sol y Guadalhorce",
+        "descripcion": "Aviso de precipitación acumulada en 12 horas de nivel amarillo de 21:00 06-12-2026 CET (UTC+1) a 09:59 07-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-06T21:00:00+01:00",
+        "fin": "2026-12-07T09:59:00+01:00",
+        "estado_ciclo_vida": "creado",
+        "actualizado_en": "2026-12-07T00:18:07+00:00"
+      }
+    ]
   },
   {
     "id": "aemet-AFAZ612903PRP10703",

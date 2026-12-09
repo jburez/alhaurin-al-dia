@@ -1,5 +1,29 @@
 [
   {
+    "id": "sede-Subvenciones Solicitadas a Otra Administración-listadodefinitivodepuntuacionestotalesob",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "31291/2025",
+    "resumen": "LISTADO DEFINITIVO DE PUNTUACIONES TOTALES OBTENIDAS.PROCESO DE SELECCIÓN DEL PERSONAL DE EJECUCIÓN (PERSONAL DE APOYO A LA INSERCIÓN LABORAL Y EL EMPLEO) PROGRAMAS DE EMPLEO Y FORMACIÓN ALHAURÍN EL GRANDE VI",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/805a6e5a-de9e-4236-a930-b3ba48622813",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Subvenciones Solicitadas a Otra Administración",
+    "detectado_en": "2026-12-02T06:02:12.380636+01:00"
+  },
+  {
+    "id": "sede-Subvenciones Solicitadas a Otra Administración-decreto20267008decretoaprobaciónlistadod",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "31291/2025",
+    "resumen": "DECRETO 2026-7008 [Decreto APROBACIÓN LISTADO DEFINITIVO DE PUNTUACIONES OBTENIDAS. PERSONAL DE EJECUCIÓN (PERSONAL DE APOYO A LA INSERCIÓN LABORAL Y EL EMPLEO) SELECCIONADO Y SUPLENTES PARA LOS PROGRAMAS DE EMPLEO Y FORMACIÓN  VII y XI]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/0ea92166-2f92-4074-9718-49d01e0fc9b3",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Subvenciones Solicitadas a Otra Administración",
+    "detectado_en": "2026-12-02T06:02:12.380596+01:00"
+  },
+  {
     "id": "sede-Subvenciones Solicitadas a Otra Administración-listadodefinitivopuntuacionesobtenidaspr",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -96,28 +120,16 @@
     "detectado_en": "2026-10-14T14:41:55.838101+02:00"
   },
   {
-    "id": "sede-Subvenciones Solicitadas a Otra Administración-decreto20267008decretoaprobaciónlistadod",
+    "id": "sede-Selecciones de Personal y Provisiones de Puestos-bopmaanunciodefinitivoadmitidosexcluidos",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
     "criterio_busqueda": "Sede Electrónica",
-    "expediente": "31291/2025",
-    "resumen": "DECRETO 2026-7008 [Decreto APROBACIÓN LISTADO DEFINITIVO DE PUNTUACIONES OBTENIDAS. PERSONAL DE EJECUCIÓN (PERSONAL DE APOYO A LA INSERCIÓN LABORAL Y EL EMPLEO) SELECCIONADO Y SUPLENTES PARA LOS PROGRAMAS DE EMPLEO Y FORMACIÓN  VII y XI]",
-    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/0ea92166-2f92-4074-9718-49d01e0fc9b3",
+    "expediente": "10475/2024",
+    "resumen": "BOPMA Anuncio definitivo admitidos/ excluidos y fecha fase oposición NN.TT especialidad Informática",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/2c8d7e11-1e0d-4e78-9d64-3c6242e6076d",
     "fuente": "Sede Electrónica",
-    "fecha_alerta": "Subvenciones Solicitadas a Otra Administración",
-    "detectado_en": "2026-12-02T06:02:12.380596+01:00"
-  },
-  {
-    "id": "sede-Subvenciones Solicitadas a Otra Administración-listadodefinitivodepuntuacionestotalesob",
-    "numero_edicto": "",
-    "organismo": "Ayuntamiento de Alhaurín el Grande",
-    "criterio_busqueda": "Sede Electrónica",
-    "expediente": "31291/2025",
-    "resumen": "LISTADO DEFINITIVO DE PUNTUACIONES TOTALES OBTENIDAS.PROCESO DE SELECCIÓN DEL PERSONAL DE EJECUCIÓN (PERSONAL DE APOYO A LA INSERCIÓN LABORAL Y EL EMPLEO) PROGRAMAS DE EMPLEO Y FORMACIÓN ALHAURÍN EL GRANDE VI",
-    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/805a6e5a-de9e-4236-a930-b3ba48622813",
-    "fuente": "Sede Electrónica",
-    "fecha_alerta": "Subvenciones Solicitadas a Otra Administración",
-    "detectado_en": "2026-12-02T06:02:12.380636+01:00"
+    "fecha_alerta": "Selecciones de Personal y Provisiones de Puestos",
+    "detectado_en": "2026-12-03T10:28:50.257054+01:00"
   },
   {
     "id": "sede-Selecciones de Personal y Provisiones de Puestos-decreto20266920decretoalcaldíaaprobación",
@@ -732,18 +744,6 @@
     "detectado_en": "2026-10-11T15:49:58.506740+02:00"
   },
   {
-    "id": "sede-Selecciones de Personal y Provisiones de Puestos-bopmaanunciodefinitivoadmitidosexcluidos",
-    "numero_edicto": "",
-    "organismo": "Ayuntamiento de Alhaurín el Grande",
-    "criterio_busqueda": "Sede Electrónica",
-    "expediente": "10475/2024",
-    "resumen": "BOPMA Anuncio definitivo admitidos/ excluidos y fecha fase oposición NN.TT especialidad Informática",
-    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/2c8d7e11-1e0d-4e78-9d64-3c6242e6076d",
-    "fuente": "Sede Electrónica",
-    "fecha_alerta": "Selecciones de Personal y Provisiones de Puestos",
-    "detectado_en": "2026-12-03T10:28:50.257054+01:00"
-  },
-  {
     "id": "sede-Propuesta de Gasto-certificado20260593certifpto3jgl23102026",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1188,6 +1188,18 @@
     "detectado_en": "2026-10-19T16:25:31.194402+02:00"
   },
   {
+    "id": "sede-Convocatoria de La Junta de Gobierno Local-decreto20267071decretoconvocatoriajgl041",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "JGL/2026/40",
+    "resumen": "DECRETO 2026-7071 [DECRETO CONVOCATORIA JGL 04-12-2026]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/cf472bec-7be2-4890-b184-deeb94b81b3e",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de La Junta de Gobierno Local",
+    "detectado_en": "2026-12-03T10:28:50.257089+01:00"
+  },
+  {
     "id": "sede-Convocatoria de La Junta de Gobierno Local-actanº382026dejuntadegobiernolocal131120",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1368,16 +1380,28 @@
     "detectado_en": "2026-10-14T14:41:55.838116+02:00"
   },
   {
-    "id": "sede-Convocatoria de La Junta de Gobierno Local-decreto20267071decretoconvocatoriajgl041",
+    "id": "sede-Convocatoria de La Junta de Gobierno Local-decreto20267140decretoconvocatoriajgl101",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
     "criterio_busqueda": "Sede Electrónica",
-    "expediente": "JGL/2026/40",
-    "resumen": "DECRETO 2026-7071 [DECRETO CONVOCATORIA JGL 04-12-2026]",
-    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/cf472bec-7be2-4890-b184-deeb94b81b3e",
+    "expediente": "JGL/2026/41",
+    "resumen": "DECRETO 2026-7140 [DECRETO CONVOCATORIA JGL 10-12-2026]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/5479d0d6-acfd-42d1-8628-0ae608e728c5",
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Convocatoria de La Junta de Gobierno Local",
-    "detectado_en": "2026-12-03T10:28:50.257089+01:00"
+    "detectado_en": "2026-12-09T23:47:00.790471+01:00"
+  },
+  {
+    "id": "sede-Convocatoria de El Pleno-decreto20267109decretoconvocatoriapleno1",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "PLN/2026/19",
+    "resumen": "DECRETO 2026-7109 [DECRETO CONVOCATORIA PLENO 11-12-2026]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/92207629-829f-45f2-a34d-19e02e7bd6aa",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de El Pleno",
+    "detectado_en": "2026-12-04T17:26:38.978218+01:00"
   },
   {
     "id": "sede-Convocatoria de El Pleno-actanº132026deplenoordinario30092026dili",
@@ -1500,18 +1524,6 @@
     "detectado_en": "2026-10-13T16:51:15.853797+02:00"
   },
   {
-    "id": "sede-Convocatoria de El Pleno-decreto20267109decretoconvocatoriapleno1",
-    "numero_edicto": "",
-    "organismo": "Ayuntamiento de Alhaurín el Grande",
-    "criterio_busqueda": "Sede Electrónica",
-    "expediente": "PLN/2026/19",
-    "resumen": "DECRETO 2026-7109 [DECRETO CONVOCATORIA PLENO 11-12-2026]",
-    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/92207629-829f-45f2-a34d-19e02e7bd6aa",
-    "fuente": "Sede Electrónica",
-    "fecha_alerta": "Convocatoria de El Pleno",
-    "detectado_en": "2026-12-04T17:26:38.978218+01:00"
-  },
-  {
     "id": "sede-Concesión de Subvenciones-certificado20260615certifpto65jgl3010202",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1522,6 +1534,30 @@
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Concesión de Subvenciones",
     "detectado_en": "2026-11-04T16:12:23.924101+01:00"
+  },
+  {
+    "id": "sede-Concesión de Subvenciones-comunicaciónbeneficiadosbecasadeportista",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "29151/2026",
+    "resumen": "COMUNICACIÓN BENEFICIADOS BECAS A DEPORTISTAS LOCALES",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/76e396bf-e22d-481f-9060-ac675b326c3e",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Concesión de Subvenciones",
+    "detectado_en": "2026-12-09T23:47:00.790443+01:00"
+  },
+  {
+    "id": "bop-20261209-04756-2026",
+    "numero_edicto": "4756/2026",
+    "organismo": "Ayuntamiento",
+    "criterio_busqueda": "Búsqueda 1",
+    "expediente": "",
+    "resumen": "ADMINISTRACIÓN LOCAL ALHAURÍN EL GRANDE Edicto Aprobado inicialmente por el Ayuntamiento Pleno, de fecha 27 de noviembre de 2026, el presupuesto general de la entidad para el ejercicio 2027, así como la plantilla que comprende todos los puestos de trabajo reservados a funcionarios, personal laboral y temporal, estarán expuestos al público en la intervención de este ayuntamiento por espacio de quince días hábiles siguientes a la publicación de este edicto en el Boletín Oficial de la...",
+    "enlace": "https://www.bopmalaga.es/edicto.php?edicto=20261209-04756-2026&control=2618471492",
+    "fuente": "BOP Málaga",
+    "fecha_alerta": "2026-12-09",
+    "detectado_en": "2026-12-09T22:46:58+00:00"
   },
   {
     "id": "bop-20261202-04701-2026",

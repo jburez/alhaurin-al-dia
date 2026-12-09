@@ -661,6 +661,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=BokN2UyMs0A"
   },
+  "guid:atv-alhaurin-youtube:yt:video:C2MlLGTW4TI": {
+    "ai_attempts": 0,
+    "content_hash": "740af5fd9b5bc452ab9ce8bb524ff32ff90987f2",
+    "date_modified": null,
+    "date_published": "2026-12-09T16:59:17+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Fútbol. CD Alhaurino - UD San Pedro | J.14 - Grupo 9 Tercera RFEF (26/27).",
+      "descripcion": "Fútbol. CD Alhaurino - UD San Pedro | J.14 - Grupo 9 Tercera RFEF (26/27).",
+      "seo_keywords": [],
+      "titulo": "Fútbol. CD Alhaurino - UD San Pedro"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-c2mllgtw4ti-f537c91f",
+    "last_ai_attempt": null,
+    "pagina": "noticias/futbol-cd-alhaurino-ud-san-pedro.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=C2MlLGTW4TI"
+  },
   "guid:atv-alhaurin-youtube:yt:video:Cb1JWqH4_Z0": {
     "ai_attempts": 4,
     "content_hash": "912698e2f8454bfad281764be16b000dadf319d9",
@@ -1395,6 +1414,25 @@
     "pagina": "noticias/pleno-extraordinario-y-urgente-del-mes-de-octubre-de-2026-del-ayuntamiento-de-alhaurin.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=MkcdVdnPPoQ"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:N4KDGzaNsz8": {
+    "ai_attempts": 0,
+    "content_hash": "64e18860da94695fe79ace29b714a4f425fffe50",
+    "date_modified": null,
+    "date_published": "2026-12-09T13:55:27+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del miércoles 9 de diciembre de 2026 en el Informativo de ATV. 1. BÚSQUEDA DE FOSAS COMUNES En el cementerio municipal se están realizando labores de localización de las fosas comunes que existen en estas instalaciones.\n\nLos trabajos responden a un expediente de la Junta de Andalucía y pretenden encontrar más de 30 cuerpos. 2. MERIENDA NAVIDEÑA ALHMER La Asociación Alhmer celebró su tradicional merienda solidaria de Navidad con chocolate, polvorones, actuaciones de baile y música y una rifa, en una tarde de convivencia cuyo objetivo fue recaudar fondos para apoyar la labor de la entidad. 4.",
+      "descripcion": "1. BÚSQUEDA DE FOSAS COMUNES En el cementerio municipal se están realizando labores de localización de las fosas comunes que existen en estas instalaciones. Los trabajos responden a un expediente de la Junta de Andalucía y.",
+      "seo_keywords": [],
+      "titulo": "Búsqueda de fosas comunes en el cementerio municipal se están realizando labores"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-n4kdgzansz8-f5006022",
+    "last_ai_attempt": null,
+    "pagina": "noticias/busqueda-de-fosas-comunes-en-el-cementerio-municipal-se-estan-realizando-labores.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=N4KDGzaNsz8"
   },
   "guid:atv-alhaurin-youtube:yt:video:NNzZ1413YEU": {
     "ai_attempts": 0,
@@ -3101,6 +3139,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=ufdRfSTf3yY"
   },
+  "guid:atv-alhaurin-youtube:yt:video:unwLIGjWaHY": {
+    "ai_attempts": 0,
+    "content_hash": "eaf1960e65836fc91ebd55027def977e333a5d5f",
+    "date_modified": null,
+    "date_published": "2026-12-09T15:00:29+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El Ayuntamiento de Alhaurín el Grande celebró el viernes 4 de diciembre un acto con motivo del Día de la Bandera de Andalucía, una jornada para reivindicar la identidad, la historia y las tradiciones andaluzas. El acto contó con la actuación de María Gazares, que interpretó un cante dedicado a Andalucía acompañada por una guitarra de la mano de Juani Serrano.\n\nLa celebración, como se lleva realizando desde 2023, incluyó un homenaje a los vecinos del municipio Pepa Manzanares y José Valderrama, por su trayectoria y contribución a la sociedad alhaurina. La primera ha sido reconocida por su vinculación con el mundo del baile y el segundo por su trayectoria como relojero.",
+      "descripcion": "El Ayuntamiento de Alhaurín el Grande celebró el viernes 4 de diciembre un acto con motivo del Día de la Bandera de Andalucía, una jornada para reivindicar la identidad, la historia y las tradiciones andaluzas. El acto contó con.",
+      "seo_keywords": [],
+      "titulo": "Día de la Bandera Andaluza en Alhaurín el Grande"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-unwligjwahy-c43d539c",
+    "last_ai_attempt": null,
+    "pagina": "noticias/dia-de-la-bandera-andaluza-en-alhaurin-el-grande.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=unwLIGjWaHY"
+  },
   "guid:atv-alhaurin-youtube:yt:video:vSohImqw6SE": {
     "ai_attempts": 0,
     "content_hash": "3ce4cb646ce721329bffd437ca599a6b711a6670",
@@ -4710,6 +4767,25 @@
     "pagina": "noticias/alhaurin-el-grande-impulsa-la-adopcion-responsable-de-mascotas-a-traves-de-una-nueva.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-impulsa-la-adopcion-responsable-de-mascotas-a-traves-de-una-nueva-plataforma-online/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225319": {
+    "ai_attempts": 0,
+    "content_hash": "4d7ac112f73b3fdc763dbd0cf00433d21f580a6c",
+    "date_modified": null,
+    "date_published": "2026-12-09T12:09:31+00:00",
+    "editorial": {
+      "categoria": "Turismo y Patrimonio",
+      "cuerpo": "La original estructura navideña, elaborada con más de 350 kilos de productos de temporada de la huerta del Guadalhorce, alcanza los 4,20 metros de altura y se convierte en un.",
+      "descripcion": "La original estructura navideña, elaborada con más de 350 kilos de productos de temporada de la huerta del Guadalhorce, alcanza los 4,20 metros de altura y se convierte en un.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande inaugura el árbol de Navidad de frutas y verduras más grande y alto"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22531-d74a2b96",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-inaugura-el-arbol-de-navidad-de-frutas-y-verduras-mas-grande-y-alto.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-inaugura-el-arbol-de-navidad-de-frutas-y-verduras-mas-grande-y-alto-del-mundo/"
   },
   "guid:cd-alhaurino:https://web.clubdeportivoalhaurino.com/?p=1054": {
     "ai_attempts": 0,

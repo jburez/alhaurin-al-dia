@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-09T04:55:48.010Z",
-  "visitas24h": 11,
-  "paginasVistas24h": 13,
+  "actualizado": "2026-12-09T18:35:56.960Z",
+  "visitas24h": 5,
+  "paginasVistas24h": 5,
   "topPaginas": [
     {
       "ruta": "/planes/",
@@ -16,11 +16,11 @@
       "vistas": 5
     },
     {
-      "ruta": "/guia-util/farmacias/jose-luis-quintela/",
+      "ruta": "/guia-util/farmacias/",
       "vistas": 3
     },
     {
-      "ruta": "/guia-util/farmacias/",
+      "ruta": "/guia-util/farmacias/jose-luis-quintela/",
       "vistas": 3
     }
   ]

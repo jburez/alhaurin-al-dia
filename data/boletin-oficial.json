@@ -744,6 +744,30 @@
     "detectado_en": "2026-10-11T15:49:58.506740+02:00"
   },
   {
+    "id": "sede-Selecciones de Personal y Provisiones de Puestos-decreto20267161decretoalcaldíalistadosba",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "6245/2024",
+    "resumen": "DECRETO 2026-7161 [DECRETO ALCALDÍA LISTADOS BAREMO DEFINITIVO \"CORTA DURACIÓN\" Y LISTADOS ASPIRANTES QUE OBTIENEN MÍN. 40 PUNTOS Y DATOS PARA LA PRUEBA PRÁCTICA: \"ARQUITECTO/A TÉCNICO/A\"]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/2da448e9-5c14-49fd-9a07-e03668473f38",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Selecciones de Personal y Provisiones de Puestos",
+    "detectado_en": "2026-12-11T01:44:34.540769+01:00"
+  },
+  {
+    "id": "sede-Selecciones de Personal y Provisiones de Puestos-decreto20267162decretoalcaldíalistadosba",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "6245/2024",
+    "resumen": "DECRETO 2026-7162 [DECRETO ALCALDÍA LISTADOS BAREMO DEFINITIVO \"LARGA DURACIÓN\" Y LISTADOS ASPIRANTES QUE OBTIENEN MÍN. 40 PUNTOS Y DATOS PARA LA PRUEBA PRÁCTICA: \"ARQUITECTO/A TÉCNICO/A\"]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/43e7f7d2-5b0b-44bb-9dad-cf487eff0d9b",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Selecciones de Personal y Provisiones de Puestos",
+    "detectado_en": "2026-12-11T01:44:34.540784+01:00"
+  },
+  {
     "id": "sede-Propuesta de Gasto-certificado20260593certifpto3jgl23102026",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -982,6 +1006,18 @@
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Procedimiento Genérico",
     "detectado_en": "2026-10-11T15:49:58.506610+02:00"
+  },
+  {
+    "id": "sede-Participación Ciudadana y Consultas Populares-certificadodeacuerdojgl10122026pto41asun",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "11078/2026",
+    "resumen": "Certificado de acuerdo JGL 10-12-2026 PTO 4.1 ASUNT URG RESOLUC SOLICIT CONVOCAT SUBVENC REGIM CONCURR COMPETIT ASOCIAC 2026",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/f1215c3c-7f3a-4a6a-bdca-077eb9f9cefa",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Participación Ciudadana y Consultas Populares",
+    "detectado_en": "2026-12-11T01:44:34.540736+01:00"
   },
   {
     "id": "sede-Padrón Municipal de Habitantes-anunciodecretoinicioprocedbajaoficiopadr",

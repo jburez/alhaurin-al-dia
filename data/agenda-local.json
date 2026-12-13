@@ -1,52 +1,8 @@
 {
-  "actualizado": "2026-12-12T23:43:46.623Z",
-  "resumen": "Agenda local de Alhaurín el Grande. 166 eventos próximos.",
+  "actualizado": "2026-12-13T05:52:41.867756+01:00",
+  "resumen": "Agenda local de Alhaurín el Grande. 162 eventos próximos.",
+  "ical_url": "",
   "eventos": [
-    {
-      "id": "alhaurinhoy-9660",
-      "tipo": "Evento",
-      "icono": "📅",
-      "titulo": "Taller el cuadro escondido 🫟",
-      "descripcion": "El cuadro escondido 🕯️ Miércoles 12 de noviembre 📅 De 17:30 a a 18:30 🕞 Alhaurín el grande 📍",
-      "lugar": "",
-      "inicio": "2026-11-12T20:00:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/taller-el-cuadro-escondido-%f0%9f%ab%9f/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-14012",
-      "tipo": "Deportes",
-      "icono": "⚽",
-      "titulo": "🏀 La Jornada de Baloncesto Adaptado",
-      "descripcion": "🏀 La Jornada de Baloncesto Adaptado Fahala celebrará su vigesimosexta edición este jueves, 12 de noviembre, en el polideportivo municipal del @aytoalhaurinelgrande , de 10:30 a 14:30 horas, bajo el...",
-      "lugar": "",
-      "inicio": "2026-11-12T20:00:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8f%80-la-jornada-de-baloncesto-adaptado/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-14005",
-      "tipo": "Evento",
-      "icono": "📅",
-      "titulo": "Jornada ℹ️ Sabor y Conciencia 🍏🥦",
-      "descripcion": "Sabor y Conciencia: Tu Plato, Tu Impacto 🍏🥦 El próximo jueves 12 de noviembre, la Biblioteca Municipal acogerá una jornada dedicada a la alimentación saludable y sostenible en los centros educativo...",
-      "lugar": "",
-      "inicio": "2026-11-12T20:00:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/jornadas-%e2%84%b9%ef%b8%8f-de-patrimonio-villa-de-alhaurin-el-grande-copy/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
     {
       "id": "alhaurinhoy-9710",
       "tipo": "Evento",
@@ -783,6 +739,22 @@
       "fuente": "alhaurinhoy"
     },
     {
+      "id": "alhaurinhoy-9797",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "30° Aniversario Zeppelin Bar🥂 🎶 DABUTEN 🎶",
+      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
+      "lugar": "",
+      "inicio": "2026-11-23T18:00:00.000Z",
+      "fin": null,
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-dabueten-%f0%9f%8e%b6/",
+      "activo": true,
+      "fuente": "alhaurinhoy",
+      "gestionado": true
+    },
+    {
       "id": "alhaurinhoy-9489",
       "tipo": "Cultos y procesiones",
       "icono": "⛪",
@@ -1366,6 +1338,22 @@
       "url": "https://www.alhaurinhoy.es/Eventos/cata-de-vinos-%f0%9f%8d%b7%f0%9f%8e%84/",
       "activo": true,
       "fuente": "alhaurinhoy"
+    },
+    {
+      "id": "alhaurinhoy-9794",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
+      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
+      "lugar": "",
+      "inicio": "2026-11-28T17:00:00.000Z",
+      "fin": null,
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
+      "activo": true,
+      "fuente": "alhaurinhoy",
+      "gestionado": true
     },
     {
       "id": "alhaurinhoy-9934",
@@ -2446,54 +2434,6 @@
       "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84%e2%9c%a8-bienvenida-2027-%e2%9c%a8%f0%9f%8e%84/",
       "activo": true,
       "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-12366",
-      "tipo": "Cine",
-      "icono": "🎬",
-      "titulo": "Cine de Verano 🎬 SIN INSTRUCCIONES",
-      "descripcion": "🎬 ¡ATENCIÓN! ¡Cartelera actualizada de las Noches de Cine en Alhaurín el Grande! 🍿✨ 🌙 Entrada gratuita. 🪑 Trae tu silla y disfruta del mejor cine de verano al aire libre. 🌭 Además, habrá puestos de...",
-      "lugar": "",
-      "inicio": "2026-07-21T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/cine-de-verano-%f0%9f%8e%ac-sin-instrucciones/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9794",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-28T17:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9797",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar🥂 🎶 DABUTEN 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-23T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-dabueten-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
     }
   ]
 }

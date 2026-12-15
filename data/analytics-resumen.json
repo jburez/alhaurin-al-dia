@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-14T17:17:18.527Z",
-  "visitas24h": 5,
-  "paginasVistas24h": 5,
+  "actualizado": "2026-12-15T13:23:30.162Z",
+  "visitas24h": 4,
+  "paginasVistas24h": 4,
   "topPaginas": [
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 9
+      "ruta": "/planes/",
+      "vistas": 7
     },
     {
-      "ruta": "/planes/",
-      "vistas": 8
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 6
     },
     {
       "ruta": "/",
-      "vistas": 6
+      "vistas": 5
     },
     {
       "ruta": "/farmacia-de-guardia/",

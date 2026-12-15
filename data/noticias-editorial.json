@@ -178,6 +178,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=1zJjyGYn2So"
   },
+  "guid:atv-alhaurin-youtube:yt:video:2F7ErCDuOjo": {
+    "ai_attempts": 0,
+    "content_hash": "28fee7eded05d2f14a5ba8826471af808ac4be15",
+    "date_modified": null,
+    "date_published": "2026-12-14T13:27:09+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del lunes 14 de diciembre de 2026 en el Informativo de ATV. 1. CLAUSURA JORNADAS PATRIMONIO Alhaurín el Grande clausura sus primeras Jornadas de Patrimonio, dedicadas a Manuel Rodríguez de Berlanga.\n\nDos días de ponencias han permitido profundizar en su legado y en distintos episodios de la historia del Valle del Guadalhorce. 2. CHORRO CLASSIC FM El CEIP El Chorro ha organizado un podcast en directo para reflexionar sobre la igualdad y la prevención de la violencia de género, con la participación de profesionales, docentes, familias y jóvenes. 3.\n\nGALA DE NAVIDAD GOLD DANCE La escuela de baile Gold Dance celebra su gala de Navidad el martes 22 de diciembre a partir de las 18h en el teatro municipal. Participarán en torno a 80 integrantes y las entradas se pueden adquirir ya en las instalaciones de la academia. 4.",
+      "descripcion": "1. CLAUSURA JORNADAS PATRIMONIO Alhaurín el Grande clausura sus primeras Jornadas de Patrimonio, dedicadas a Manuel Rodríguez de Berlanga. Dos días de ponencias han permitido profundizar en su legado y en distintos episodios de.",
+      "seo_keywords": [],
+      "titulo": "Clausura jornadas patrimonio alhaurín el grande clausura sus primeras jornadas"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-2f7ercduojo-94da9e3d",
+    "last_ai_attempt": null,
+    "pagina": "noticias/clausura-jornadas-patrimonio-alhaurin-el-grande-clausura-sus-primeras-jornadas.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=2F7ErCDuOjo"
+  },
   "guid:atv-alhaurin-youtube:yt:video:2cXS1L70-a0": {
     "ai_attempts": 0,
     "content_hash": "442626fdbacd540caf7c3549aeda1c89a1135f81",
@@ -1935,6 +1954,25 @@
     "pagina": "noticias/la-cita-conto-con-la-presencia-del-alcalde-anthony-bermudez-y-del-concejal-de-deportes.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=WraRhNY80ms"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:X2vh4u6DWoE": {
+    "ai_attempts": 0,
+    "content_hash": "1193f2e2dd8812ff5631d70e137ac207200afc0e",
+    "date_modified": null,
+    "date_published": "2026-12-14T15:15:19+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Fútbol. CD Alhaurino - CD Cantoria 2017 FC | J.16 - Grupo 9 Tercera RFEF (26/27).",
+      "descripcion": "Fútbol. CD Alhaurino - CD Cantoria 2017 FC | J.16 - Grupo 9 Tercera RFEF (26/27).",
+      "seo_keywords": [],
+      "titulo": "Fútbol. CD Alhaurino - CD Cantoria 2017 FC"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-x2vh4u6dwoe-85de6f18",
+    "last_ai_attempt": null,
+    "pagina": "noticias/futbol-cd-alhaurino-cd-cantoria-2017-fc.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=X2vh4u6DWoE"
   },
   "guid:atv-alhaurin-youtube:yt:video:X4fyGbfVdfQ": {
     "ai_attempts": 4,
@@ -4958,6 +4996,63 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://alhaurinelgrande.es/abierto-el-plazo-de-inscripcion-para-el-concurso-de-agrupaciones-carnavalescas-de-alhaurin-el-grande-2027/"
   },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225342": {
+    "ai_attempts": 0,
+    "content_hash": "4f5cbccd81d759127bb0947d5a319bdd4add454b",
+    "date_modified": null,
+    "date_published": "2026-12-09T08:44:18+00:00",
+    "editorial": {
+      "categoria": "Deportes",
+      "cuerpo": "El Ayuntamiento reconoce la trayectoria de colectivos históricos del municipio, entre ellos 15 asociaciones con más de 25 años de actividad, clubes deportivos centenarios y tres hermandades y cofradías con.",
+      "descripcion": "El Ayuntamiento reconoce la trayectoria de colectivos históricos del municipio, entre ellos 15 asociaciones con más de 25 años de actividad, clubes deportivos centenarios y tres hermandades y cofradías con.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande rinde homenaje a sus asociaciones y entidades con motivo del Día"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22534-51a426b1",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-rinde-homenaje-a-sus-asociaciones-y-entidades-con-motivo-del-dia.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-rinde-homenaje-a-sus-asociaciones-y-entidades-con-motivo-del-dia-de-la-constitucion/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225353": {
+    "ai_attempts": 0,
+    "content_hash": "abd07277271fcc3de9ab045c904e23e47f21f920",
+    "date_modified": null,
+    "date_published": "2026-11-30T23:06:00+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "La segunda reunión de la comisión de deslinde permite presentar el borrador de la propuesta técnica, que servirá de base para continuar con el procedimiento de delimitación entre ambos términos.",
+      "descripcion": "La segunda reunión de la comisión de deslinde permite presentar el borrador de la propuesta técnica, que servirá de base para continuar con el procedimiento de delimitación entre ambos términos.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande y Cártama avanzan en el proceso de regularización de sus límites"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22535-55e9179f",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-y-cartama-avanzan-en-el-proceso-de-regularizacion-de-sus-limites.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-y-cartama-avanzan-en-el-proceso-de-regularizacion-de-sus-limites-territoriales/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225357": {
+    "ai_attempts": 0,
+    "content_hash": "dd95f38fb5dc77853716383cd5f13369dc880ccb",
+    "date_modified": null,
+    "date_published": "2026-12-14T12:04:58+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "El municipio cuenta con diez nuevos contenedores instalados en los últimos años y una capacidad total de 32.000 litros para poder depositar estos residuos. En 2025 se han recogido 123.000.",
+      "descripcion": "El municipio cuenta con diez nuevos contenedores instalados en los últimos años y una capacidad total de 32.000 litros para poder depositar estos residuos. En 2025 se han recogido 123.000.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande refuerza la recogida y el reciclaje de papel y cartón ante el aumento"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22535-c023ecc8",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-refuerza-la-recogida-y-el-reciclaje-de-papel-y-carton-ante-el-aumento.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-refuerza-la-recogida-y-el-reciclaje-de-papel-y-carton-ante-el-aumento-de-estos-residuos/"
+  },
   "guid:cd-alhaurino:https://web.clubdeportivoalhaurino.com/?p=1054": {
     "ai_attempts": 0,
     "content_hash": "bc00fd7fac4a0a07dca03a8a845f100cee1c4e04",
@@ -6799,6 +6894,25 @@
     "pagina": "noticias/reconocimiento-a-nuestra-hermandad.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.nuestropadrejesusnazareno.com/34411/reconocimiento-a-nuestra-hermandad/"
+  },
+  "guid:hermandad-nuestro-padre-jesus-nazareno:https://www.nuestropadrejesusnazareno.com/?p=34417": {
+    "ai_attempts": 0,
+    "content_hash": "04696022a500502844c9e9bac36c57f3487d2c34",
+    "date_modified": null,
+    "date_published": "2026-12-14T19:01:03+00:00",
+    "editorial": {
+      "categoria": "Actualidad",
+      "cuerpo": "El próximo domingo 20 de diciembre, a partir de las 16:00 horas, tendrá lugar en la Plaza de San Sebastián el ya tradicional “Belén Viviente”, que organiza nuestra Real Hermandad al acercarse el nacimiento del Mesías. Los más pequeños y jóvenes de la Hermandad darán vida en la plazoleta a los momentos más significativos de.",
+      "descripcion": "El próximo domingo 20 de diciembre, a partir de las 16:00 horas, tendrá lugar en la Plaza de San Sebastián el ya tradicional “Belén Viviente”, que organiza nuestra Real Hermandad al acercarse el nacimiento del Mesías. Los más.",
+      "seo_keywords": [],
+      "titulo": "Belén Viviente en la plaza de San Sebastián"
+    },
+    "ia_exitosa": false,
+    "id": "guid-hermandad-nuestro-padre-jesus-nazareno-https-www-nuestropadrejesu-c8f0128a",
+    "last_ai_attempt": null,
+    "pagina": "noticias/belen-viviente-en-la-plaza-de-san-sebastian.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.nuestropadrejesusnazareno.com/34417/%f0%9d%97%95%f0%9d%97%b2%f0%9d%97%b9%f0%9d%97%b2%f0%9d%97%bb-%f0%9d%97%a9%f0%9d%97%b6%f0%9d%98%83%f0%9d%97%b6%f0%9d%97%b2%f0%9d%97%bb%f0%9d%98%81%f0%9d%97%b2-%f0%9d%97%b2%f0%9d%97%bb/"
   },
   "guid:malaga-hoy:https://www.malagahoy.es/espana/feijoo-sanchez-joyas-zapatero-inasion-ceuta_0_2007874409.html": {
     "ai_attempts": 0,

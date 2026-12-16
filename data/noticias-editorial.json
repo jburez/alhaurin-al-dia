@@ -973,6 +973,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=HDaZNki3tTc"
   },
+  "guid:atv-alhaurin-youtube:yt:video:HHzwFScy6DU": {
+    "ai_attempts": 0,
+    "content_hash": "64a66f1e77f03cb920514e796767b89903d37485",
+    "date_modified": null,
+    "date_published": "2026-12-16T13:23:44+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del miércoles 16 de diciembre de 2026 en el Informativo de ATV. 1. CONCURSO BELÉN Y ÁRBOL ATV El jurado del vigésimo primer Concurso de Belenes y Árboles de Navidad de Alhaurín Televisión ha valorado ya los 28 trabajos participantes.\n\nMañana jueves se conocerá el fallo y se entregarán los premios en una gala en la Casa de la Cultura, abierta al público. 2. DÍAS 21 Y 22: DONACIÓN DE SANGRE La unidad móvil del Centro de Transfusiones, Tejidos y Células de Málaga se desplazará hasta la plaza de La Legión el lunes 21 y martes 22 para atender tanto en horario de mañana como de tarde a quienes deseen realizar una donación. 3.\n\nMANUEL Y EL GEN SCN8A La vecina de Alhaurín el Grande Merche López ha publicado “Manuel y los Guardianes de la Luz”, un cuento infantil inspirado en su nieto, que padece una enfermedad rara asociada al gen SCN8A. La obra busca dar visibilidad a esta patología y destina el 50 % de sus beneficios a la Asociación SCN8A España. 4.",
+      "descripcion": "1. CONCURSO BELÉN Y ÁRBOL ATV El jurado del vigésimo primer Concurso de Belenes y Árboles de Navidad de Alhaurín Televisión ha valorado ya los 28 trabajos participantes. Mañana jueves se conocerá el fallo y se entregarán los.",
+      "seo_keywords": [],
+      "titulo": "Concurso belén y árbol atv el jurado del vigésimo primer concurso de belenes y árboles"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-hhzwfscy6du-965230c0",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concurso-belen-y-arbol-atv-el-jurado-del-vigesimo-primer-concurso-de-belenes-y-arboles.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=HHzwFScy6DU"
+  },
   "guid:atv-alhaurin-youtube:yt:video:HSA5zBhR2yo": {
     "ai_attempts": 3,
     "content_hash": "b37ba22f48b7de36835739be302f9f09e227ccd2",
@@ -1509,6 +1528,25 @@
     "pagina": "noticias/busqueda-de-fosas-comunes-en-el-cementerio-municipal-se-estan-realizando-labores.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=N4KDGzaNsz8"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:NKS6SJLsbpE": {
+    "ai_attempts": 0,
+    "content_hash": "122995840939c50234f0b319abf49db7a07f2a20",
+    "date_modified": null,
+    "date_published": "2026-12-16T10:20:17+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Descubre cuales son las próximas citas culturales en Alhaurín el Grande a través de PlaneATV. Este espacio hace un repaso por la agenda de eventos con la colaboración de María Rosa Ramírez, presidenta de la Asociación Cultural El Laurel.",
+      "descripcion": "Descubre cuales son las próximas citas culturales en Alhaurín el Grande a través de PlaneATV. Este espacio hace un repaso por la agenda de eventos con la colaboración de María Rosa Ramírez, presidenta de la Asociación Cultural El.",
+      "seo_keywords": [],
+      "titulo": "PlaneATV. Agenda cultural de Alhaurín el Grande para los próximos días"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-nks6sjlsbpe-c9a59aed",
+    "last_ai_attempt": null,
+    "pagina": "noticias/planeatv-agenda-cultural-de-alhaurin-el-grande-para-los-proximos-dias.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=NKS6SJLsbpE"
   },
   "guid:atv-alhaurin-youtube:yt:video:NNzZ1413YEU": {
     "ai_attempts": 0,
@@ -5109,6 +5147,25 @@
     "pagina": "noticias/alhaurin-el-grande-refuerza-la-recogida-y-el-reciclaje-de-papel-y-carton-ante-el-aumento.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-refuerza-la-recogida-y-el-reciclaje-de-papel-y-carton-ante-el-aumento-de-estos-residuos/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225388": {
+    "ai_attempts": 0,
+    "content_hash": "16b37b2b59fdede3cebbc10dec1bda37fe02e7fa",
+    "date_modified": null,
+    "date_published": "2026-12-16T13:46:50+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "El Hermano Mayor, Miguel Ángel Serrano, presenta al alcalde Anthony Bermúdez este proyecto que contribuirá a fortalecer el patrimonio cofrade de la hermandad. El alcalde de Alhaurín el Grande, Anthony.",
+      "descripcion": "El Hermano Mayor, Miguel Ángel Serrano, presenta al alcalde Anthony Bermúdez este proyecto que contribuirá a fortalecer el patrimonio cofrade de la hermandad. El alcalde de Alhaurín el Grande, Anthony.",
+      "seo_keywords": [],
+      "titulo": "El Ayuntamiento conoce el proyecto de la futura Casa Hermandad de Nuestro Padre Jesús"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22538-29c4a5f6",
+    "last_ai_attempt": null,
+    "pagina": "noticias/el-ayuntamiento-conoce-el-proyecto-de-la-futura-casa-hermandad-de-nuestro-padre-jesus.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/el-ayuntamiento-conoce-el-proyecto-de-la-futura-casa-hermandad-de-nuestro-padre-jesus-nazareno/"
   },
   "guid:cd-alhaurino:https://web.clubdeportivoalhaurino.com/?p=1054": {
     "ai_attempts": 0,
@@ -8927,6 +8984,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://revistalugardeencuentro.com/2026/12/08/quique-quimera-presenta-volver-un-espectaculo-de-ilusionismo-teatral-en-malaga/"
   },
+  "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/?p=215678": {
+    "ai_attempts": 0,
+    "content_hash": "b2cbb8d7e273f8182a867e0ba183067494d19838",
+    "date_modified": null,
+    "date_published": "2026-12-16T16:00:22+00:00",
+    "editorial": {
+      "categoria": "Actualidad",
+      "cuerpo": "Tiempo de lectura aprox: 3 minutos, 28 segundosEl Valle del Guadalhorce concentra más de 7.150 hectáreas de cultivo de cítricos y cerca del 30% de su producción se desarrolla bajo sistemas de producción ecológica La jornada inaugural, organizada por el GDR Valle del Guadalhorce y la Diputación de Málaga, ha incluido una visita a una La entrada Los Cítricos del Guadahorce inician su campaña con liderazgo productivo y.",
+      "descripcion": "Tiempo de lectura aprox: 3 minutos, 28 segundosEl Valle del Guadalhorce concentra más de 7.150 hectáreas de cultivo de cítricos y cerca del 30% de su producción se desarrolla bajo sistemas de producción ecológica La jornada.",
+      "seo_keywords": [],
+      "titulo": "Los Cítricos del Guadahorce inician su campaña con liderazgo productivo y apuesta"
+    },
+    "ia_exitosa": false,
+    "id": "guid-revista-lugar-de-encuentro-https-revistalugardeencuentro-com-p-21-6a950416",
+    "last_ai_attempt": null,
+    "pagina": "noticias/los-citricos-del-guadahorce-inician-su-campana-con-liderazgo-productivo-y-apuesta.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://revistalugardeencuentro.com/2026/12/16/los-citricos-del-guadahorce-inician-su-campana-con-liderazgo-productivo-y-apuesta-por-la-agricultura-ecologica/"
+  },
   "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50576": {
     "ai_attempts": 0,
     "content_hash": "3a8e39a3634207a7e97625bed31562944ebbdea5",
@@ -10472,5 +10548,24 @@
     "pagina": "noticias/homenaje-a-las-asociaciones-con-mas-de-25-anos-de-historia-2.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://rtvalhaurinelgrande.com/dia-de-la-constitucion-espanola-2026-homenaje-a-las-asociaciones-con-mas-de-25-anos-de-historia/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50858": {
+    "ai_attempts": 0,
+    "content_hash": "0b8b744703e1925bda8dd120c8f2c3880fa11e36",
+    "date_modified": null,
+    "date_published": "2026-12-16T11:32:52+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "Alhaurín el Grande inaugura un árbol de Navidad muy especial en el Mercado de Mayoristas, elaborado por el chef Ariel Leguiza con más de 350 kilos de frutas y verduras de la huerta del Guadalhorce.",
+      "descripcion": "Alhaurín el Grande inaugura un árbol de Navidad muy especial en el Mercado de Mayoristas, elaborado por el chef Ariel Leguiza con más de 350 kilos de frutas y verduras de la huerta del Guadalhorce. El acto ha contado con la.",
+      "seo_keywords": [],
+      "titulo": "Inauguración del árbol de Navidad de frutas y verduras más grande del mundo"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50858-34471655",
+    "last_ai_attempt": null,
+    "pagina": "noticias/inauguracion-del-arbol-de-navidad-de-frutas-y-verduras-mas-grande-del-mundo-2.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/inauguracion-del-arbol-de-navidad-de-frutas-y-verduras-mas-grande-del-mundo-chef-ariel-leguiza/"
   }
 }

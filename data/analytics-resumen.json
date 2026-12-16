@@ -1,18 +1,14 @@
 {
-  "actualizado": "2026-12-15T13:23:30.162Z",
-  "visitas24h": 4,
-  "paginasVistas24h": 4,
+  "actualizado": "2026-12-16T06:42:03.628Z",
+  "visitas24h": 5,
+  "paginasVistas24h": 5,
   "topPaginas": [
     {
-      "ruta": "/planes/",
+      "ruta": "/guia-util/farmacias/calendario/",
       "vistas": 7
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 6
-    },
-    {
-      "ruta": "/",
+      "ruta": "/planes/",
       "vistas": 5
     },
     {
@@ -20,7 +16,11 @@
       "vistas": 4
     },
     {
-      "ruta": "/tiempo/",
+      "ruta": "/",
+      "vistas": 3
+    },
+    {
+      "ruta": "/guia-util/tramites/",
       "vistas": 3
     }
   ]

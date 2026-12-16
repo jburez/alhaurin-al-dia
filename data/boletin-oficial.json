@@ -1428,6 +1428,18 @@
     "detectado_en": "2026-12-09T23:47:00.790471+01:00"
   },
   {
+    "id": "sede-Convocatoria de La Junta de Gobierno Local-decreto20267279decretoconvocatoriajgl171",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "JGL/2026/42",
+    "resumen": "DECRETO 2026-7279 [DECRETO CONVOCATORIA JGL 17-12-2026]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/6345e708-b616-4283-84ee-7028c5745b3b",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de La Junta de Gobierno Local",
+    "detectado_en": "2026-12-16T04:13:54.269162+01:00"
+  },
+  {
     "id": "sede-Convocatoria de El Pleno-decreto20267109decretoconvocatoriapleno1",
     "numero_edicto": "",
     "organismo": "Ayuntamiento de Alhaurín el Grande",
@@ -1558,6 +1570,30 @@
     "fuente": "Sede Electrónica",
     "fecha_alerta": "Convocatoria de El Pleno",
     "detectado_en": "2026-10-13T16:51:15.853797+02:00"
+  },
+  {
+    "id": "sede-Convocatoria de El Pleno-actadelpleno20260017actaplenoord20112026",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "PLN/2026/17",
+    "resumen": "ACTA DEL PLENO 2026-0017 [ACTA PLENO ORD 20-11-2026 DILIGENCIADA]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/872e93e6-c836-4541-910b-eb133c6d34da",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de El Pleno",
+    "detectado_en": "2026-12-16T04:13:54.269189+01:00"
+  },
+  {
+    "id": "sede-Convocatoria de El Pleno-actadelpleno20260018actaplenoextr2711202",
+    "numero_edicto": "",
+    "organismo": "Ayuntamiento de Alhaurín el Grande",
+    "criterio_busqueda": "Sede Electrónica",
+    "expediente": "PLN/2026/18",
+    "resumen": "ACTA DEL PLENO 2026-0018 [ACTA PLENO EXTR 27-11-2026 DILIGENCIADA]",
+    "enlace": "https://alhaurinelgrande.sedelectronica.es/preview-document/edca9714-4e47-4d54-a5e9-df68b4302575",
+    "fuente": "Sede Electrónica",
+    "fecha_alerta": "Convocatoria de El Pleno",
+    "detectado_en": "2026-12-16T04:13:54.269201+01:00"
   },
   {
     "id": "sede-Concesión de Subvenciones-certificado20260615certifpto65jgl3010202",

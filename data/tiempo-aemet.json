@@ -1,78 +1,66 @@
 {
-  "actualizado": "2026-12-16T18:24:45+01:00",
+  "actualizado": "2026-12-17T14:28:01+01:00",
   "fuente": "AEMET",
   "fuente_prediccion": "AEMET OpenData (predicción municipal)",
   "municipio": "Alhaurín el Grande",
   "item": {
     "id": "tiempo",
-    "icono": "🌧️",
+    "icono": "☁️",
     "titulo": "Tiempo",
     "valor": "Máx. 19º",
-    "detalle": "Intervalos nubosos con lluvia escasa · Máx. 19º / Mín. 7º · Lluvia 55%",
+    "detalle": "Nubes altas · Máx. 19º / Mín. 7º · Lluvia 0%",
     "estado": "ok",
     "fuente": "AEMET",
     "cta": "Ver AEMET",
     "url": "https://web2.aemet.es/es/eltiempo/prediccion/municipios/alhaurin-el-grande-id29008"
   },
   "hoy": {
-    "fecha": "2026-12-16",
-    "dia_semana": "Miércoles",
-    "fecha_corta": "16/12",
+    "fecha": "2026-12-17",
+    "dia_semana": "Jueves",
+    "fecha_corta": "17/12",
     "t_max": "19",
     "t_min": "7",
-    "icono": "🌧️",
-    "descripcion": "Intervalos nubosos con lluvia escasa",
-    "lluvia": "55%",
-    "viento": "S 5 km/h",
+    "icono": "☁️",
+    "descripcion": "Nubes altas",
+    "lluvia": "0%",
+    "viento": "N 5 km/h",
     "uv": "2"
   },
   "semana": [
-    {
-      "fecha": "2026-12-16",
-      "dia_semana": "Miércoles",
-      "fecha_corta": "16/12",
-      "t_max": "19",
-      "t_min": "7",
-      "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia escasa",
-      "lluvia": "55%",
-      "viento": "S 5 km/h",
-      "uv": "2"
-    },
     {
       "fecha": "2026-12-17",
       "dia_semana": "Jueves",
       "fecha_corta": "17/12",
       "t_max": "19",
       "t_min": "7",
-      "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia",
-      "lluvia": "100%",
-      "viento": "NO 15 km/h",
+      "icono": "☁️",
+      "descripcion": "Nubes altas",
+      "lluvia": "0%",
+      "viento": "N 5 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-18",
       "dia_semana": "Viernes",
       "fecha_corta": "18/12",
-      "t_max": "17",
+      "t_max": "18",
       "t_min": "5",
       "icono": "🌧️",
-      "descripcion": "Muy nuboso con lluvia",
-      "lluvia": "95%",
-      "viento": "SO 15 km/h",
+      "descripcion": "Intervalos nubosos con lluvia escasa",
+      "lluvia": "80%",
+      "viento": "SO 10 km/h",
       "uv": "1"
     },
     {
       "fecha": "2026-12-19",
       "dia_semana": "Sábado",
       "fecha_corta": "19/12",
-      "t_max": "19",
-      "t_min": "9",
+      "t_max": "20",
+      "t_min": "11",
       "icono": "🌧️",
       "descripcion": "Muy nuboso con lluvia",
       "lluvia": "100%",
-      "viento": "SO 15 km/h",
+      "viento": "SO 10 km/h",
       "uv": "2"
     },
     {
@@ -80,35 +68,47 @@
       "dia_semana": "Domingo",
       "fecha_corta": "20/12",
       "t_max": "17",
-      "t_min": "9",
+      "t_min": "7",
       "icono": "⛅",
       "descripcion": "Intervalos nubosos",
-      "lluvia": "45%",
+      "lluvia": "35%",
       "viento": "NO 15 km/h",
-      "uv": "1"
+      "uv": "2"
     },
     {
       "fecha": "2026-12-21",
       "dia_semana": "Lunes",
       "fecha_corta": "21/12",
-      "t_max": "16",
-      "t_min": "8",
-      "icono": "☁️",
-      "descripcion": "Nuboso",
+      "t_max": "17",
+      "t_min": "5",
+      "icono": "🌤️",
+      "descripcion": "Poco nuboso",
       "lluvia": "0%",
-      "viento": "N 10 km/h",
-      "uv": ""
+      "viento": "NO 10 km/h",
+      "uv": "2"
     },
     {
       "fecha": "2026-12-22",
       "dia_semana": "Martes",
       "fecha_corta": "22/12",
-      "t_max": "19",
-      "t_min": "9",
+      "t_max": "18",
+      "t_min": "7",
       "icono": "☁️",
       "descripcion": "Muy nuboso",
-      "lluvia": "20%",
-      "viento": "Flojo",
+      "lluvia": "30%",
+      "viento": "N 5 km/h",
+      "uv": ""
+    },
+    {
+      "fecha": "2026-12-23",
+      "dia_semana": "Miércoles",
+      "fecha_corta": "23/12",
+      "t_max": "20",
+      "t_min": "11",
+      "icono": "🌤️",
+      "descripcion": "Poco nuboso",
+      "lluvia": "5%",
+      "viento": "N 20 km/h",
       "uv": ""
     }
   ],
@@ -117,15 +117,15 @@
       "id": "ropa",
       "icono": "🧺",
       "titulo": "Tender la ropa",
-      "estado": "Desaconsejado",
-      "detalle": "Riesgo de precipitaciones"
+      "estado": "Aceptable",
+      "detalle": "Vigilar nubosidad por la tarde"
     },
     {
       "id": "coche",
       "icono": "🚗",
       "titulo": "Lavar el coche",
-      "estado": "Espera unos días",
-      "detalle": "Posible barro o lluvia"
+      "estado": "Muy recomendado",
+      "detalle": "Cielo limpio y sin calima"
     },
     {
       "id": "deporte",
@@ -146,10 +146,10 @@
     }
   ],
   "sol_luna": {
-    "orto": "08:23 h",
-    "ocaso": "18:04 h",
+    "orto": "08:24 h",
+    "ocaso": "18:05 h",
     "horas_luz": "9h 41m",
-    "fase_luna": "Cuarto Creciente (47%)",
+    "fase_luna": "Cuarto Creciente (58%)",
     "icono_luna": "🌓"
   },
   "embalses": {
@@ -175,14 +175,14 @@
       {
         "nombre": "Guadalteba",
         "capacidad": "153.3 hm³",
-        "embalsado": "143.7 hm³",
+        "embalsado": "143.8 hm³",
         "porcentaje": "93.8%"
       },
       {
         "nombre": "La Concepción",
         "capacidad": "57.5 hm³",
         "embalsado": "25.2 hm³",
-        "porcentaje": "43.8%"
+        "porcentaje": "43.7%"
       }
     ]
   }

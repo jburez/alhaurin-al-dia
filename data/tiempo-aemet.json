@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T14:28:01+01:00",
+  "actualizado": "2026-12-17T20:48:08+01:00",
   "fuente": "AEMET",
   "fuente_prediccion": "AEMET OpenData (predicción municipal)",
   "municipio": "Alhaurín el Grande",
@@ -23,7 +23,7 @@
     "icono": "☁️",
     "descripcion": "Nubes altas",
     "lluvia": "0%",
-    "viento": "N 5 km/h",
+    "viento": "NE 10 km/h",
     "uv": "2"
   },
   "semana": [
@@ -36,31 +36,31 @@
       "icono": "☁️",
       "descripcion": "Nubes altas",
       "lluvia": "0%",
-      "viento": "N 5 km/h",
+      "viento": "NE 10 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-18",
       "dia_semana": "Viernes",
       "fecha_corta": "18/12",
-      "t_max": "18",
+      "t_max": "19",
       "t_min": "5",
       "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia escasa",
+      "descripcion": "Nuboso con lluvia escasa",
       "lluvia": "80%",
-      "viento": "SO 10 km/h",
+      "viento": "SO 15 km/h",
       "uv": "1"
     },
     {
       "fecha": "2026-12-19",
       "dia_semana": "Sábado",
       "fecha_corta": "19/12",
-      "t_max": "20",
+      "t_max": "18",
       "t_min": "11",
       "icono": "🌧️",
       "descripcion": "Muy nuboso con lluvia",
       "lluvia": "100%",
-      "viento": "SO 10 km/h",
+      "viento": "SO 5 km/h",
       "uv": "2"
     },
     {
@@ -84,27 +84,27 @@
       "icono": "🌤️",
       "descripcion": "Poco nuboso",
       "lluvia": "0%",
-      "viento": "NO 10 km/h",
+      "viento": "N 10 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-22",
       "dia_semana": "Martes",
       "fecha_corta": "22/12",
-      "t_max": "18",
-      "t_min": "7",
+      "t_max": "17",
+      "t_min": "8",
       "icono": "☁️",
       "descripcion": "Muy nuboso",
-      "lluvia": "30%",
-      "viento": "N 5 km/h",
+      "lluvia": "40%",
+      "viento": "Flojo",
       "uv": ""
     },
     {
       "fecha": "2026-12-23",
       "dia_semana": "Miércoles",
       "fecha_corta": "23/12",
-      "t_max": "20",
-      "t_min": "11",
+      "t_max": "18",
+      "t_min": "8",
       "icono": "🌤️",
       "descripcion": "Poco nuboso",
       "lluvia": "5%",

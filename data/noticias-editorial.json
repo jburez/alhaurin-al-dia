@@ -5167,6 +5167,44 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://alhaurinelgrande.es/el-ayuntamiento-conoce-el-proyecto-de-la-futura-casa-hermandad-de-nuestro-padre-jesus-nazareno/"
   },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225396": {
+    "ai_attempts": 0,
+    "content_hash": "1dfa6f820dddb359759e38b65090fcc178a31d1b",
+    "date_modified": null,
+    "date_published": "2026-12-17T11:37:32+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "El Consistorio ya dispone de la subvención provincial, a la que sumará una aportación municipal de 200.000 euros para ejecutar la primera fase de la actuación, cuyo presupuesto asciende a.",
+      "descripcion": "El Consistorio ya dispone de la subvención provincial, a la que sumará una aportación municipal de 200.000 euros para ejecutar la primera fase de la actuación, cuyo presupuesto asciende a.",
+      "seo_keywords": [],
+      "titulo": "El Consistorio ya dispone de la subvención provincial, a la que sumará una aportación"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22539-edbb5f82",
+    "last_ai_attempt": null,
+    "pagina": "noticias/el-consistorio-ya-dispone-de-la-subvencion-provincial-a-la-que-sumara-una-aportacion.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/el-ayuntamiento-recibe-14-millones-de-euros-de-diputacion-para-iniciar-las-obras-de-mejora-de-la-carretera-de-villa-del-guadalhorce/"
+  },
+  "guid:ayuntamiento-alhaurin-el-grande:https://alhaurinelgrande.es/?p=225415": {
+    "ai_attempts": 0,
+    "content_hash": "d2ed514f8069f7ab714fed10a8d23ffeebe6996a",
+    "date_modified": null,
+    "date_published": "2026-12-17T12:34:50+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "El Poblado de Papá Noel cambia su ubicación al Pabellón 2 del Polideportivo Municipal los días 19 y 20 de diciembre debido a la previsión de lluvia. Además, la iniciativa.",
+      "descripcion": "El Poblado de Papá Noel cambia su ubicación al Pabellón 2 del Polideportivo Municipal los días 19 y 20 de diciembre debido a la previsión de lluvia. Además, la iniciativa.",
+      "seo_keywords": [],
+      "titulo": "Alhaurín el Grande concentra este fin de semana dos jornadas de actividades navideñas"
+    },
+    "ia_exitosa": false,
+    "id": "guid-ayuntamiento-alhaurin-el-grande-https-alhaurinelgrande-es-p-22541-714830ec",
+    "last_ai_attempt": null,
+    "pagina": "noticias/alhaurin-el-grande-concentra-este-fin-de-semana-dos-jornadas-de-actividades-navidenas.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://alhaurinelgrande.es/alhaurin-el-grande-concentra-este-fin-de-semana-dos-jornadas-de-actividades-navidenas-para-disfrutar-en-familia/"
+  },
   "guid:cd-alhaurino:https://web.clubdeportivoalhaurino.com/?p=1054": {
     "ai_attempts": 0,
     "content_hash": "bc00fd7fac4a0a07dca03a8a845f100cee1c4e04",
@@ -5632,6 +5670,25 @@
     "pagina": "noticias/juzgan-a-dos-acusados-de-robar-polluelos-de-rapaces-de-sus-nidos-en-malaga.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.diariosur.es/malaga/juzgan-acusados-robar-polluelos-rapaces-nidos-20261014184654-nt.html"
+  },
+  "guid:diario-sur-malaga:https://www.diariosur.es/malaga/niebla-provoca-desvios-sevilla-ralentiza-operaciones-aeropuerto-20261217100728-nt.html": {
+    "ai_attempts": 0,
+    "content_hash": "059cf96c3c993965203c6c7c4a967bc26f38a9a6",
+    "date_modified": null,
+    "date_published": "2026-12-17T09:34:50+00:00",
+    "editorial": {
+      "categoria": "Tráfico y Movilidad",
+      "cuerpo": "Se trata de un fenómeno que ocurre con cierta frecuencia en el Valle del Guadalhorce, aunque se prevé que levante a media mañana.",
+      "descripcion": "Se trata de un fenómeno que ocurre con cierta frecuencia en el Valle del Guadalhorce, aunque se prevé que levante a media mañana.",
+      "seo_keywords": [],
+      "titulo": "La niebla provoca desvíos a Sevilla y ralentiza las operaciones en el aeropuerto de Málaga"
+    },
+    "ia_exitosa": false,
+    "id": "guid-diario-sur-malaga-https-www-diariosur-es-malaga-niebla-provoca-de-356e95c0",
+    "last_ai_attempt": null,
+    "pagina": "noticias/la-niebla-provoca-desvios-a-sevilla-y-ralentiza-las-operaciones-en-el-aeropuerto-de-malaga.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.diariosur.es/malaga/niebla-provoca-desvios-sevilla-ralentiza-operaciones-aeropuerto-20261217100728-nt.html"
   },
   "guid:diario-sur-malaga:https://www.diariosur.es/malaga/primeras-movilizaciones-colegios-malaga-comedores-escolares-ninos-20261006173055-nt.html": {
     "ai_attempts": 1,
@@ -6421,6 +6478,25 @@
     "pagina": "noticias/el-valle-del-guadalhorce-aporta-sus-propuestas-para-definir-los-proyectos-estrategicos.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://valledelguadalhorce.com/el-valle-del-guadalhorce-aporta-sus-propuestas-para-definir-los-proyectos-estrategicos-de-futuro-de-la-comarca/"
+  },
+  "guid:gdr-valle-del-guadalhorce:https://valledelguadalhorce.com/?p=31839": {
+    "ai_attempts": 0,
+    "content_hash": "8fcf1f981e29c214f6a74a12aada7fbfd4ab831e",
+    "date_modified": null,
+    "date_published": "2026-12-17T09:23:58+00:00",
+    "editorial": {
+      "categoria": "Actualidad",
+      "cuerpo": "El Valle del Guadalhorce concentra más de 7.150 hectáreas de cultivo de cítricos y cerca del 30% de su producción La entrada Los Cítricos del Guadalhorce inician su campaña 2026 poniendo en valor su liderazgo productivo y su apuesta por la agricultura ecológica se publicó primero en Valle del Guadalhorce.",
+      "descripcion": "El Valle del Guadalhorce concentra más de 7.150 hectáreas de cultivo de cítricos y cerca del 30% de su producción La entrada Los Cítricos del Guadalhorce inician su campaña 2026 poniendo en valor su liderazgo productivo y su.",
+      "seo_keywords": [],
+      "titulo": "Los Cítricos del Guadalhorce inician su campaña 2026 poniendo en valor su liderazgo"
+    },
+    "ia_exitosa": false,
+    "id": "guid-gdr-valle-del-guadalhorce-https-valledelguadalhorce-com-p-31839-e89cbc34",
+    "last_ai_attempt": null,
+    "pagina": "noticias/los-citricos-del-guadalhorce-inician-su-campana-2026-poniendo-en-valor-su-liderazgo.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://valledelguadalhorce.com/los-citricos-del-guadalhorce-inician-su-campana-2026-poniendo-en-valor-su-liderazgo-productivo-y-su-apuesta-por-la-agricultura-ecologica/"
   },
   "guid:hermandad-nuestro-padre-jesus-nazareno:https://www.nuestropadrejesusnazareno.com/?p=33600": {
     "ai_attempts": 0,
@@ -9002,6 +9078,25 @@
     "pagina": "noticias/los-citricos-del-guadahorce-inician-su-campana-con-liderazgo-productivo-y-apuesta.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://revistalugardeencuentro.com/2026/12/16/los-citricos-del-guadahorce-inician-su-campana-con-liderazgo-productivo-y-apuesta-por-la-agricultura-ecologica/"
+  },
+  "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/?p=215727": {
+    "ai_attempts": 0,
+    "content_hash": "3b08ca86ebe15c87176cf55ec6af1fea1bbf4b6b",
+    "date_modified": null,
+    "date_published": "2026-12-17T06:45:23+00:00",
+    "editorial": {
+      "categoria": "Comercio y Empresa",
+      "cuerpo": "Tiempo de lectura aprox: 1 minutos, 22 segundosLa empresa Aceitunas Bravo, de Alhaurín el Grande, ha recibido un reconocimiento de la marca de calidad agroalimentaria Gusto del Sur por su trayectoria y su contribución al sector agroalimentario andaluz.\n\nLa firma alhaurina ha sido una de las cuatro empresas distinguidas en un encuentro empresarial celebrado este La entrada Aceitunas Bravo, de Alhaurín el Grande, recibe un reconocimiento de la marca Gusto del Sur se publicó primero en Revista Lugar de Encuentro.",
+      "descripcion": "Tiempo de lectura aprox: 1 minutos, 22 segundosLa empresa Aceitunas Bravo, de Alhaurín el Grande, ha recibido un reconocimiento de la marca de calidad agroalimentaria Gusto del Sur por su trayectoria y su contribución al sector.",
+      "seo_keywords": [],
+      "titulo": "Aceitunas Bravo, de Alhaurín el Grande, recibe un reconocimiento de la marca Gusto del Sur"
+    },
+    "ia_exitosa": false,
+    "id": "guid-revista-lugar-de-encuentro-https-revistalugardeencuentro-com-p-21-dc9dbd6c",
+    "last_ai_attempt": null,
+    "pagina": "noticias/aceitunas-bravo-de-alhaurin-el-grande-recibe-un-reconocimiento-de-la-marca-gusto-del-sur.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://revistalugardeencuentro.com/2026/12/17/aceitunas-bravo-alhaurin-el-grande-reconocimiento-gusto-del-sur/"
   },
   "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50576": {
     "ai_attempts": 0,

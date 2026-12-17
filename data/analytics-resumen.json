@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T03:31:33.040Z",
+  "actualizado": "2026-12-17T10:31:13.983Z",
   "visitas24h": 3,
   "paginasVistas24h": 3,
   "topPaginas": [
@@ -8,16 +8,16 @@
       "vistas": 7
     },
     {
-      "ruta": "/planes/",
-      "vistas": 4
-    },
-    {
       "ruta": "/farmacia-de-guardia/",
       "vistas": 4
     },
     {
-      "ruta": "/",
+      "ruta": "/planes/",
       "vistas": 4
+    },
+    {
+      "ruta": "/",
+      "vistas": 3
     },
     {
       "ruta": "/tiempo/",

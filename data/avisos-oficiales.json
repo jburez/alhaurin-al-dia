@@ -1,5 +1,21 @@
 [
   {
+    "id": "aemet-AFAZ612903VIRM1923",
+    "tipo": "meteorologico",
+    "nivel": "amarillo",
+    "titulo": "Aviso. Nivel amarillo. Vientos. Sol y Guadalhorce",
+    "descripcion": "Aviso de rachas máximas de nivel amarillo de 19:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
+    "fenomeno": "Vientos",
+    "zona": "Sol y Guadalhorce",
+    "inicio": "2026-12-19T19:00:00+01:00",
+    "fin": "2026-12-19T23:59:00+01:00",
+    "fuente": "AEMET",
+    "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218175913_AFAZ612903VIRM1923.xml",
+    "estado_ciclo_vida": "creado",
+    "actualizado_en": "2026-12-18T18:57:45+00:00",
+    "historial": []
+  },
+  {
     "id": "aemet-AFAZ612903COCO2011",
     "tipo": "meteorologico",
     "nivel": "amarillo",

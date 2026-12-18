@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:53:39.741Z",
+  "actualizado": "2026-12-18T23:59:56.335Z",
   "visitas24h": 3,
   "paginasVistas24h": 3,
   "topPaginas": [
@@ -8,15 +8,15 @@
       "vistas": 7
     },
     {
-      "ruta": "/farmacia-de-guardia/",
-      "vistas": 4
-    },
-    {
       "ruta": "/planes/",
       "vistas": 4
     },
     {
       "ruta": "/",
+      "vistas": 3
+    },
+    {
+      "ruta": "/farmacia-de-guardia/",
       "vistas": 3
     },
     {

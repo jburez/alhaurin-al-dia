@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-19T13:31:03+01:00",
+  "actualizado": "2026-12-19T20:10:26+01:00",
   "fuente": "AEMET",
-  "fuente_prediccion": "AEMET XML (municipios)",
+  "fuente_prediccion": "AEMET OpenData (predicción municipal)",
   "municipio": "Alhaurín el Grande",
   "item": {
     "id": "tiempo",
-    "icono": "☀️",
+    "icono": "🌧️",
     "titulo": "Tiempo",
     "valor": "Máx. 20º",
-    "detalle": "Despejado · Máx. 20º / Mín. 12º · Lluvia 0%",
+    "detalle": "Intervalos nubosos con lluvia escasa · Máx. 20º / Mín. 12º · Lluvia 100%",
     "estado": "ok",
     "fuente": "AEMET",
     "cta": "Ver AEMET",
@@ -20,10 +20,10 @@
     "fecha_corta": "19/12",
     "t_max": "20",
     "t_min": "12",
-    "icono": "☀️",
-    "descripcion": "Despejado",
-    "lluvia": "0%",
-    "viento": "Flojo",
+    "icono": "🌧️",
+    "descripcion": "Intervalos nubosos con lluvia escasa",
+    "lluvia": "100%",
+    "viento": "SO 5 km/h",
     "uv": "2"
   },
   "semana": [
@@ -33,10 +33,10 @@
       "fecha_corta": "19/12",
       "t_max": "20",
       "t_min": "12",
-      "icono": "☀️",
-      "descripcion": "Despejado",
-      "lluvia": "0%",
-      "viento": "Flojo",
+      "icono": "🌧️",
+      "descripcion": "Intervalos nubosos con lluvia escasa",
+      "lluvia": "100%",
+      "viento": "SO 5 km/h",
       "uv": "2"
     },
     {
@@ -72,7 +72,7 @@
       "icono": "🌧️",
       "descripcion": "Muy nuboso con lluvia escasa",
       "lluvia": "55%",
-      "viento": "C 0 km/h",
+      "viento": "C 5 km/h",
       "uv": "2"
     },
     {
@@ -117,15 +117,15 @@
       "id": "ropa",
       "icono": "🧺",
       "titulo": "Tender la ropa",
-      "estado": "Aceptable",
-      "detalle": "Vigilar nubosidad por la tarde"
+      "estado": "Desaconsejado",
+      "detalle": "Riesgo de precipitaciones"
     },
     {
       "id": "coche",
       "icono": "🚗",
       "titulo": "Lavar el coche",
-      "estado": "Muy recomendado",
-      "detalle": "Cielo limpio y sin calima"
+      "estado": "Espera unos días",
+      "detalle": "Posible barro o lluvia"
     },
     {
       "id": "deporte",
@@ -146,9 +146,9 @@
     }
   ],
   "sol_luna": {
-    "orto": "08:25 h",
-    "ocaso": "18:06 h",
-    "horas_luz": "9h 41m",
+    "orto": "08:26 h",
+    "ocaso": "18:05 h",
+    "horas_luz": "9h 39m",
     "fase_luna": "Luna Gibosa Creciente (78%)",
     "icono_luna": "🌔"
   },

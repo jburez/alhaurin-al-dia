@@ -1,15 +1,11 @@
 {
-  "actualizado": "2026-12-19T04:24:29.987Z",
-  "visitas24h": 3,
-  "paginasVistas24h": 3,
+  "actualizado": "2026-12-19T10:13:05.421Z",
+  "visitas24h": 1,
+  "paginasVistas24h": 1,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/calendario/",
       "vistas": 5
-    },
-    {
-      "ruta": "/farmacia-de-guardia/",
-      "vistas": 3
     },
     {
       "ruta": "/planes/",
@@ -18,6 +14,10 @@
     {
       "ruta": "/",
       "vistas": 3
+    },
+    {
+      "ruta": "/farmacia-de-guardia/",
+      "vistas": 2
     },
     {
       "ruta": "/noticias/horarios-y-programacion-navidad-alhaurin-el-grande-2026",

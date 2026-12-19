@@ -1799,6 +1799,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=QlAHfxpJT1w"
   },
+  "guid:atv-alhaurin-youtube:yt:video:RMBfnbWTu3Q": {
+    "ai_attempts": 0,
+    "content_hash": "f7edf262764b5bf91d8c169c6fd7ff44433716a2",
+    "date_modified": null,
+    "date_published": "2026-12-18T15:00:02+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "‘A pie de campo’, programa deportivo que trae toda la emoción, análisis y noticias del Club Deportivo Alhaurino de la mano de nuestro compañero José Luque ‘Canito’.",
+      "descripcion": "‘A pie de campo’, programa deportivo que trae toda la emoción, análisis y noticias del Club Deportivo Alhaurino de la mano de nuestro compañero José Luque ‘Canito’.",
+      "seo_keywords": [],
+      "titulo": "A pie de campo - Programa 9 (3ª Temporada)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-rmbfnbwtu3q-0bb18e79",
+    "last_ai_attempt": null,
+    "pagina": "noticias/a-pie-de-campo-programa-9-3-temporada.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=RMBfnbWTu3Q"
+  },
   "guid:atv-alhaurin-youtube:yt:video:RdRx09qxpZ8": {
     "ai_attempts": 3,
     "content_hash": "37411d8f28a2b8d7d0a4b12e4248a53f9f09185e",
@@ -2209,6 +2228,25 @@
     "pagina": "noticias/nuevo-columpio-en-villa-el-parque-infantil-de-la-plaza-mayor-de-villa-del-guadalhorce.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=YYq0WiZW4OI"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:Yz8Y2AVoOr4": {
+    "ai_attempts": 0,
+    "content_hash": "a4aa44e9e3f372ac4172c01f717f4f0c8d16e631",
+    "date_modified": null,
+    "date_published": "2026-12-18T14:00:44+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del viernes 18 de diciembre de 2026 en el Informativo de ATV. 1. CONCURSO DE BELENES Y ÁRBOLES La Casa de la Cultura acogió la gala del Concurso de Belenes y Árboles de Navidad de Alhaurín Televisión, que este año ha contado con 28 participantes: 16 árboles y 12 belenes.\n\nLa cita reconoció la creatividad y el trabajo de los concursantes con premios en distintas categorías y una novedad en su entrega: cheques-monedero de Fedelhorce, canjeables en comercios locales. 2.",
+      "descripcion": "1. CONCURSO DE BELENES Y ÁRBOLES La Casa de la Cultura acogió la gala del Concurso de Belenes y Árboles de Navidad de Alhaurín Televisión, que este año ha contado con 28 participantes: 16 árboles y 12 belenes. La cita reconoció.",
+      "seo_keywords": [],
+      "titulo": "Concurso de belenes y árboles la casa de la cultura acogió la gala del concurso"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-yz8y2avoor4-fca39060",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concurso-de-belenes-y-arboles-la-casa-de-la-cultura-acogio-la-gala-del-concurso.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=Yz8Y2AVoOr4"
   },
   "guid:atv-alhaurin-youtube:yt:video:Z53njSwrE6s": {
     "ai_attempts": 0,
@@ -3541,6 +3579,25 @@
     "pagina": "noticias/encendido-de-las-luces-de-navidad-en-villa-del-guadalhorce-2026.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=vqkz46rpEDA"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:vx8kvtonCpE": {
+    "ai_attempts": 0,
+    "content_hash": "7c20544884459f9a142ae608056e5528c3e0b795",
+    "date_modified": null,
+    "date_published": "2026-12-18T15:30:44+00:00",
+    "editorial": {
+      "categoria": "Fiestas y Tradiciones",
+      "cuerpo": "La asociación ALHMER celebró el pasado 4 de diciembre una merienda solidaria de Navidad en la carpa del recinto ferial de Alhaurín el Grande, organizada junto a la Concejalía de Fiestas y con la colaboración del Ayuntamiento y la Diputación de Málaga.\n\nUna iniciativa para recaudar fondos destinados a apoyar la labor de la entidad, que reunió a numerosos asistentes en una tarde de convivencia con chocolate, rosquillas y polvorones.",
+      "descripcion": "La asociación ALHMER celebró el pasado 4 de diciembre una merienda solidaria de Navidad en la carpa del recinto ferial de Alhaurín el Grande, organizada junto a la Concejalía de Fiestas y con la colaboración del Ayuntamiento y la.",
+      "seo_keywords": [],
+      "titulo": "Merienda de Navidad de Alhmer 2026. Con la participación de Alifara y la academia de Pepa"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-vx8kvtoncpe-b3134740",
+    "last_ai_attempt": null,
+    "pagina": "noticias/merienda-de-navidad-de-alhmer-2026-con-la-participacion-de-alifara-y-la-academia-de-pepa.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=vx8kvtonCpE"
   },
   "guid:atv-alhaurin-youtube:yt:video:wu7YcROOHkk": {
     "ai_attempts": 2,

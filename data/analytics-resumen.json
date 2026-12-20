@@ -1,8 +1,12 @@
 {
-  "actualizado": "2026-12-20T20:12:36.019Z",
+  "actualizado": "2026-12-20T23:32:10.811Z",
   "visitas24h": 9,
-  "paginasVistas24h": 9,
+  "paginasVistas24h": 12,
   "topPaginas": [
+    {
+      "ruta": "/guia-util/farmacias/farmacia-la-variante/",
+      "vistas": 5
+    },
     {
       "ruta": "/",
       "vistas": 4
@@ -12,12 +16,8 @@
       "vistas": 3
     },
     {
-      "ruta": "/tiempo",
-      "vistas": 2
-    },
-    {
-      "ruta": "/noticias/horarios-y-programacion-navidad-alhaurin-el-grande-2026",
-      "vistas": 2
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 3
     },
     {
       "ruta": "/noticias/belen-viviente-en-la-plaza-de-san-sebastian",

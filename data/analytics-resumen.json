@@ -1,18 +1,14 @@
 {
-  "actualizado": "2026-12-20T16:15:31.787Z",
+  "actualizado": "2026-12-20T20:12:36.019Z",
   "visitas24h": 9,
   "paginasVistas24h": 9,
   "topPaginas": [
-    {
-      "ruta": "/farmacia-de-guardia/",
-      "vistas": 4
-    },
     {
       "ruta": "/",
       "vistas": 4
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
+      "ruta": "/farmacia-de-guardia/",
       "vistas": 3
     },
     {
@@ -21,6 +17,10 @@
     },
     {
       "ruta": "/noticias/horarios-y-programacion-navidad-alhaurin-el-grande-2026",
+      "vistas": 2
+    },
+    {
+      "ruta": "/noticias/belen-viviente-en-la-plaza-de-san-sebastian",
       "vistas": 2
     }
   ]

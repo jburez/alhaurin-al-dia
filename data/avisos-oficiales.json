@@ -4,15 +4,15 @@
     "tipo": "meteorologico",
     "nivel": "amarillo",
     "titulo": "Aviso. Nivel amarillo. Costeros. Sol y Guadalhorce",
-    "descripcion": "Aviso de costeros de nivel amarillo de 16:00 19-12-2026 CET (UTC+1) a 11:59 20-12-2026 CET (UTC+1).",
+    "descripcion": "Aviso de costeros de nivel amarillo de 18:00 19-12-2026 CET (UTC+1) a 11:59 20-12-2026 CET (UTC+1).",
     "fenomeno": "Costeros",
     "zona": "Sol y Guadalhorce",
-    "inicio": "2026-12-19T16:00:00+01:00",
+    "inicio": "2026-12-19T18:00:00+01:00",
     "fin": "2026-12-20T11:59:00+01:00",
     "fuente": "AEMET",
     "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219080317_AFAZ612903COCO2011.xml",
     "estado_ciclo_vida": "actualizado",
-    "actualizado_en": "2026-12-19T14:15:02+00:00",
+    "actualizado_en": "2026-12-20T01:00:38+00:00",
     "historial": [
       {
         "nivel": "amarillo",
@@ -22,6 +22,15 @@
         "fin": "2026-12-20T11:59:00+01:00",
         "estado_ciclo_vida": "creado",
         "actualizado_en": "2026-12-18T00:42:47+00:00"
+      },
+      {
+        "nivel": "amarillo",
+        "titulo": "Aviso. Nivel amarillo. Costeros. Sol y Guadalhorce",
+        "descripcion": "Aviso de costeros de nivel amarillo de 16:00 19-12-2026 CET (UTC+1) a 11:59 20-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-19T16:00:00+01:00",
+        "fin": "2026-12-20T11:59:00+01:00",
+        "estado_ciclo_vida": "actualizado",
+        "actualizado_en": "2026-12-19T14:15:02+00:00"
       }
     ]
   },
@@ -30,15 +39,15 @@
     "tipo": "meteorologico",
     "nivel": "amarillo",
     "titulo": "Aviso. Nivel amarillo. Vientos. Sol y Guadalhorce",
-    "descripcion": "Aviso de rachas máximas de nivel amarillo de 16:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
+    "descripcion": "Aviso de rachas máximas de nivel amarillo de 18:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
     "fenomeno": "Vientos",
     "zona": "Sol y Guadalhorce",
-    "inicio": "2026-12-19T16:00:00+01:00",
+    "inicio": "2026-12-19T18:00:00+01:00",
     "fin": "2026-12-19T23:59:00+01:00",
     "fuente": "AEMET",
     "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219075244_AFAZ612903VIRM1923.xml",
     "estado_ciclo_vida": "actualizado",
-    "actualizado_en": "2026-12-19T07:58:19+00:00",
+    "actualizado_en": "2026-12-20T01:00:38+00:00",
     "historial": [
       {
         "nivel": "amarillo",
@@ -48,6 +57,15 @@
         "fin": "2026-12-19T23:59:00+01:00",
         "estado_ciclo_vida": "creado",
         "actualizado_en": "2026-12-18T18:57:45+00:00"
+      },
+      {
+        "nivel": "amarillo",
+        "titulo": "Aviso. Nivel amarillo. Vientos. Sol y Guadalhorce",
+        "descripcion": "Aviso de rachas máximas de nivel amarillo de 16:00 19-12-2026 CET (UTC+1) a 23:59 19-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-19T16:00:00+01:00",
+        "fin": "2026-12-19T23:59:00+01:00",
+        "estado_ciclo_vida": "actualizado",
+        "actualizado_en": "2026-12-19T07:58:19+00:00"
       }
     ]
   },

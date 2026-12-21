@@ -1,5 +1,21 @@
 [
   {
+    "id": "aemet-AFAZ612903COCO2215",
+    "tipo": "meteorologico",
+    "nivel": "amarillo",
+    "titulo": "Aviso. Nivel amarillo. Costeros. Sol y Guadalhorce",
+    "descripcion": "Aviso de costeros de nivel amarillo de 06:00 22-12-2026 CET (UTC+1) a 15:59 22-12-2026 CET (UTC+1).",
+    "fenomeno": "Costeros",
+    "zona": "Sol y Guadalhorce",
+    "inicio": "2026-12-22T06:00:00+01:00",
+    "fin": "2026-12-22T15:59:00+01:00",
+    "fuente": "AEMET",
+    "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221103011_AFAZ612903COCO2215.xml",
+    "estado_ciclo_vida": "creado",
+    "actualizado_en": "2026-12-21T19:02:11+00:00",
+    "historial": []
+  },
+  {
     "id": "aemet-AFAZ612903COCO2011",
     "tipo": "meteorologico",
     "nivel": "amarillo",

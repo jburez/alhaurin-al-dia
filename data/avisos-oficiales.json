@@ -1,19 +1,45 @@
 [
   {
+    "id": "aemet-AFAZ612903VIRM2219",
+    "tipo": "meteorologico",
+    "nivel": "amarillo",
+    "titulo": "Aviso. Nivel amarillo. Vientos. Sol y Guadalhorce",
+    "descripcion": "Aviso de rachas máximas de nivel amarillo de 14:00 22-12-2026 CET (UTC+1) a 19:59 22-12-2026 CET (UTC+1).",
+    "fenomeno": "Vientos",
+    "zona": "Sol y Guadalhorce",
+    "inicio": "2026-12-22T14:00:00+01:00",
+    "fin": "2026-12-22T19:59:00+01:00",
+    "fuente": "AEMET",
+    "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261222130722_AFAZ612903VIRM2219.xml",
+    "estado_ciclo_vida": "creado",
+    "actualizado_en": "2026-12-22T16:50:54+00:00",
+    "historial": []
+  },
+  {
     "id": "aemet-AFAZ612903COCO2215",
     "tipo": "meteorologico",
     "nivel": "amarillo",
     "titulo": "Aviso. Nivel amarillo. Costeros. Sol y Guadalhorce",
-    "descripcion": "Aviso de costeros de nivel amarillo de 06:00 22-12-2026 CET (UTC+1) a 15:59 22-12-2026 CET (UTC+1).",
+    "descripcion": "Aviso de costeros de nivel amarillo de 14:00 22-12-2026 CET (UTC+1) a 15:59 22-12-2026 CET (UTC+1).",
     "fenomeno": "Costeros",
     "zona": "Sol y Guadalhorce",
-    "inicio": "2026-12-22T06:00:00+01:00",
+    "inicio": "2026-12-22T14:00:00+01:00",
     "fin": "2026-12-22T15:59:00+01:00",
     "fuente": "AEMET",
-    "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261221103011_AFAZ612903COCO2215.xml",
-    "estado_ciclo_vida": "creado",
-    "actualizado_en": "2026-12-21T19:02:11+00:00",
-    "historial": []
+    "fuente_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261222102505_AFAZ612903COCO2215.xml",
+    "estado_ciclo_vida": "actualizado",
+    "actualizado_en": "2026-12-22T16:50:54+00:00",
+    "historial": [
+      {
+        "nivel": "amarillo",
+        "titulo": "Aviso. Nivel amarillo. Costeros. Sol y Guadalhorce",
+        "descripcion": "Aviso de costeros de nivel amarillo de 06:00 22-12-2026 CET (UTC+1) a 15:59 22-12-2026 CET (UTC+1).",
+        "inicio": "2026-12-22T06:00:00+01:00",
+        "fin": "2026-12-22T15:59:00+01:00",
+        "estado_ciclo_vida": "creado",
+        "actualizado_en": "2026-12-21T19:02:11+00:00"
+      }
+    ]
   },
   {
     "id": "aemet-AFAZ612903COCO2011",

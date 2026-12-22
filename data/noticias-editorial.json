@@ -410,6 +410,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=5RyGzFwBiZ8"
   },
+  "guid:atv-alhaurin-youtube:yt:video:5TcaQHf0F8U": {
+    "ai_attempts": 0,
+    "content_hash": "8440f85a4d6e4a5cc30f69272cf5b12bf7ee0f7e",
+    "date_modified": null,
+    "date_published": "2026-12-22T08:27:58+00:00",
+    "editorial": {
+      "categoria": "Deportes",
+      "cuerpo": "Este programa nos acerca a la primera edición de la carrera por montaña organizada por el Club Deportivo Fuente del Acebuche en homenaje a Antonio Francisco Morales, ‘El Mori’. Más de 620 corredores participaron en las dos modalidades de esta prueba, que recorrió algunos de los parajes más emblemáticos de la sierra de Alhaurín el Grande.\n\nConoceremos los detalles de la jornada, la valoración de sus organizadores y del concejal de Deportes, así como la victoria de Pablo Pérez.",
+      "descripcion": "Este programa nos acerca a la primera edición de la carrera por montaña organizada por el Club Deportivo Fuente del Acebuche en homenaje a Antonio Francisco Morales, ‘El Mori’. Más de 620 corredores participaron en las dos.",
+      "seo_keywords": [],
+      "titulo": "Carrera por montaña - Homenaje al \"Mori\""
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-5tcaqhf0f8u-e97e9c89",
+    "last_ai_attempt": null,
+    "pagina": "noticias/carrera-por-montana-homenaje-al-mori-2.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=5TcaQHf0F8U"
+  },
   "guid:atv-alhaurin-youtube:yt:video:5xTSV558EBA": {
     "ai_attempts": 3,
     "content_hash": "5b03818ed2d43dd313d76c93d5acf99ce373e8a2",
@@ -1817,6 +1836,25 @@
     "pagina": "noticias/noticias-atv-08-septiembre-2026-actualidad-de-alhaurin-el-grande.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=QlAHfxpJT1w"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:QpvMZLLKraU": {
+    "ai_attempts": 0,
+    "content_hash": "44a010d2257b77a3cb54cc8f916223a72699543d",
+    "date_modified": null,
+    "date_published": "2026-12-22T12:54:47+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del martes 22 de diciembre de 2026 en el Informativo de ATV. 1. PASO DE PEATONES ELEVADO El Ayuntamiento de Alhaurín el Grande ha finalizado la construcción de un paso de peatones elevado frente a la urbanización La Paca.\n\nLa actuación ha supuesto una inversión municipal de unos 50.000 euros 2. XIV CERTAMEN VILLANCICOS VILLA Villa del Guadalhorce recuperó su Certamen de Villancicos con la celebración de su decimocuarta edición, tras siete años de parón.\n\nEl encuentro, organizado por el Coro Rociero María Auxiliadora, reunió a siete coros y una pastoral, de Coín, Málaga y Alhaurín el Grande, que compartieron sus villancicos en la parroquia María Auxiliadora. 3.",
+      "descripcion": "1. PASO DE PEATONES ELEVADO El Ayuntamiento de Alhaurín el Grande ha finalizado la construcción de un paso de peatones elevado frente a la urbanización La Paca. La actuación ha supuesto una inversión municipal de unos 50.000.",
+      "seo_keywords": [],
+      "titulo": "Paso de peatones elevado el ayuntamiento de alhaurín el grande ha finalizado"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-qpvmzllkrau-bb0479ca",
+    "last_ai_attempt": null,
+    "pagina": "noticias/paso-de-peatones-elevado-el-ayuntamiento-de-alhaurin-el-grande-ha-finalizado.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=QpvMZLLKraU"
   },
   "guid:atv-alhaurin-youtube:yt:video:RMBfnbWTu3Q": {
     "ai_attempts": 0,
@@ -10890,5 +10928,81 @@
     "pagina": "noticias/inauguracion-del-arbol-de-navidad-de-frutas-y-verduras-mas-grande-del-mundo-2.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://rtvalhaurinelgrande.com/inauguracion-del-arbol-de-navidad-de-frutas-y-verduras-mas-grande-del-mundo-chef-ariel-leguiza/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50863": {
+    "ai_attempts": 0,
+    "content_hash": "0c3810ece9dca16232b4cdd65540cadaf7b8fbf6",
+    "date_modified": null,
+    "date_published": "2026-12-22T12:38:42+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "La Casa de la Cultura de Alhaurín el Grande acogió el acto de clausura de la segunda edición del proyecto «Itinerarios de formación e inserción de las personas inmigrantes para su inclusión sociolaboral», organizado por la asociación CODENAF.\n\nUna iniciativa que, con la colaboración de ECILIMP y el apoyo de la Fundación La Caixa y La entrada Acto de clausura del curso de CODENAF aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La Casa de la Cultura de Alhaurín el Grande acogió el acto de clausura de la segunda edición del proyecto «Itinerarios de formación e inserción de las personas inmigrantes para su inclusión sociolaboral», organizado por la.",
+      "seo_keywords": [],
+      "titulo": "Acto de clausura del curso de CODENAF"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50863-1cde97af",
+    "last_ai_attempt": null,
+    "pagina": "noticias/acto-de-clausura-del-curso-de-codenaf.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/acto-de-clausura-del-curso-de-codenaf/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50866": {
+    "ai_attempts": 0,
+    "content_hash": "a0774265ee5243b104399ca3a4166fc145c21fa9",
+    "date_modified": null,
+    "date_published": "2026-12-22T12:44:16+00:00",
+    "editorial": {
+      "categoria": "Fiestas y Tradiciones",
+      "cuerpo": "La asociación ALHMER celebró el pasado 4 de diciembre una merienda solidaria de Navidad en la carpa del recinto ferial de Alhaurín el Grande, organizada junto a la Concejalía de Fiestas y con la colaboración del Ayuntamiento y la Diputación de Málaga.\n\nUna iniciativa para recaudar fondos destinados a apoyar la labor de la entidad, La entrada Merienda de Navidad de Alhmer 2026. Con la participación de Alifara y la academia de Pepa Manzanares aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La asociación ALHMER celebró el pasado 4 de diciembre una merienda solidaria de Navidad en la carpa del recinto ferial de Alhaurín el Grande, organizada junto a la Concejalía de Fiestas y con la colaboración del Ayuntamiento y la.",
+      "seo_keywords": [],
+      "titulo": "Merienda de Navidad de Alhmer 2026. Con la participación de Alifara y la academia de Pepa"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50866-0fe0059b",
+    "last_ai_attempt": null,
+    "pagina": "noticias/merienda-de-navidad-de-alhmer-2026-con-la-participacion-de-alifara-y-la-academia-de-pepa.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/merienda-de-navidad-de-alhmer-2026-con-la-participacion-de-alifara-y-la-academia-de-pepa-manzanares/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50869": {
+    "ai_attempts": 0,
+    "content_hash": "8a1a9f47661b072bc78e2acc28069cb6e23d8163",
+    "date_modified": null,
+    "date_published": "2026-12-22T12:47:20+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "UNOS 70 ALUMNOS DE LA ACADEMIA MÚSICA Y MÚSICOS DE ALHAURÍN EL GRANDE HAN CELEBRADO SU GALA DE NAVIDAD CON UN ENCUENTRO EN LA BIBLIOTECA MUNICIPAL EN EL QUE ESTUDIANTES DE MÚSICA DE DISTINTAS EDADES HAN MOSTRADO SUS HABILIDADES SOBRE EL ESCENARIO.\n\nDESDE LOS MÁS PEQUEÑOS HASTA ADULTOS, EL ESCENARIO REUNIÓ A LOS DISCIPULOS DE La entrada La academia Música y Músicos Dance de Alhaurín el Grande celebra su Gala de Navidad aparece en RTV Alhaurín el Grande.",
+      "descripcion": "UNOS 70 ALUMNOS DE LA ACADEMIA MÚSICA Y MÚSICOS DE ALHAURÍN EL GRANDE HAN CELEBRADO SU GALA DE NAVIDAD CON UN ENCUENTRO EN LA BIBLIOTECA MUNICIPAL EN EL QUE ESTUDIANTES DE MÚSICA DE DISTINTAS EDADES HAN MOSTRADO SUS HABILIDADES.",
+      "seo_keywords": [],
+      "titulo": "La academia Música y Músicos Dance de Alhaurín el Grande celebra su Gala de Navidad"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50869-b4ae6290",
+    "last_ai_attempt": null,
+    "pagina": "noticias/la-academia-musica-y-musicos-dance-de-alhaurin-el-grande-celebra-su-gala-de-navidad-2.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/la-academia-musica-y-musicos-dance-de-alhaurin-el-grande-celebra-su-gala-de-navidad/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50872": {
+    "ai_attempts": 0,
+    "content_hash": "9eb925dc091be9761ac1dcd2bfa5100178a81c59",
+    "date_modified": null,
+    "date_published": "2026-12-22T12:53:24+00:00",
+    "editorial": {
+      "categoria": "Deportes",
+      "cuerpo": "Este programa nos acerca a la primera edición de la carrera por montaña organizada por el Club Deportivo Fuente del Acebuche en homenaje a Antonio Francisco Morales, ‘El Mori’.",
+      "descripcion": "Este programa nos acerca a la primera edición de la carrera por montaña organizada por el Club Deportivo Fuente del Acebuche en homenaje a Antonio Francisco Morales, ‘El Mori’. Más de 620 corredores participaron en las dos.",
+      "seo_keywords": [],
+      "titulo": "Carrera por montaña – Homenaje al «Mori»"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50872-9df8b664",
+    "last_ai_attempt": null,
+    "pagina": "noticias/carrera-por-montana-homenaje-al-mori.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/carrera-por-montana-homenaje-al-mori-cd-fuente-del-acebuche/"
   }
 }

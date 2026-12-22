@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-22T15:21:29+01:00",
+  "actualizado": "2026-12-22T21:53:54+01:00",
   "fuente": "AEMET",
-  "fuente_prediccion": "AEMET OpenData (predicción municipal)",
+  "fuente_prediccion": "AEMET XML (municipios)",
   "municipio": "Alhaurín el Grande",
   "item": {
     "id": "tiempo",
-    "icono": "☁️",
+    "icono": "☀️",
     "titulo": "Tiempo",
     "valor": "Máx. 19º",
-    "detalle": "Nuboso · Máx. 19º / Mín. 10º · Lluvia 45%",
+    "detalle": "Despejado · Máx. 19º / Mín. 10º · Lluvia 0%",
     "estado": "ok",
     "fuente": "AEMET",
     "cta": "Ver AEMET",
@@ -20,10 +20,10 @@
     "fecha_corta": "22/12",
     "t_max": "19",
     "t_min": "10",
-    "icono": "☁️",
-    "descripcion": "Nuboso",
-    "lluvia": "45%",
-    "viento": "NO 25 km/h",
+    "icono": "☀️",
+    "descripcion": "Despejado",
+    "lluvia": "0%",
+    "viento": "Flojo",
     "uv": "2"
   },
   "semana": [
@@ -33,10 +33,10 @@
       "fecha_corta": "22/12",
       "t_max": "19",
       "t_min": "10",
-      "icono": "☁️",
-      "descripcion": "Nuboso",
-      "lluvia": "45%",
-      "viento": "NO 25 km/h",
+      "icono": "☀️",
+      "descripcion": "Despejado",
+      "lluvia": "0%",
+      "viento": "Flojo",
       "uv": "2"
     },
     {
@@ -44,11 +44,11 @@
       "dia_semana": "Miércoles",
       "fecha_corta": "23/12",
       "t_max": "18",
-      "t_min": "8",
-      "icono": "🌤️",
-      "descripcion": "Poco nuboso",
+      "t_min": "9",
+      "icono": "☀️",
+      "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "N 15 km/h",
+      "viento": "N 20 km/h",
       "uv": "2"
     },
     {
@@ -56,11 +56,11 @@
       "dia_semana": "Jueves",
       "fecha_corta": "24/12",
       "t_max": "16",
-      "t_min": "6",
-      "icono": "🌤️",
-      "descripcion": "Poco nuboso",
+      "t_min": "7",
+      "icono": "☀️",
+      "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "E 15 km/h",
+      "viento": "SE 10 km/h",
       "uv": "2"
     },
     {
@@ -72,19 +72,19 @@
       "icono": "☀️",
       "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "E 10 km/h",
+      "viento": "NE 5 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-26",
       "dia_semana": "Sábado",
       "fecha_corta": "26/12",
-      "t_max": "22",
-      "t_min": "8",
+      "t_max": "23",
+      "t_min": "9",
       "icono": "☀️",
       "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "Flojo",
+      "viento": "C 0 km/h",
       "uv": "2"
     },
     {
@@ -96,19 +96,19 @@
       "icono": "⛅",
       "descripcion": "Intervalos nubosos",
       "lluvia": "10%",
-      "viento": "E 5 km/h",
+      "viento": "NE 5 km/h",
       "uv": ""
     },
     {
       "fecha": "2026-12-28",
       "dia_semana": "Lunes",
       "fecha_corta": "28/12",
-      "t_max": "18",
-      "t_min": "7",
+      "t_max": "16",
+      "t_min": "8",
       "icono": "🌧️",
-      "descripcion": "Intervalos nubosos con lluvia escasa",
-      "lluvia": "55%",
-      "viento": "E 5 km/h",
+      "descripcion": "Muy nuboso con lluvia escasa",
+      "lluvia": "60%",
+      "viento": "E 15 km/h",
       "uv": ""
     }
   ],
@@ -117,15 +117,15 @@
       "id": "ropa",
       "icono": "🧺",
       "titulo": "Tender la ropa",
-      "estado": "Desaconsejado",
-      "detalle": "Riesgo de precipitaciones"
+      "estado": "Aceptable",
+      "detalle": "Vigilar nubosidad por la tarde"
     },
     {
       "id": "coche",
       "icono": "🚗",
       "titulo": "Lavar el coche",
-      "estado": "Espera unos días",
-      "detalle": "Posible barro o lluvia"
+      "estado": "Muy recomendado",
+      "detalle": "Cielo limpio y sin calima"
     },
     {
       "id": "deporte",

@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-23T07:11:16.521Z",
-  "visitas24h": 2,
-  "paginasVistas24h": 2,
+  "actualizado": "2026-12-23T14:51:07.815Z",
+  "visitas24h": 1,
+  "paginasVistas24h": 1,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/farmacia-la-variante/",
@@ -9,18 +9,18 @@
     },
     {
       "ruta": "/",
-      "vistas": 4
+      "vistas": 3
     },
     {
       "ruta": "/noticias/belen-viviente-en-la-plaza-de-san-sebastian",
       "vistas": 2
     },
     {
-      "ruta": "/avisos/",
+      "ruta": "/farmacia-de-guardia/",
       "vistas": 2
     },
     {
-      "ruta": "/farmacia-de-guardia/",
+      "ruta": "/boletin-oficial/",
       "vistas": 2
     }
   ]

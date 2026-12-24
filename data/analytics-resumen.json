@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-24T06:42:46.608Z",
-  "visitas24h": 2,
-  "paginasVistas24h": 2,
+  "actualizado": "2026-12-24T14:23:30.577Z",
+  "visitas24h": 3,
+  "paginasVistas24h": 3,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/farmacia-la-variante/",
@@ -16,11 +16,11 @@
       "vistas": 2
     },
     {
-      "ruta": "/farmacia-de-guardia/",
+      "ruta": "/planes/",
       "vistas": 2
     },
     {
-      "ruta": "/boletin-oficial/",
+      "ruta": "/guia-util/farmacias/",
       "vistas": 2
     }
   ]

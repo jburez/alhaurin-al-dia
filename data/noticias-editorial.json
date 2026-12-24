@@ -619,6 +619,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=9Jjjfg07sSU"
   },
+  "guid:atv-alhaurin-youtube:yt:video:A7blLSTUDpw": {
+    "ai_attempts": 0,
+    "content_hash": "1a2c90e1863c26e01958da4878dd463dd4da15df",
+    "date_modified": null,
+    "date_published": "2026-12-23T15:30:32+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El PSOE de Alhaurín el Grande presenta su nueva imagen de cara a las elecciones municipales de mayo de 2027. Bajo el eslogan «Alhaurín en positivo», José María Díaz dio a conocer la línea de comunicación de la candidatura.\n\nLa iniciativa incluye la puesta en marcha de la web alhaurinenpositivo.es y un canal de WhatsApp para recoger propuestas de vecinos y colectivos. Además, los socialistas anuncian que recorrerán el municipio puerta a puerta y mantendrán reuniones con asociaciones y colectivos para recoger aportaciones de cara a la elaboración de su programa electoral.",
+      "descripcion": "El PSOE de Alhaurín el Grande presenta su nueva imagen de cara a las elecciones municipales de mayo de 2027. Bajo el eslogan «Alhaurín en positivo», José María Díaz dio a conocer la línea de comunicación de la candidatura. La.",
+      "seo_keywords": [],
+      "titulo": "Presentación de la campaña \"Alhaurín en positivo\" del PSOE Alhaurín el Grande"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-a7bllstudpw-a947ddd3",
+    "last_ai_attempt": null,
+    "pagina": "noticias/presentacion-de-la-campana-alhaurin-en-positivo-del-psoe-alhaurin-el-grande.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=A7blLSTUDpw"
+  },
   "guid:atv-alhaurin-youtube:yt:video:AaOjzomASoo": {
     "ai_attempts": 4,
     "content_hash": "8d1253c5bdca08f0d3ba82c037bdabf6a1d76602",
@@ -3191,6 +3210,25 @@
     "pagina": "noticias/segunda-fase-1-8-millones-el-ayuntamiento-anuncia-que-solicitara-1-8-millones-de-euros.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=lbt79XPIZh4"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:mLct9fI32iY": {
+    "ai_attempts": 0,
+    "content_hash": "72c1e5ab8ec75ef36421119797670e14aa6fcda1",
+    "date_modified": null,
+    "date_published": "2026-12-24T11:30:36+00:00",
+    "editorial": {
+      "categoria": "Fiestas y Tradiciones",
+      "cuerpo": "La Cofradía de la Santa Vera Cruz celebró el pasado 13 de diciembre el primero de los conciertos de Navidad programados en Alhaurín el Grande. Una cita musical en la que participaron la coral, el coro infantil \"Aromas de mayo\" y la agrupación músico-cultural \"La Pepa\", a la que se unió la banda escuela de la cofradía.\n\nEl concierto comenzó con la intervención de la concejala de Cultura, Marina Maldonado, que dedicó unas palabras a glosar el significado de la Navidad y felicitó a la cofradía por esta iniciativa. La primera parte estuvo protagonizada por la coral de la Santa Vera Cruz, dirigida por Juan Jesús Serrano.\n\nLa formación interpretó tres temas: \"El mejor de los nacidos\", \"El romero fue su cuna\" y \"Ya llega la Navidad\". A continuación, dio paso al coro \"Aromas de mayo\", integrado por los más pequeños, que ofreció un popurrí de villancicos populares.",
+      "descripcion": "La Cofradía de la Santa Vera Cruz celebró el pasado 13 de diciembre el primero de los conciertos de Navidad programados en Alhaurín el Grande. Una cita musical en la que participaron la coral, el coro infantil \"Aromas de mayo\" y.",
+      "seo_keywords": [],
+      "titulo": "Concierto de Navidad 2026 de la Cofradía de la Santa Vera Cruz"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-mlct9fi32iy-41a32b5c",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-de-navidad-2026-de-la-cofradia-de-la-santa-vera-cruz.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=mLct9fI32iY"
   },
   "guid:atv-alhaurin-youtube:yt:video:mUG2Xs-Zpy0": {
     "ai_attempts": 4,

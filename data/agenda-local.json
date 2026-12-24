@@ -1,52 +1,8 @@
 {
-  "actualizado": "2026-12-24T00:33:59.208Z",
-  "resumen": "Agenda local de Alhaurín el Grande. 115 eventos próximos.",
+  "actualizado": "2026-12-24T07:40:11.418180+01:00",
+  "resumen": "Agenda local de Alhaurín el Grande. 110 eventos próximos.",
+  "ical_url": "",
   "eventos": [
-    {
-      "id": "alhaurinhoy-5741",
-      "tipo": "Deportes",
-      "icono": "⚽",
-      "titulo": "⚽️ CD ALHAURINO – Torre del Mar",
-      "descripcion": "📣🔵 JORNADA 11: UD TORRE DEL MAR ⚽️ 👉 Este domingo necesitamos todo vuestro apoyo, desde el minuto 1. Queda cancelado el medio día del club. Os esperamos a todos para que el equipo os sienta y que r...",
-      "lugar": "",
-      "inicio": "2026-11-23T12:15:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/cd-alhaurino-torre-del-mar-%e2%9a%bd%ef%b8%8f/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-9489",
-      "tipo": "Cultos y procesiones",
-      "icono": "⛪",
-      "titulo": "XLVII ALMUERZO DE HERMANDAD 💚",
-      "descripcion": "Desde la Cofradía informamos que este próximo lunes estarán disponibles las entradas del XLVII Almuerzo de Hermandad, que tendrá lugar el domingo día 23 de noviembre en el restaurante “La lonja de ...",
-      "lugar": "",
-      "inicio": "2026-11-23T20:00:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/xlvii-almuerzo-de-hermandad-%f0%9f%92%9a/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-5035",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "Djangocamp Malaga 🎶 Manoushe 2025 🎸 🎻",
-      "descripcion": "Desvelamos el cartel del Málaga Manouche 2025! •🗓️ Cuándo? 21, 22 y 23 de noviembre. •🏠 Dónde? @tottam.experience Y lo más importante, los tutores de esta edición son: @adrien.tarraga a la guitarra...",
-      "lugar": "",
-      "inicio": "2026-11-23T20:00:00+02:00",
-      "fin": "",
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/djangocamp-%f0%9f%8e%b8-%f0%9f%8e%bb-malaga-manoushe-2025/",
-      "activo": true,
-      "fuente": "alhaurinhoy"
-    },
     {
       "id": "alhaurinhoy-9929",
       "tipo": "Ocio",
@@ -601,6 +557,22 @@
       "url": "https://www.alhaurinhoy.es/Eventos/cata-de-vinos-%f0%9f%8d%b7%f0%9f%8e%84/",
       "activo": true,
       "fuente": "alhaurinhoy"
+    },
+    {
+      "id": "alhaurinhoy-9794",
+      "tipo": "Música en vivo",
+      "icono": "🎵",
+      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
+      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
+      "lugar": "",
+      "inicio": "2026-11-28T17:00:00.000Z",
+      "fin": null,
+      "estado": "neutral",
+      "cta": "Ver en alhaurinhoy.es",
+      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
+      "activo": true,
+      "fuente": "alhaurinhoy",
+      "gestionado": true
     },
     {
       "id": "alhaurinhoy-9934",
@@ -1681,54 +1653,6 @@
       "url": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84%e2%9c%a8-bienvenida-2027-%e2%9c%a8%f0%9f%8e%84/",
       "activo": true,
       "fuente": "alhaurinhoy"
-    },
-    {
-      "id": "alhaurinhoy-12366",
-      "tipo": "Cine",
-      "icono": "🎬",
-      "titulo": "Cine de Verano 🎬 SIN INSTRUCCIONES",
-      "descripcion": "🎬 ¡ATENCIÓN! ¡Cartelera actualizada de las Noches de Cine en Alhaurín el Grande! 🍿✨ 🌙 Entrada gratuita. 🪑 Trae tu silla y disfruta del mejor cine de verano al aire libre. 🌭 Además, habrá puestos de...",
-      "lugar": "",
-      "inicio": "2026-07-21T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/cine-de-verano-%f0%9f%8e%ac-sin-instrucciones/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9794",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar 🥂 🎶 CROOKS & ALEJADOS 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-28T17:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-crooks-alejados-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
-    },
-    {
-      "id": "alhaurinhoy-9797",
-      "tipo": "Música en vivo",
-      "icono": "🎵",
-      "titulo": "30° Aniversario Zeppelin Bar🥂 🎶 DABUTEN 🎶",
-      "descripcion": "Zeppelian@s!!!!!!! ¡¡¡¡ Se acerca nuestro XXX ANIVERSARIO!!!!!!!!! ¡¡¡¡¡30 años no se cumplen todos los días!!!!! ZEPPELIN BAR está de aniversario y queremos celebrarlo contigo!!!! Habrá música en ...",
-      "lugar": "",
-      "inicio": "2026-11-23T18:00:00.000Z",
-      "fin": null,
-      "estado": "neutral",
-      "cta": "Ver en alhaurinhoy.es",
-      "url": "https://www.alhaurinhoy.es/Eventos/30-aniversario-%f0%9f%a5%82-%f0%9f%8e%b6-dabueten-%f0%9f%8e%b6/",
-      "activo": true,
-      "fuente": "alhaurinhoy",
-      "gestionado": true
     }
   ]
 }

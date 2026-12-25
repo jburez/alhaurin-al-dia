@@ -1837,6 +1837,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=PtkCYBIxwK4"
   },
+  "guid:atv-alhaurin-youtube:yt:video:Q5jF8veQgCo": {
+    "ai_attempts": 0,
+    "content_hash": "52f33b2e01625661561840856863ee1d7b15366d",
+    "date_modified": null,
+    "date_published": "2026-12-24T14:30:14+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "La música y las tradiciones fueron protagonistas del XIII Encuentro de Pastorales de Alhaurín el Grande. Una cita organizada por el Ayuntamiento y la Asociación Peña Hargasfal que contó con la participación de cuatro agrupaciones: Alifara, Las Lagunas, El Chorro y El Puerto.\n\nLa tradición de las pastorales tiene una larga vinculación con la cultura popular andaluza y, especialmente, con la celebración de la Navidad. Estas agrupaciones mantienen una forma de expresión musical que ha pasado de generación en generación y que, tradicionalmente, ha estado ligada a los encuentros vecinales y las reuniones familiar para anunciar la llegada de estas fiestas.",
+      "descripcion": "La música y las tradiciones fueron protagonistas del XIII Encuentro de Pastorales de Alhaurín el Grande. Una cita organizada por el Ayuntamiento y la Asociación Peña Hargasfal que contó con la participación de cuatro.",
+      "seo_keywords": [],
+      "titulo": "XIII Encuentro de pastorales Villa de Alhaurín el Grande (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-q5jf8veqgco-f07830c6",
+    "last_ai_attempt": null,
+    "pagina": "noticias/xiii-encuentro-de-pastorales-villa-de-alhaurin-el-grande-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=Q5jF8veQgCo"
+  },
   "guid:atv-alhaurin-youtube:yt:video:QeWtaHyy38k": {
     "ai_attempts": 4,
     "content_hash": "3b0ba0004fd9fc37d1a6c9fb0fe5eea192953bdd",
@@ -2966,6 +2985,25 @@
     "pagina": "noticias/mejoras-en-caminos-rurales-la-concejalia-de-obras-publicas-hace-seguimiento.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=hULeurVfHhg"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:i_-1YASyhmI": {
+    "ai_attempts": 0,
+    "content_hash": "d7b6252cf606891e240a9f31f40bb69218601de8",
+    "date_modified": null,
+    "date_published": "2026-12-25T11:30:17+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "El Teatro Municipal Antonio Gala el pasado sábado 19 de diciembre el concierto de Navidad de la Hermandad de Nuestro Padre Jesús Nazareno, los moraos. La concejala de Cultura, Marina Maldonado, fue la encargada de abrir el acto organizado por el Ayuntamiento con unas palabras de bienvenida en las que destacó la labor de la hermandad y trasladó sus mejores desos para estas fechas.",
+      "descripcion": "El Teatro Municipal Antonio Gala el pasado sábado 19 de diciembre el concierto de Navidad de la Hermandad de Nuestro Padre Jesús Nazareno, los moraos. Una cita musical que contó con la participación del coro de la hermandad.",
+      "seo_keywords": [],
+      "titulo": "Concierto de Navidad 2026 de la Hermandad de Nuestro Padre Jesús Nazareno"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-i-1yasyhmi-f8d40e43",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-de-navidad-2026-de-la-hermandad-de-nuestro-padre-jesus-nazareno.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=i_-1YASyhmI"
   },
   "guid:atv-alhaurin-youtube:yt:video:imQi91z5oGQ": {
     "ai_attempts": 0,

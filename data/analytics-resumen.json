@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-25T00:09:11.839Z",
-  "visitas24h": 41,
-  "paginasVistas24h": 41,
+  "actualizado": "2026-12-25T05:51:46.477Z",
+  "visitas24h": 63,
+  "paginasVistas24h": 63,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/farmacia-la-variante/",
@@ -12,16 +12,16 @@
       "vistas": 4
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 3
-    },
-    {
       "ruta": "/boletin-oficial/",
       "vistas": 3
     },
     {
-      "ruta": "/contacto/",
-      "vistas": 2
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 3
+    },
+    {
+      "ruta": "/guia-util/farmacias/",
+      "vistas": 3
     }
   ]
 }

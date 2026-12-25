@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-25T12:49:41.787Z",
-  "visitas24h": 66,
-  "paginasVistas24h": 66,
+  "actualizado": "2026-12-25T19:07:31.464Z",
+  "visitas24h": 68,
+  "paginasVistas24h": 68,
   "topPaginas": [
     {
       "ruta": "/guia-util/farmacias/farmacia-la-variante/",
       "vistas": 5
     },
     {
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 4
+    },
+    {
       "ruta": "/",
       "vistas": 4
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 3
-    },
-    {
       "ruta": "/guia-util/farmacias/",
-      "vistas": 3
+      "vistas": 4
     },
     {
-      "ruta": "/noticias/merienda-navidena-2026-cofradia-de-la-santa-vera-cruz",
+      "ruta": "/planes/",
       "vistas": 3
     }
   ]

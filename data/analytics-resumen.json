@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-26T09:52:28.885Z",
-  "visitas24h": 5,
-  "paginasVistas24h": 5,
+  "actualizado": "2026-12-26T15:58:07.580Z",
+  "visitas24h": 11,
+  "paginasVistas24h": 13,
   "topPaginas": [
     {
-      "ruta": "/",
+      "ruta": "/avisos/",
       "vistas": 5
     },
     {
@@ -20,8 +20,8 @@
       "vistas": 4
     },
     {
-      "ruta": "/noticias/merienda-navidena-2026-cofradia-de-la-santa-vera-cruz",
-      "vistas": 3
+      "ruta": "/planes/",
+      "vistas": 4
     }
   ]
 }

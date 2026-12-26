@@ -2944,6 +2944,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=fN4k5CfdFn4"
   },
+  "guid:atv-alhaurin-youtube:yt:video:fjW6BvUJcIw": {
+    "ai_attempts": 0,
+    "content_hash": "37a49f6a2be036f490849d3389ec4f2287c687d2",
+    "date_modified": null,
+    "date_published": "2026-12-25T14:30:17+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "La Hermandad de Nuestro Padre Jesús Nazareno, conocida popularmente como los Moraos, celebró el domingo 20 de diciembre una nueva edición de su tradicional Belén Viviente en la plaza de San Sebastián de Alhaurín el Grande.\n\nEn este programa especial repasamos una jornada que contó con una participación infantil sin precedentes y en la que niños y niñas dieron vida a los distintos personajes y escenas del nacimiento de Jesús. La cita estuvo acompañada de la música de la Pastoral Alifara, la elaboración de buñuelos y chocolate y el reconocimiento a personas vinculadas a esta iniciativa.",
+      "descripcion": "La Hermandad de Nuestro Padre Jesús Nazareno, conocida popularmente como los Moraos, celebró el domingo 20 de diciembre una nueva edición de su tradicional Belén Viviente en la plaza de San Sebastián de Alhaurín el Grande. En.",
+      "seo_keywords": [],
+      "titulo": "Belén viviente de la Hermandad Nuestro Padre Jesús Nazareno (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-fjw6bvujciw-4700ce42",
+    "last_ai_attempt": null,
+    "pagina": "noticias/belen-viviente-de-la-hermandad-nuestro-padre-jesus-nazareno-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=fjW6BvUJcIw"
+  },
   "guid:atv-alhaurin-youtube:yt:video:g_jzYvj2BW8": {
     "ai_attempts": 0,
     "content_hash": "520cbeaba63cbc5d05ef68251fe01232105a36f6",
@@ -3343,6 +3362,25 @@
     "pagina": "noticias/planeatv-agenda-cultural-de-alhaurin-el-grande-para-los-proximos-dias.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=ndVU5cwS_l8"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:o3ZOgu18BNc": {
+    "ai_attempts": 0,
+    "content_hash": "63f47139aaae6c3bc82836b9b154b591c17b55b7",
+    "date_modified": null,
+    "date_published": "2026-12-25T16:00:05+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El pasado 30 de octubre, el Centro Ocupacional Fahala celebró la final de su primer torneo de dominó, una iniciativa propuesta por Jessica Sanemeterio, voluntaria y estudiante de Integración Social, en memoria de Juan Briales, usuario del centro y gran aficionado a este juego.\n\nLa competición permitió a los participantes disfrutar de varias jornadas de convivencia y terminó con Francisca Aragón como ganadora, seguida de Antonio Rueda y Daniel Trentacoste. La jornada concluyó con la entrega de diplomas a todos los participantes y una celebración conjunta.",
+      "descripcion": "El pasado 30 de octubre, el Centro Ocupacional Fahala celebró la final de su primer torneo de dominó, una iniciativa propuesta por Jessica Sanemeterio, voluntaria y estudiante de Integración Social, en memoria de Juan Briales.",
+      "seo_keywords": [],
+      "titulo": "Torneo de dominó en el Centro Ocupacional Fahala. Memorial de Juan Briales"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-o3zogu18bnc-289a43cf",
+    "last_ai_attempt": null,
+    "pagina": "noticias/torneo-de-domino-en-el-centro-ocupacional-fahala-memorial-de-juan-briales.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=o3ZOgu18BNc"
   },
   "guid:atv-alhaurin-youtube:yt:video:opv60zD45bA": {
     "ai_attempts": 4,

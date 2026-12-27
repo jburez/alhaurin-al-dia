@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T14:38:12+01:00",
+  "actualizado": "2026-12-27T20:52:39+01:00",
   "fuente": "AEMET",
   "fuente_prediccion": "AEMET OpenData (predicción municipal)",
   "municipio": "Alhaurín el Grande",
@@ -23,7 +23,7 @@
     "icono": "☀️",
     "descripcion": "Despejado",
     "lluvia": "0%",
-    "viento": "N 15 km/h",
+    "viento": "N 20 km/h",
     "uv": "2"
   },
   "semana": [
@@ -36,7 +36,7 @@
       "icono": "☀️",
       "descripcion": "Despejado",
       "lluvia": "0%",
-      "viento": "N 15 km/h",
+      "viento": "N 20 km/h",
       "uv": "2"
     },
     {
@@ -44,11 +44,11 @@
       "dia_semana": "Lunes",
       "fecha_corta": "28/12",
       "t_max": "17",
-      "t_min": "7",
-      "icono": "☁️",
-      "descripcion": "Muy nuboso",
+      "t_min": "6",
+      "icono": "🌧️",
+      "descripcion": "Cubierto",
       "lluvia": "5%",
-      "viento": "NO 5 km/h",
+      "viento": "C 25 km/h",
       "uv": "2"
     },
     {
@@ -60,18 +60,18 @@
       "icono": "☁️",
       "descripcion": "Nubes altas",
       "lluvia": "0%",
-      "viento": "E 5 km/h",
+      "viento": "Flojo",
       "uv": "2"
     },
     {
       "fecha": "2026-12-30",
       "dia_semana": "Miércoles",
       "fecha_corta": "30/12",
-      "t_max": "19",
+      "t_max": "18",
       "t_min": "7",
-      "icono": "⛅",
-      "descripcion": "Intervalos nubosos",
-      "lluvia": "25%",
+      "icono": "☁️",
+      "descripcion": "Nubes altas",
+      "lluvia": "5%",
       "viento": "Flojo",
       "uv": "1"
     },
@@ -80,10 +80,10 @@
       "dia_semana": "Jueves",
       "fecha_corta": "31/12",
       "t_max": "17",
-      "t_min": "7",
+      "t_min": "8",
       "icono": "🌤️",
       "descripcion": "Poco nuboso",
-      "lluvia": "5%",
+      "lluvia": "0%",
       "viento": "N 15 km/h",
       "uv": "2"
     },
@@ -93,21 +93,21 @@
       "fecha_corta": "1/1",
       "t_max": "16",
       "t_min": "4",
-      "icono": "☀️",
-      "descripcion": "Despejado",
+      "icono": "🌤️",
+      "descripcion": "Poco nuboso",
       "lluvia": "0%",
-      "viento": "N 5 km/h",
+      "viento": "N 15 km/h",
       "uv": ""
     },
     {
       "fecha": "2027-01-02",
       "dia_semana": "Sábado",
       "fecha_corta": "2/1",
-      "t_max": "16",
+      "t_max": "18",
       "t_min": "5",
       "icono": "☁️",
-      "descripcion": "Muy nuboso",
-      "lluvia": "20%",
+      "descripcion": "Nuboso",
+      "lluvia": "50%",
       "viento": "Flojo",
       "uv": ""
     }
@@ -146,9 +146,9 @@
     }
   ],
   "sol_luna": {
-    "orto": "08:30 h",
+    "orto": "08:29 h",
     "ocaso": "18:10 h",
-    "horas_luz": "9h 40m",
+    "horas_luz": "9h 41m",
     "fase_luna": "Luna Gibosa Menguante (88%)",
     "icono_luna": "🌖"
   },

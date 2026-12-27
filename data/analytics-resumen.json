@@ -1,27 +1,27 @@
 {
-  "actualizado": "2026-12-27T09:26:12.158Z",
-  "visitas24h": 13,
-  "paginasVistas24h": 18,
+  "actualizado": "2026-12-27T16:25:52.250Z",
+  "visitas24h": 8,
+  "paginasVistas24h": 11,
   "topPaginas": [
     {
-      "ruta": "/guia-util/",
-      "vistas": 10
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 6
     },
     {
-      "ruta": "/tiempo/prevision-horaria/",
-      "vistas": 10
-    },
-    {
-      "ruta": "/planes/e-10242/",
-      "vistas": 10
+      "ruta": "/avisos/",
+      "vistas": 5
     },
     {
       "ruta": "/guia-util/farmacias/farmacia-la-variante/",
-      "vistas": 10
+      "vistas": 4
     },
     {
-      "ruta": "/planes/",
-      "vistas": 10
+      "ruta": "/guia-util/farmacias/",
+      "vistas": 4
+    },
+    {
+      "ruta": "/boletin-oficial/",
+      "vistas": 4
     }
   ]
 }

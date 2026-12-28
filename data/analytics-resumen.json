@@ -1,10 +1,14 @@
 {
-  "actualizado": "2026-12-28T07:07:07.593Z",
-  "visitas24h": 2,
-  "paginasVistas24h": 2,
+  "actualizado": "2026-12-28T17:42:05.192Z",
+  "visitas24h": 3,
+  "paginasVistas24h": 3,
   "topPaginas": [
     {
       "ruta": "/",
+      "vistas": 6
+    },
+    {
+      "ruta": "/avisos/",
       "vistas": 5
     },
     {
@@ -12,15 +16,11 @@
       "vistas": 5
     },
     {
-      "ruta": "/avisos/",
-      "vistas": 5
-    },
-    {
-      "ruta": "/planes/",
+      "ruta": "/guia-util/farmacias/",
       "vistas": 4
     },
     {
-      "ruta": "/guia-util/farmacias/",
+      "ruta": "/boletin-oficial/",
       "vistas": 4
     }
   ]

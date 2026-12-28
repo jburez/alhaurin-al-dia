@@ -94,6 +94,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=0nwTO9V0xkE"
   },
+  "guid:atv-alhaurin-youtube:yt:video:0pkN_aCOYds": {
+    "ai_attempts": 0,
+    "content_hash": "dcbc50972d707743bd3510213d2440ccf930cf89",
+    "date_modified": null,
+    "date_published": "2026-12-28T13:58:36+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del lunes 28 de diciembre de 2026 en el Informativo de ATV. 1. RECEPCIÓN DE LOS REYES MAGOS Los Reyes Magos recibirán a los niños los días 4 y 5 de enero en el Teatro Municipal y visitarán los hogares de aquellos que no puedan acudir por enfermedad. 2.\n\nEL CARTERO REAL VISITA VILLA El Cartero Real ha visitado Villa del Guadalhorce para recoger las cartas y los deseos de los más pequeños de cara a la llegada de los Reyes Magos. La Plaza Mayor acogió esta actividad, que contó con castillos hinchables, animación infantil y pintacaras. 3.\n\nCERTAMEN DE PASTORALES ALIFARA El Teatro Antonio Gala acogió una nueva edición del Certamen de Pastorales Villa de Alhaurín el Grande y el Concurso de Escaparates Navideños, con seis agrupaciones participantes, un premio al comercio local y una donación solidaria de 400 euros a la Asociación SCN8A España. 4.",
+      "descripcion": "1. RECEPCIÓN DE LOS REYES MAGOS Los Reyes Magos recibirán a los niños los días 4 y 5 de enero en el Teatro Municipal y visitarán los hogares de aquellos que no puedan acudir por enfermedad. 2. EL CARTERO REAL VISITA VILLA El.",
+      "seo_keywords": [],
+      "titulo": "Recepción de los reyes magos los reyes magos recibirán a los niños los días 4 y 5"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-0pkn-acoyds-899640bc",
+    "last_ai_attempt": null,
+    "pagina": "noticias/recepcion-de-los-reyes-magos-los-reyes-magos-recibiran-a-los-ninos-los-dias-4-y-5.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=0pkN_aCOYds"
+  },
   "guid:atv-alhaurin-youtube:yt:video:1TpHKPU0UTM": {
     "ai_attempts": 0,
     "content_hash": "ec5ea715f0580954918de1a11981fef0cd4a52c4",
@@ -3727,6 +3746,25 @@
     "pagina": "noticias/busqueda-de-fosas-comunes-en-el-cementerio-municipal-se-estan-realizando-labores.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=tFQ5GxP119I"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:tQ-bFnhELtk": {
+    "ai_attempts": 0,
+    "content_hash": "3b1981bb46a77df01ba0ba4e30de1a68ec4835d8",
+    "date_modified": null,
+    "date_published": "2026-12-28T15:00:19+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026) | Alhaurín Televisión.",
+      "descripcion": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026) | Alhaurín Televisión.",
+      "seo_keywords": [],
+      "titulo": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-tq-bfnheltk-c0a61299",
+    "last_ai_attempt": null,
+    "pagina": "noticias/gala-de-entrega-de-premios-del-concurso-de-belenes-y-arboles-de-navidad-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=tQ-bFnhELtk"
   },
   "guid:atv-alhaurin-youtube:yt:video:ufdRfSTf3yY": {
     "ai_attempts": 0,

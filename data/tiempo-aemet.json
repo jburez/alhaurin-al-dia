@@ -1,54 +1,42 @@
 {
-  "actualizado": "2026-12-27T20:52:39+01:00",
+  "actualizado": "2026-12-28T17:57:30+01:00",
   "fuente": "AEMET",
   "fuente_prediccion": "AEMET OpenData (predicción municipal)",
   "municipio": "Alhaurín el Grande",
   "item": {
     "id": "tiempo",
-    "icono": "☀️",
+    "icono": "☁️",
     "titulo": "Tiempo",
-    "valor": "Máx. 25º",
-    "detalle": "Despejado · Máx. 25º / Mín. 8º · Lluvia 0%",
+    "valor": "Máx. 18º",
+    "detalle": "Muy nuboso · Máx. 18º / Mín. 7º · Lluvia 0%",
     "estado": "ok",
     "fuente": "AEMET",
     "cta": "Ver AEMET",
     "url": "https://web2.aemet.es/es/eltiempo/prediccion/municipios/alhaurin-el-grande-id29008"
   },
   "hoy": {
-    "fecha": "2026-12-27",
-    "dia_semana": "Domingo",
-    "fecha_corta": "27/12",
-    "t_max": "25",
-    "t_min": "8",
-    "icono": "☀️",
-    "descripcion": "Despejado",
+    "fecha": "2026-12-28",
+    "dia_semana": "Lunes",
+    "fecha_corta": "28/12",
+    "t_max": "18",
+    "t_min": "7",
+    "icono": "☁️",
+    "descripcion": "Muy nuboso",
     "lluvia": "0%",
-    "viento": "N 20 km/h",
+    "viento": "E 5 km/h",
     "uv": "2"
   },
   "semana": [
     {
-      "fecha": "2026-12-27",
-      "dia_semana": "Domingo",
-      "fecha_corta": "27/12",
-      "t_max": "25",
-      "t_min": "8",
-      "icono": "☀️",
-      "descripcion": "Despejado",
-      "lluvia": "0%",
-      "viento": "N 20 km/h",
-      "uv": "2"
-    },
-    {
       "fecha": "2026-12-28",
       "dia_semana": "Lunes",
       "fecha_corta": "28/12",
-      "t_max": "17",
-      "t_min": "6",
-      "icono": "🌧️",
-      "descripcion": "Cubierto",
-      "lluvia": "5%",
-      "viento": "C 25 km/h",
+      "t_max": "18",
+      "t_min": "7",
+      "icono": "☁️",
+      "descripcion": "Muy nuboso",
+      "lluvia": "0%",
+      "viento": "E 5 km/h",
       "uv": "2"
     },
     {
@@ -57,21 +45,21 @@
       "fecha_corta": "29/12",
       "t_max": "18",
       "t_min": "7",
-      "icono": "☁️",
-      "descripcion": "Nubes altas",
+      "icono": "🌤️",
+      "descripcion": "Poco nuboso",
       "lluvia": "0%",
-      "viento": "Flojo",
+      "viento": "S 5 km/h",
       "uv": "2"
     },
     {
       "fecha": "2026-12-30",
       "dia_semana": "Miércoles",
       "fecha_corta": "30/12",
-      "t_max": "18",
+      "t_max": "19",
       "t_min": "7",
       "icono": "☁️",
       "descripcion": "Nubes altas",
-      "lluvia": "5%",
+      "lluvia": "0%",
       "viento": "Flojo",
       "uv": "1"
     },
@@ -80,34 +68,46 @@
       "dia_semana": "Jueves",
       "fecha_corta": "31/12",
       "t_max": "17",
-      "t_min": "8",
+      "t_min": "7",
       "icono": "🌤️",
       "descripcion": "Poco nuboso",
       "lluvia": "0%",
-      "viento": "N 15 km/h",
+      "viento": "N 20 km/h",
       "uv": "2"
     },
     {
       "fecha": "2027-01-01",
       "dia_semana": "Viernes",
       "fecha_corta": "1/1",
-      "t_max": "16",
+      "t_max": "17",
       "t_min": "4",
       "icono": "🌤️",
       "descripcion": "Poco nuboso",
-      "lluvia": "0%",
-      "viento": "N 15 km/h",
-      "uv": ""
+      "lluvia": "5%",
+      "viento": "Flojo",
+      "uv": "2"
     },
     {
       "fecha": "2027-01-02",
       "dia_semana": "Sábado",
       "fecha_corta": "2/1",
-      "t_max": "18",
-      "t_min": "5",
+      "t_max": "17",
+      "t_min": "7",
+      "icono": "⛅",
+      "descripcion": "Intervalos nubosos",
+      "lluvia": "35%",
+      "viento": "N 10 km/h",
+      "uv": ""
+    },
+    {
+      "fecha": "2027-01-03",
+      "dia_semana": "Domingo",
+      "fecha_corta": "3/1",
+      "t_max": "20",
+      "t_min": "10",
       "icono": "☁️",
-      "descripcion": "Nuboso",
-      "lluvia": "50%",
+      "descripcion": "Muy nuboso",
+      "lluvia": "40%",
       "viento": "Flojo",
       "uv": ""
     }
@@ -117,8 +117,8 @@
       "id": "ropa",
       "icono": "🧺",
       "titulo": "Tender la ropa",
-      "estado": "Excelente",
-      "detalle": "Secado muy rápido al sol (0% riesgo)"
+      "estado": "Aceptable",
+      "detalle": "Vigilar nubosidad por la tarde"
     },
     {
       "id": "coche",
@@ -147,9 +147,9 @@
   ],
   "sol_luna": {
     "orto": "08:29 h",
-    "ocaso": "18:10 h",
-    "horas_luz": "9h 41m",
-    "fase_luna": "Luna Gibosa Menguante (88%)",
+    "ocaso": "18:11 h",
+    "horas_luz": "9h 42m",
+    "fase_luna": "Luna Gibosa Menguante (80%)",
     "icono_luna": "🌖"
   },
   "embalses": {
@@ -157,19 +157,19 @@
     "fuente": "SAIH Hidrosur (Junta de Andalucía)",
     "fuente_url": "https://www.redhidrosurmedioambiente.es/saih/informe/embalses",
     "total_capacidad_hm3": 403.1,
-    "total_embalsado_hm3": 307.2,
+    "total_embalsado_hm3": 307.1,
     "porcentaje": "76.2%",
     "pantanos": [
       {
         "nombre": "Conde de Guadalhorce",
         "capacidad": "66.5 hm³",
         "embalsado": "36.8 hm³",
-        "porcentaje": "55.4%"
+        "porcentaje": "55.3%"
       },
       {
         "nombre": "Embalse del Guadalhorce",
         "capacidad": "125.7 hm³",
-        "embalsado": "101.6 hm³",
+        "embalsado": "101.5 hm³",
         "porcentaje": "80.8%"
       },
       {
@@ -182,7 +182,7 @@
         "nombre": "La Concepción",
         "capacidad": "57.5 hm³",
         "embalsado": "24.9 hm³",
-        "porcentaje": "43.3%"
+        "porcentaje": "43.2%"
       }
     ]
   }

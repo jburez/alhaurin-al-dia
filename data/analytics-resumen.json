@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-29T08:33:46.843Z",
-  "visitas24h": 5,
-  "paginasVistas24h": 5,
+  "actualizado": "2026-12-29T16:46:27.825Z",
+  "visitas24h": 3,
+  "paginasVistas24h": 3,
   "topPaginas": [
     {
-      "ruta": "/",
+      "ruta": "/avisos/",
       "vistas": 5
     },
     {
-      "ruta": "/guia-util/farmacias/",
+      "ruta": "/",
       "vistas": 5
     },
     {
@@ -16,7 +16,7 @@
       "vistas": 5
     },
     {
-      "ruta": "/avisos/",
+      "ruta": "/guia-util/farmacias/",
       "vistas": 5
     },
     {

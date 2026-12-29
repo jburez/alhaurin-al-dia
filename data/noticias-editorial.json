@@ -3024,6 +3024,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=hULeurVfHhg"
   },
+  "guid:atv-alhaurin-youtube:yt:video:iQJblXalF-Q": {
+    "ai_attempts": 0,
+    "content_hash": "23d70ff92bc8282b25069643c0b4edaf4afb5b81",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:00:37+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del martes 29 de diciembre de 2026 en el Informativo de ATV. 1. CABALGATA DE REYES La Cabalgata de Reyes Magos recorrerá Alhaurín el Grande el próximo 5 de enero, en una tarde que volverá a reunir a numerosas familias para recibir a Sus Majestades.\n\nEl Área de Fiesta informa del evento. 2. REFORESTACIÓN DE LA SIERRA WWF y el Ayuntamiento organizan dos nuevas jornadas de reforestación de la sierra los días 24 de enero y 21 de febrero, con plantación de árboles y matorral autóctono y participación abierta a los vecinos. 3.\n\nHORARIO ESPECIAL EXÁMENES La Delegación de Cultura anuncia que el horario especial de la biblioteca municipal con motivo de los exámenes comenzará el 7 de enero y finalizará el 13 de febrero. 4. MEMORIAL PEPE BRESCIA Cerca de 190 personas participan en la segunda Jornada Deportiva de Navidad «Memorial Pepe Brescia», que reúne a escolares y mayores en torno al deporte y la convivencia. 5.",
+      "descripcion": "1. CABALGATA DE REYES La Cabalgata de Reyes Magos recorrerá Alhaurín el Grande el próximo 5 de enero, en una tarde que volverá a reunir a numerosas familias para recibir a Sus Majestades. El Área de Fiesta informa del evento. 2.",
+      "seo_keywords": [],
+      "titulo": "Cabalgata de reyes la cabalgata de reyes magos recorrerá alhaurín el grande el próximo 5"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-iqjblxalf-q-153c1dbd",
+    "last_ai_attempt": null,
+    "pagina": "noticias/cabalgata-de-reyes-la-cabalgata-de-reyes-magos-recorrera-alhaurin-el-grande-el-proximo-5.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=iQJblXalF-Q"
+  },
   "guid:atv-alhaurin-youtube:yt:video:i_-1YASyhmI": {
     "ai_attempts": 0,
     "content_hash": "d7b6252cf606891e240a9f31f40bb69218601de8",
@@ -3749,13 +3768,13 @@
   },
   "guid:atv-alhaurin-youtube:yt:video:tQ-bFnhELtk": {
     "ai_attempts": 0,
-    "content_hash": "3b1981bb46a77df01ba0ba4e30de1a68ec4835d8",
-    "date_modified": null,
+    "content_hash": "df1b2206d31f602cb02dca074f8a907d15786c9c",
+    "date_modified": "2026-12-29T15:00:15.920693+00:00",
     "date_published": "2026-12-28T15:00:19+00:00",
     "editorial": {
       "categoria": "Vídeos",
-      "cuerpo": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026) | Alhaurín Televisión.",
-      "descripcion": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026) | Alhaurín Televisión.",
+      "cuerpo": "Alhaurín Televisión ha celebrado la gala de entrega de premios de la XXI edición del Concurso de Belenes y Árboles de Navidad de Alhaurín el Grande. La Casa de la Cultura acogió este encuentro en el que se reconoció la creatividad, el esfuerzo y la dedicación de los 28 participantes que han formado parte del certamen.\n\nEn este programa especial repasamos los mejores momentos de la gala, conocemos a los ganadores de las distintas modalidades y descubrimos los trabajos premiados en una edición en la que el espíritu navideño ha vuelto a ser el protagonista.\n\nUna noche que contó también con la actuación musical de Son Marengo y con la colaboración de Fedelhorce y El Rubio Panadería Pastelería.",
+      "descripcion": "Alhaurín Televisión ha celebrado la gala de entrega de premios de la XXI edición del Concurso de Belenes y Árboles de Navidad de Alhaurín el Grande. La Casa de la Cultura acogió este encuentro en el que se reconoció la.",
       "seo_keywords": [],
       "titulo": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026)"
     },
@@ -7579,6 +7598,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.nuestropadrejesusnazareno.com/34425/nuevos-pasos-hacia-nuestra-futura-casa-hermandad/"
   },
+  "guid:hermandad-nuestro-padre-jesus-nazareno:https://www.nuestropadrejesusnazareno.com/?p=34436": {
+    "ai_attempts": 0,
+    "content_hash": "6a6b882b8e743fdb56f27575264b1da438bf5fe0",
+    "date_modified": null,
+    "date_published": "2026-12-29T11:03:55+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "El próximo sábado 2 de enero de 2027, el Cartero Real de Su Majestad el Rey Gaspar visitará la Ermita de San Sebastián para recoger las cartas de los más pequeños y vivir una tarde llena de ilusión. 💌🎁 🕛 Horario: de 11:30 a 14:00 horas y de 16:00 a 18:30 horas. 🧒🏻👧🏼 Actividades infantiles:.",
+      "descripcion": "El próximo sábado 2 de enero de 2027, el Cartero Real de Su Majestad el Rey Gaspar visitará la Ermita de San Sebastián para recoger las cartas de los más pequeños y vivir una tarde llena de ilusión. 💌🎁 🕛 Horario: de 11:30 a 14:00.",
+      "seo_keywords": [],
+      "titulo": "👑 ¡Llega el Cartero Real a nuestra Hermandad!👑"
+    },
+    "ia_exitosa": false,
+    "id": "guid-hermandad-nuestro-padre-jesus-nazareno-https-www-nuestropadrejesu-a4ce92b7",
+    "last_ai_attempt": null,
+    "pagina": "noticias/llega-el-cartero-real-a-nuestra-hermandad.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.nuestropadrejesusnazareno.com/34436/%f0%9f%91%91-llega-el-cartero-real-a-nuestra-hermandad%f0%9f%91%91/"
+  },
   "guid:malaga-hoy:https://www.malagahoy.es/espana/feijoo-sanchez-joyas-zapatero-inasion-ceuta_0_2007874409.html": {
     "ai_attempts": 0,
     "content_hash": "43e9c8825d843c7e3fe503f44e07d8bdb3360ec4",
@@ -11251,5 +11289,195 @@
     "pagina": "noticias/carrera-por-montana-homenaje-al-mori.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://rtvalhaurinelgrande.com/carrera-por-montana-homenaje-al-mori-cd-fuente-del-acebuche/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50875": {
+    "ai_attempts": 0,
+    "content_hash": "decdd48e0ffd3ecbe79e411188330edcde8d587f",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:02:39+00:00",
+    "editorial": {
+      "categoria": "Municipal",
+      "cuerpo": "El Ayuntamiento de Alhaurín el Grande ha celebrado la tradicional merienda navideña de Mayores en Villa del Guadalhorce, una cita pensada para compartir una tarde de convivencia y reconocimiento a los mayores del municipio.\n\nLa jornada ha contado con la colaboración de las asociaciones Afibroalhg y Un sí por la vida. Esta última ha ofrecido La entrada Merienda de Navidad de mayores en Villa del Guadalhorce 2026 aparece en RTV Alhaurín el Grande.",
+      "descripcion": "El Ayuntamiento de Alhaurín el Grande ha celebrado la tradicional merienda navideña de Mayores en Villa del Guadalhorce, una cita pensada para compartir una tarde de convivencia y reconocimiento a los mayores del municipio. La.",
+      "seo_keywords": [],
+      "titulo": "Merienda de Navidad de mayores en Villa del Guadalhorce 2026"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50875-b0bf8d07",
+    "last_ai_attempt": null,
+    "pagina": "noticias/merienda-de-navidad-de-mayores-en-villa-del-guadalhorce-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/merienda-de-navidad-de-mayores-en-villa-del-guadalhorce-2026/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50878": {
+    "ai_attempts": 0,
+    "content_hash": "3d498ec35a98e22958ce2b60335b03057f2cc2cd",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:05:10+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "El podcast, emitido en directo a través de Chorro Classic FM, estuvo presentado por la docente Esther Lozano y contó con la participación de profesionales de la coeducación, representantes del Centro Municipal de Información a la Mujer, docentes y familias.\n\nDurante el encuentro se abordaron cuestiones como la educación en igualdad desde edades tempranas, la La entrada Podcast de Chorro Classic FM sobre igualdad y prevención de violencia de género | CEIP El Chorro aparece en RTV Alhaurín el Grande.",
+      "descripcion": "El podcast, emitido en directo a través de Chorro Classic FM, estuvo presentado por la docente Esther Lozano y contó con la participación de profesionales de la coeducación, representantes del Centro Municipal de Información a la.",
+      "seo_keywords": [],
+      "titulo": "Podcast de Chorro Classic FM sobre igualdad y prevención de violencia de género"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50878-7ce6c132",
+    "last_ai_attempt": null,
+    "pagina": "noticias/podcast-de-chorro-classic-fm-sobre-igualdad-y-prevencion-de-violencia-de-genero.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/podcast-de-chorro-classic-fm-sobre-igualdad-y-prevencion-de-violencia-de-genero-ceip-el-chorro/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50881": {
+    "ai_attempts": 0,
+    "content_hash": "91f31e6dd0be31e63a2553629d5fa7322e9ee98a",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:08:30+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "El PSOE de Alhaurín el Grande presenta su nueva imagen de cara a las elecciones municipales de mayo de 2027. Bajo el eslogan «Alhaurín en positivo», José María Díaz dio a conocer la línea de comunicación de la candidatura.\n\nLa iniciativa incluye la puesta en marcha de la web alhaurinenpositivo.es y un canal de WhatsApp La entrada La Recacha | Presentación de la campaña «Alhaurín en positivo» del PSOE Alhaurín el Grande aparece en RTV Alhaurín el Grande.",
+      "descripcion": "El PSOE de Alhaurín el Grande presenta su nueva imagen de cara a las elecciones municipales de mayo de 2027. Bajo el eslogan «Alhaurín en positivo», José María Díaz dio a conocer la línea de comunicación de la candidatura. La.",
+      "seo_keywords": [],
+      "titulo": "Presentación de la campaña «Alhaurín en positivo» del PSOE Alhaurín el Grande"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50881-81e36fb6",
+    "last_ai_attempt": null,
+    "pagina": "noticias/presentacion-de-la-campana-alhaurin-en-positivo-del-psoe-alhaurin-el-grande.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/la-recacha-presentacion-de-la-campana-alhaurin-en-positivo-del-psoe-alhaurin-el-grande/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50884": {
+    "ai_attempts": 0,
+    "content_hash": "9100298e0b2e58dd835d6849b3162adf52fb1518",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:10:49+00:00",
+    "editorial": {
+      "categoria": "Fiestas y Tradiciones",
+      "cuerpo": "La Cofradía de la Santa Vera Cruz celebró el pasado 13 de diciembre el primero de los conciertos de Navidad programados en Alhaurín el Grande. Una cita musical en la que participaron la coral, el coro infantil «Aromas de mayo» y la agrupación músico-cultural «La Pepa», a la que se unió la banda escuela de La entrada Concierto de Navidad 2026 de la Cofradía de la Santa Vera Cruz aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La Cofradía de la Santa Vera Cruz celebró el pasado 13 de diciembre el primero de los conciertos de Navidad programados en Alhaurín el Grande. Una cita musical en la que participaron la coral, el coro infantil «Aromas de mayo» y.",
+      "seo_keywords": [],
+      "titulo": "Concierto de Navidad 2026 de la Cofradía de la Santa Vera Cruz"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50884-3155a59f",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-de-navidad-2026-de-la-cofradia-de-la-santa-vera-cruz.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/concierto-de-navidad-2026-de-la-cofradia-de-la-santa-vera-cruz/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50887": {
+    "ai_attempts": 0,
+    "content_hash": "d199c9d355e65dec3b41771318f9b821922bc869",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:13:44+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "La música y las tradiciones fueron protagonistas del XIII Encuentro de Pastorales de Alhaurín el Grande. Una cita organizada por el Ayuntamiento y la Asociación Peña Hargasfal que contó con la participación de cuatro agrupaciones: Alifara, Las Lagunas, El Chorro y El Puerto.\n\nLa tradición de las pastorales tiene una larga vinculación con la cultura La entrada XIII Encuentro de pastorales Villa de Alhaurín el Grande (2026) | Asociación Peña Hargasfal aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La música y las tradiciones fueron protagonistas del XIII Encuentro de Pastorales de Alhaurín el Grande. Una cita organizada por el Ayuntamiento y la Asociación Peña Hargasfal que contó con la participación de cuatro.",
+      "seo_keywords": [],
+      "titulo": "XIII Encuentro de pastorales Villa de Alhaurín el Grande (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50887-bde9901a",
+    "last_ai_attempt": null,
+    "pagina": "noticias/xiii-encuentro-de-pastorales-villa-de-alhaurin-el-grande-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/xiii-encuentro-de-pastorales-villa-de-alhaurin-el-grande-2026-asociacion-pena-hargasfal/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50890": {
+    "ai_attempts": 0,
+    "content_hash": "82942f756c703e7a4e232dbdaf25953baed98229",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:16:03+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "El Teatro Municipal Antonio Gala el pasado sábado 19 de diciembre el concierto de Navidad de la Hermandad de Nuestro Padre Jesús Nazareno, los moraos.",
+      "descripcion": "El Teatro Municipal Antonio Gala el pasado sábado 19 de diciembre el concierto de Navidad de la Hermandad de Nuestro Padre Jesús Nazareno, los moraos. Una cita musical que contó con la participación del coro de la hermandad.",
+      "seo_keywords": [],
+      "titulo": "Concierto de Navidad 2026 de la Hermandad de Nuestro Padre Jesús Nazareno"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50890-5623b767",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-de-navidad-2026-de-la-hermandad-de-nuestro-padre-jesus-nazareno.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/concierto-de-navidad-2026-de-la-hermandad-de-nuestro-padre-jesus-nazareno/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50893": {
+    "ai_attempts": 0,
+    "content_hash": "3fa193c8fc8fad8b19b12185646d8eef83e8307d",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:19:16+00:00",
+    "editorial": {
+      "categoria": "Actualidad",
+      "cuerpo": "La Hermandad de Nuestro Padre Jesús Nazareno, conocida popularmente como los Moraos, celebró el domingo 20 de diciembre una nueva edición de su tradicional Belén Viviente en la plaza de San Sebastián de Alhaurín el Grande.\n\nEn este programa especial repasamos una jornada que contó con una participación infantil sin precedentes y en la que La entrada Belén viviente de la Hermandad Nuestro Padre Jesús Nazareno (2026) aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La Hermandad de Nuestro Padre Jesús Nazareno, conocida popularmente como los Moraos, celebró el domingo 20 de diciembre una nueva edición de su tradicional Belén Viviente en la plaza de San Sebastián de Alhaurín el Grande. En.",
+      "seo_keywords": [],
+      "titulo": "Belén viviente de la Hermandad Nuestro Padre Jesús Nazareno (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50893-6757d06b",
+    "last_ai_attempt": null,
+    "pagina": "noticias/belen-viviente-de-la-hermandad-nuestro-padre-jesus-nazareno-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/belen-viviente-de-la-hermandad-nuestro-padre-jesus-nazareno-2026/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50896": {
+    "ai_attempts": 0,
+    "content_hash": "dad7d529efabe090ae56915a471c131b7f0bf6aa",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:22:22+00:00",
+    "editorial": {
+      "categoria": "Deportes",
+      "cuerpo": "La entrada Torneo de dominó en el Centro Ocupacional Fahala. Memorial de Juan Briales aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La entrada Torneo de dominó en el Centro Ocupacional Fahala. Memorial de Juan Briales aparece en RTV Alhaurín el Grande.",
+      "seo_keywords": [],
+      "titulo": "Torneo de dominó en el Centro Ocupacional Fahala. Memorial de Juan Briales"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50896-a0efc921",
+    "last_ai_attempt": null,
+    "pagina": "noticias/torneo-de-domino-en-el-centro-ocupacional-fahala-memorial-de-juan-briales.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/torneo-de-domino-en-el-centro-ocupacional-fahala-memorial-de-juan-briales/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50899": {
+    "ai_attempts": 0,
+    "content_hash": "441578415d29b0672b24cd2a2ac284782c4b6e4c",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:25:21+00:00",
+    "editorial": {
+      "categoria": "Educación",
+      "cuerpo": "Alhaurín Televisión ha celebrado la gala de entrega de premios de la XXI edición del Concurso de Belenes y Árboles de Navidad de Alhaurín el Grande.",
+      "descripcion": "Alhaurín Televisión ha celebrado la gala de entrega de premios de la XXI edición del Concurso de Belenes y Árboles de Navidad de Alhaurín el Grande. La Casa de la Cultura acogió este encuentro en el que se reconoció la.",
+      "seo_keywords": [],
+      "titulo": "Gala de entrega de premios del Concurso de Belenes y Árboles de Navidad (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50899-86e6c9d7",
+    "last_ai_attempt": null,
+    "pagina": "noticias/gala-de-entrega-de-premios-del-concurso-de-belenes-y-arboles-de-navidad-2026-2.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/gala-de-entrega-de-premios-del-concurso-de-belenes-y-arboles-de-navidad-2026-alhaurin-television/"
+  },
+  "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50902": {
+    "ai_attempts": 0,
+    "content_hash": "9950fb6a4285bac2cc52df75a22d91fe34884e86",
+    "date_modified": null,
+    "date_published": "2026-12-29T13:30:34+00:00",
+    "editorial": {
+      "categoria": "Actualidad",
+      "cuerpo": "La entrada Merienda de mayores de Navidad Alhaurín el Grande (2026) aparece en RTV Alhaurín el Grande.",
+      "descripcion": "La entrada Merienda de mayores de Navidad Alhaurín el Grande (2026) aparece en RTV Alhaurín el Grande.",
+      "seo_keywords": [],
+      "titulo": "Merienda de mayores de Navidad Alhaurín el Grande (2026)"
+    },
+    "ia_exitosa": false,
+    "id": "guid-rtv-alhaurin-el-grande-https-rtvalhaurinelgrande-com-p-50902-9553c253",
+    "last_ai_attempt": null,
+    "pagina": "noticias/merienda-de-mayores-de-navidad-alhaurin-el-grande-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://rtvalhaurinelgrande.com/merienda-de-mayores-de-navidad-alhaurin-el-grande-2026/"
   }
 }

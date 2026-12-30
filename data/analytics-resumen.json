@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-29T22:31:23.784Z",
-  "visitas24h": 1,
-  "paginasVistas24h": 1,
+  "actualizado": "2026-12-30T02:59:33.810Z",
+  "visitas24h": 9,
+  "paginasVistas24h": 9,
   "topPaginas": [
-    {
-      "ruta": "/avisos/",
-      "vistas": 5
-    },
-    {
-      "ruta": "/",
-      "vistas": 5
-    },
     {
       "ruta": "/guia-util/farmacias/calendario/",
       "vistas": 5
     },
     {
       "ruta": "/guia-util/farmacias/",
+      "vistas": 5
+    },
+    {
+      "ruta": "/avisos/",
+      "vistas": 5
+    },
+    {
+      "ruta": "/",
       "vistas": 5
     },
     {

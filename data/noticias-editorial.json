@@ -1,4 +1,23 @@
 {
+  "guid:atv-alhaurin-youtube:yt:video:-0T8NEGwPJI": {
+    "ai_attempts": 0,
+    "content_hash": "1434581be787d6a183359ef8fbf497b13bdc53f6",
+    "date_modified": null,
+    "date_published": "2026-12-30T13:00:13+00:00",
+    "editorial": {
+      "categoria": "Obras y Servicios",
+      "cuerpo": "Noticias de Alhaurín el Grande. Actualidad del miércoles 30 de diciembre de 2026 en el Informativo de ATV. 1. CAMINO BARRANCO CAÑAS La Junta de Andalucía inicia las obras de mejora y acondicionamiento del Barranco de Cañas, a instancias del Ayuntamiento, para evitar nuevos desprendimientos y daños en el firme.\n\nLos trabajos tendrán una duración aproximada de un mes. 2. “NAVIDAD EN TUS PLAZAS” «Navidad en tus plazas» llevó la animación infantil, los talleres y los castillos hinchables a El Chorro, con actividades para disfrutar en familia durante estas fiestas. 3.\n\nLa recaudación se destinará a Cáritas Parroquial. 4. BALANCE PATINAJE ARTÍSTICO El Club Deportivo de Patinaje Artístico de Alhaurín el Grande hace balance de un año de competiciones autonómicas y nacionales, con nuevos proyectos para 2027 y alrededor de 140 patinadoras.",
+      "descripcion": "1. CAMINO BARRANCO CAÑAS La Junta de Andalucía inicia las obras de mejora y acondicionamiento del Barranco de Cañas, a instancias del Ayuntamiento, para evitar nuevos desprendimientos y daños en el firme. Los trabajos tendrán una.",
+      "seo_keywords": [],
+      "titulo": "Camino barranco cañas la junta de andalucía inicia las obras de mejora"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-0t8negwpji-e1e7e607",
+    "last_ai_attempt": null,
+    "pagina": "noticias/camino-barranco-canas-la-junta-de-andalucia-inicia-las-obras-de-mejora.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=-0T8NEGwPJI"
+  },
   "guid:atv-alhaurin-youtube:yt:video:-MQp0GIq1tY": {
     "ai_attempts": 3,
     "content_hash": "123a8664e40e866e02ad6e9dc27e3daac7621551",
@@ -1818,6 +1837,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=PBRkPbUCPoA"
   },
+  "guid:atv-alhaurin-youtube:yt:video:PEOcpeXoznE": {
+    "ai_attempts": 0,
+    "content_hash": "b9b66296faf0c6aa69ef6097f92bdb4cc46d9221",
+    "date_modified": null,
+    "date_published": "2026-12-29T15:30:22+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El Club de Gimnasia Rítmica Fahala celebró el pasado sábado 19 su exhibición navideña, en la que participaron alrededor de 150 gimnastas de todas las categorías y niveles. Una jornada para mostrar el trabajo realizado desde el inicio de la temporada, reconocer la trayectoria de antiguas deportistas y compartir una tarde de convivencia junto a familiares y compañeras.\n\nEl encuentro finalizó con un baile grupal y una fotografía conjunta de toda la familia Fahala.",
+      "descripcion": "El Club de Gimnasia Rítmica Fahala celebró el pasado sábado 19 su exhibición navideña, en la que participaron alrededor de 150 gimnastas de todas las categorías y niveles. Una jornada para mostrar el trabajo realizado desde el.",
+      "seo_keywords": [],
+      "titulo": "Exhibición de Navidad del Club de Gimnasia Rítmica Fahala 2026"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-peocpexozne-b71aafbb",
+    "last_ai_attempt": null,
+    "pagina": "noticias/exhibicion-de-navidad-del-club-de-gimnasia-ritmica-fahala-2026.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=PEOcpeXoznE"
+  },
   "guid:atv-alhaurin-youtube:yt:video:Pq3plTnwkog": {
     "ai_attempts": 4,
     "content_hash": "35fd36737e5f4c2182d2ee530a06a34f656774f5",
@@ -2163,6 +2201,25 @@
     "pagina": "noticias/conferencia-educ-lhaurin-sobre-el-acoso-impartida-por-juanfran-cabrera.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=Vypaqp0sV6g"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:WmuKyiDwtho": {
+    "ai_attempts": 0,
+    "content_hash": "b0a6f180a579d2c5c0afab8385f137bd66a027e4",
+    "date_modified": null,
+    "date_published": "2026-12-29T15:00:07+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El programa especial recoge la actuación del Coro de Familias de la comunidad parroquial de Alhaurín el Grande, que llenó de música navideña la parroquia de Nuestra Señora de la Encarnación el sábado 19, tras la celebración de la Eucaristía del cuarto domingo de Adviento.\n\nA través de los villancicos populares interpretados por sus componentes, acompañados por guitarras, repasamos una cita que reunió a numerosos vecinos en torno a las tradiciones navideñas. El espacio incluye también las palabras del párroco, Andrés Merino, sobre la importancia de conservar estas manifestaciones populares y transmitirlas a las nuevas generaciones, así como su felicitación navideña a todos los vecinos.",
+      "descripcion": "El programa especial recoge la actuación del Coro de Familias de la comunidad parroquial de Alhaurín el Grande, que llenó de música navideña la parroquia de Nuestra Señora de la Encarnación el sábado 19, tras la celebración de la.",
+      "seo_keywords": [],
+      "titulo": "Villancicos paroquiales 2026. Coro de las familias de la Parroquia Nuestra Señora"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-wmukyidwtho-df5d78f5",
+    "last_ai_attempt": null,
+    "pagina": "noticias/villancicos-paroquiales-2026-coro-de-las-familias-de-la-parroquia-nuestra-senora.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=WmuKyiDwtho"
   },
   "guid:atv-alhaurin-youtube:yt:video:WraRhNY80ms": {
     "ai_attempts": 0,
@@ -2924,6 +2981,25 @@
     "pagina": "noticias/fin-obras-calle-nogales-el-equipo-de-gobierno-visita-la-calle-nogales-en-villa.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=drnCzh9iFB4"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:eOzwHnkfYyk": {
+    "ai_attempts": 0,
+    "content_hash": "0e2dc8f352c3cd9f73cf58e4d79639a4d20fceae",
+    "date_modified": null,
+    "date_published": "2026-12-30T10:36:47+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Descubre cuales son las próximas citas culturales en Alhaurín el Grande a través de PlaneATV. Este espacio hace un repaso por la agenda de eventos con la colaboración de María Rosa Ramírez, presidenta de la Asociación Cultural El Laurel.",
+      "descripcion": "Descubre cuales son las próximas citas culturales en Alhaurín el Grande a través de PlaneATV. Este espacio hace un repaso por la agenda de eventos con la colaboración de María Rosa Ramírez, presidenta de la Asociación Cultural El.",
+      "seo_keywords": [],
+      "titulo": "PlaneATV. Agenda cultural de Alhaurín el Grande para los próximos días"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-eozwhnkfyyk-ca9f3402",
+    "last_ai_attempt": null,
+    "pagina": "noticias/planeatv-agenda-cultural-de-alhaurin-el-grande-para-los-proximos-dias.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=eOzwHnkfYyk"
   },
   "guid:atv-alhaurin-youtube:yt:video:eb_WMFK_SyQ": {
     "ai_attempts": 2,
@@ -7617,6 +7693,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.nuestropadrejesusnazareno.com/34436/%f0%9f%91%91-llega-el-cartero-real-a-nuestra-hermandad%f0%9f%91%91/"
   },
+  "guid:hermandad-nuestro-padre-jesus-nazareno:https://www.nuestropadrejesusnazareno.com/?p=34534": {
+    "ai_attempts": 0,
+    "content_hash": "6f037f440fa75b62b8b1ac218028d24a2b74e094",
+    "date_modified": null,
+    "date_published": "2026-12-30T11:00:00+00:00",
+    "editorial": {
+      "categoria": "Turismo y Patrimonio",
+      "cuerpo": "El pasado 20 de diciembre celebramos nuestro Belén Viviente, una de las citas más esperadas de la programación navideña de nuestra Real Hermandad y una costumbre ya plenamente arraigada tanto en la corporación como en nuestro pueblo.\n\nDurante unas horas, la plaza de San Sebastián se transformó en un escenario cargado de historia gracias a.",
+      "descripcion": "El pasado 20 de diciembre celebramos nuestro Belén Viviente, una de las citas más esperadas de la programación navideña de nuestra Real Hermandad y una costumbre ya plenamente arraigada tanto en la corporación como en nuestro.",
+      "seo_keywords": [],
+      "titulo": "Belén viviente en la plazoleta de San Sebastían"
+    },
+    "ia_exitosa": false,
+    "id": "guid-hermandad-nuestro-padre-jesus-nazareno-https-www-nuestropadrejesu-34549372",
+    "last_ai_attempt": null,
+    "pagina": "noticias/belen-viviente-en-la-plazoleta-de-san-sebastian.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.nuestropadrejesusnazareno.com/34534/belen-viviente-en-la-plazoleta-de-san-sebastian-2/"
+  },
   "guid:malaga-hoy:https://www.malagahoy.es/espana/feijoo-sanchez-joyas-zapatero-inasion-ceuta_0_2007874409.html": {
     "ai_attempts": 0,
     "content_hash": "43e9c8825d843c7e3fe503f44e07d8bdb3360ec4",
@@ -9648,6 +9743,25 @@
     "pagina": "noticias/merche-lopez-leyo-en-el-acto-la-carta-de-agradecimiento-de-la-presidenta-de-la-asociacion.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://revistalugardeencuentro.com/2026/12/27/el-xxii-certamen-de-pastorales-de-alhaurin-el-grande-destina-su-recaudacion-a-la-investigacion-del-sindrome-scn8a/"
+  },
+  "guid:revista-lugar-de-encuentro:https://revistalugardeencuentro.com/?p=216267": {
+    "ai_attempts": 0,
+    "content_hash": "c34376299eecbac7a6572c082c0e1765ef924c74",
+    "date_modified": null,
+    "date_published": "2026-12-29T17:07:26+00:00",
+    "editorial": {
+      "categoria": "Sucesos",
+      "cuerpo": "Tiempo de lectura aprox: 5 minutos, 9 segundosLas noticias más leídas reflejan doce meses de impacto social, cultural, comunitario, político y judicial en la comarca.",
+      "descripcion": "Tiempo de lectura aprox: 5 minutos, 9 segundosLas noticias más leídas reflejan doce meses de impacto social, cultural, comunitario, político y judicial en la comarca. Revista Lugar de Encuentro recopila los hechos más seguidos.",
+      "seo_keywords": [],
+      "titulo": "Valle del Guadalhorce: un 2026 de memoria, solidaridad y orgullo comarcal"
+    },
+    "ia_exitosa": false,
+    "id": "guid-revista-lugar-de-encuentro-https-revistalugardeencuentro-com-p-21-83cc7876",
+    "last_ai_attempt": null,
+    "pagina": "noticias/valle-del-guadalhorce-un-2026-de-memoria-solidaridad-y-orgullo-comarcal.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://revistalugardeencuentro.com/2026/12/29/valle-del-guadalhorce-un-2026-de-memoria-solidaridad-y-orgullo-comarcal/"
   },
   "guid:rtv-alhaurin-el-grande:https://rtvalhaurinelgrande.com/?p=50576": {
     "ai_attempts": 0,

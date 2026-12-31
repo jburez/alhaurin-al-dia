@@ -1,27 +1,27 @@
 {
-  "actualizado": "2026-12-31T11:34:06.294Z",
-  "visitas24h": 1,
-  "paginasVistas24h": 1,
+  "actualizado": "2026-12-31T19:00:05.100Z",
+  "visitas24h": 0,
+  "paginasVistas24h": 0,
   "topPaginas": [
     {
-      "ruta": "/",
-      "vistas": 6
+      "ruta": "/guia-util/",
+      "vistas": 10
     },
     {
-      "ruta": "/avisos/",
-      "vistas": 5
+      "ruta": "/noticias/merienda-de-mayores-de-navidad-alhaurin-el-grande-2026",
+      "vistas": 10
     },
     {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 5
+      "ruta": "/tiempo/prevision-horaria/",
+      "vistas": 10
     },
     {
-      "ruta": "/tiempo/",
-      "vistas": 4
+      "ruta": "/este-fin-de-semana/",
+      "vistas": 10
     },
     {
-      "ruta": "/guia-util/farmacias/",
-      "vistas": 4
+      "ruta": "/planes/",
+      "vistas": 10
     }
   ]
 }

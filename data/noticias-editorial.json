@@ -2480,6 +2480,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=Z7s1LW5uWys"
   },
+  "guid:atv-alhaurin-youtube:yt:video:ZT6MOJ6VftQ": {
+    "ai_attempts": 0,
+    "content_hash": "69a08b120e536286433d536a3cb9f8ebda0173a3",
+    "date_modified": null,
+    "date_published": "2026-12-31T11:30:16+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "La Asociación Musical Manuel Amador cerró el ciclo de conciertos navideños organizado por el Ayuntamiento de Alhaurín el Grande con una actuación en el Teatro Antonio Gala. Bajo la dirección de Manuel Delgado, la formación ofreció un repertorio variado que incluyó música pop, temas de Michael Jackson, composiciones de carácter festivo y villancicos tradicionales.\n\nEl concierto también contó con una original puesta en escena cargada de humor protagonizada por el director y un trabajador de Servicios Operativos.",
+      "descripcion": "La Asociación Musical Manuel Amador cerró el ciclo de conciertos navideños organizado por el Ayuntamiento de Alhaurín el Grande con una actuación en el Teatro Antonio Gala. Bajo la dirección de Manuel Delgado, la formación.",
+      "seo_keywords": [],
+      "titulo": "Concierto de Navidad 2026 de la Asociación Musical Manuel Amador"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-zt6moj6vftq-9d4a8be8",
+    "last_ai_attempt": null,
+    "pagina": "noticias/concierto-de-navidad-2026-de-la-asociacion-musical-manuel-amador.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=ZT6MOJ6VftQ"
+  },
   "guid:atv-alhaurin-youtube:yt:video:_E29t0HtKpQ": {
     "ai_attempts": 4,
     "content_hash": "975e3f16e899599a15ad85ec1ad636177ecf77ef",
@@ -3080,6 +3099,25 @@
     "pagina": "noticias/alhaurin-el-grande-mejora-la-parada-de-taxis-y-ofrece-talleres-y-eventos-culturales.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=g_jzYvj2BW8"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:hT01F9iudNs": {
+    "ai_attempts": 0,
+    "content_hash": "91265ade3e69edfbad2deb16670dc17ba2f35dfa",
+    "date_modified": null,
+    "date_published": "2026-12-31T14:00:29+00:00",
+    "editorial": {
+      "categoria": "Agenda Cultural",
+      "cuerpo": "FAHALA ha celebrado en Alhaurín el Grande su tradicional fiesta de Navidad, una jornada de convivencia en la que los usuarios de la asociación fueron los protagonistas con diferentes actuaciones, villancicos y momentos especialmente emotivos.\n\nLa celebración contó también con la participación del coro flamenco Unión Flamenca, la visita de los Reyes Magos y la asistencia de varias representantes municipales. Durante el encuentro, FAHALA reconoció la colaboración de sus voluntarios y compartió uno de los momentos más emotivos de la jornada, cuando una de las usuarias dedicó un poema a su monitora en agradecimiento por su trabajo y dedicación.\n\nUna celebración marcada por la música, el cariño y el reconocimiento a quienes forman parte de la asociación.",
+      "descripcion": "FAHALA ha celebrado en Alhaurín el Grande su tradicional fiesta de Navidad, una jornada de convivencia en la que los usuarios de la asociación fueron los protagonistas con diferentes actuaciones, villancicos y momentos.",
+      "seo_keywords": [],
+      "titulo": "Fiesta de Navidad 2026 del Centro Ocupacional Fahala"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-ht01f9iudns-802e4c10",
+    "last_ai_attempt": null,
+    "pagina": "noticias/fiesta-de-navidad-2026-del-centro-ocupacional-fahala.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=hT01F9iudNs"
   },
   "guid:atv-alhaurin-youtube:yt:video:hULeurVfHhg": {
     "ai_attempts": 4,

@@ -851,6 +851,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=C2MlLGTW4TI"
   },
+  "guid:atv-alhaurin-youtube:yt:video:COuaC1Cz704": {
+    "ai_attempts": 0,
+    "content_hash": "dd745a06ea49544f00138e9789142dc705783d45",
+    "date_modified": null,
+    "date_published": "2027-01-01T11:30:08+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "En este programa especial repasamos la tarde solidaria “Recogiendo esperanza”, organizada por la Cofradía de la Santa Vera Cruz en la Plaza del Convento. Una jornada de convivencia y solidaridad que reunió actividades infantiles, actuaciones musicales y diferentes iniciativas para colaborar con Cáritas Parroquial de Alhaurín el Grande.\n\nConocemos todos los detalles de esta iniciativa de la mano de sus protagonistas.",
+      "descripcion": "En este programa especial repasamos la tarde solidaria “Recogiendo esperanza”, organizada por la Cofradía de la Santa Vera Cruz en la Plaza del Convento. Una jornada de convivencia y solidaridad que reunió actividades infantiles.",
+      "seo_keywords": [],
+      "titulo": "Tarde solidaria \"Recogiendo Esperanza\" 2026 de la Cofradía de la Santa Vera Cruz"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-couac1cz704-3dfb5cc6",
+    "last_ai_attempt": null,
+    "pagina": "noticias/tarde-solidaria-recogiendo-esperanza-2026-de-la-cofradia-de-la-santa-vera-cruz.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=COuaC1Cz704"
+  },
   "guid:atv-alhaurin-youtube:yt:video:Cb1JWqH4_Z0": {
     "ai_attempts": 4,
     "content_hash": "912698e2f8454bfad281764be16b000dadf319d9",
@@ -3514,6 +3533,25 @@
     "pagina": "noticias/planeatv-agenda-cultural-de-alhaurin-el-grande-para-los-proximos-dias.html",
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=ndVU5cwS_l8"
+  },
+  "guid:atv-alhaurin-youtube:yt:video:nusm7XQfY9U": {
+    "ai_attempts": 0,
+    "content_hash": "852b2c0ea39cb7cd52207c9f26b337fed4e2472f",
+    "date_modified": null,
+    "date_published": "2027-01-01T14:00:04+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "El programa especial recoge los mejores momentos de la XIV edición del Certamen de Villancicos de Villa del Guadalhorce, una cita que reunió el pasado 19 de diciembre a ocho agrupaciones de Coín, Málaga y Alhaurín el Grande.\n\nOrganizado por el Coro Rociero María Auxiliadora, el encuentro recupera una tradición iniciada en 1997 y que regresa después de siete años sin celebrarse. A través de las actuaciones y los testimonios de sus protagonistas, repasamos la historia de este certamen, la ilusión por recuperar esta celebración y la participación de los siete coros y la pastoral que llenaron de música navideña la parroquia María Auxiliadora.\n\nEl programa culmina con un popurrí de villancicos interpretado conjuntamente por todos los participantes.",
+      "descripcion": "El programa especial recoge los mejores momentos de la XIV edición del Certamen de Villancicos de Villa del Guadalhorce, una cita que reunió el pasado 19 de diciembre a ocho agrupaciones de Coín, Málaga y Alhaurín el Grande.",
+      "seo_keywords": [],
+      "titulo": "XIV Certamen de Villancicos Villa del Guadalhorce"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-nusm7xqfy9u-497055eb",
+    "last_ai_attempt": null,
+    "pagina": "noticias/xiv-certamen-de-villancicos-villa-del-guadalhorce.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=nusm7XQfY9U"
   },
   "guid:atv-alhaurin-youtube:yt:video:o3ZOgu18BNc": {
     "ai_attempts": 0,

@@ -301,18 +301,6 @@
       "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
     },
     {
-      "id": "alhaurinhoy-2906",
-      "estado": "pista",
-      "origen": "alhaurinhoy",
-      "titulo": "El sabio despistado",
-      "fecha_inicio": "2026-12-01",
-      "hora": "20:00",
-      "texto_fuente": "Cultura colabora con la obra de teatro solidaria, ‘El sabio despistado’, que se va a representar el próximo domingo 1 de diciembre en el Teatro Antonio Gala por parte de la Asociación Cultural Se a...",
-      "url_fuente": "https://www.alhaurinhoy.es/Eventos/el-sabio-despistado/",
-      "ficha": "/planes/e-2906/",
-      "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
-    },
-    {
       "id": "alhaurinhoy-14110",
       "estado": "pista",
       "origen": "alhaurinhoy",
@@ -6934,6 +6922,18 @@
       "texto_fuente": "¡Vuelven las tradicionales meriendas navideñas para nuestros mayores! Desde la Delegación de Bienestar Social os invitamos a compartir una tarde especial, disfrutando de la Navidad, la compañía ...",
       "url_fuente": "https://www.alhaurinhoy.es/Eventos/%f0%9f%8e%84merienda-navidena-para-nuestros-mayores%f0%9f%8e%84-2/",
       "ficha": "",
+      "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
+    },
+    {
+      "id": "alhaurinhoy-2906",
+      "estado": "pista",
+      "origen": "alhaurinhoy",
+      "titulo": "El sabio despistado",
+      "fecha_inicio": "2027-12-01",
+      "hora": "20:00",
+      "texto_fuente": "Cultura colabora con la obra de teatro solidaria, ‘El sabio despistado’, que se va a representar el próximo domingo 1 de diciembre en el Teatro Antonio Gala por parte de la Asociación Cultural Se a...",
+      "url_fuente": "https://www.alhaurinhoy.es/Eventos/el-sabio-despistado/",
+      "ficha": "/planes/e-2906/",
       "_como_publicar": "Edítalo desde el panel de administración con lugar y descripción propia."
     },
     {

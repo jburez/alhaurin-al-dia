@@ -3233,6 +3233,25 @@
     "prompt_version": "2026-08-v1",
     "source_url": "https://www.youtube.com/watch?v=ip1BNla2Ldk"
   },
+  "guid:atv-alhaurin-youtube:yt:video:iyGszyCv9ME": {
+    "ai_attempts": 0,
+    "content_hash": "2f08173d38c31bcaae1390e4d111d24ec03546a8",
+    "date_modified": null,
+    "date_published": "2027-01-02T12:00:03+00:00",
+    "editorial": {
+      "categoria": "Vídeos",
+      "cuerpo": "Recuerdos. Procesión del Viernes Santo 2005 de la Hermandad de Nuestro Padre Jesús Nazareno.",
+      "descripcion": "Recuerdos. Procesión del Viernes Santo 2005 de la Hermandad de Nuestro Padre Jesús Nazareno.",
+      "seo_keywords": [],
+      "titulo": "Recuerdos. Procesión del Viernes Santo 2005 de la Hermandad de Nuestro Padre Jesús"
+    },
+    "ia_exitosa": false,
+    "id": "guid-atv-alhaurin-youtube-yt-video-iygszycv9me-83c58fc7",
+    "last_ai_attempt": null,
+    "pagina": "noticias/recuerdos-procesion-del-viernes-santo-2005-de-la-hermandad-de-nuestro-padre-jesus.html",
+    "prompt_version": "2026-08-v1",
+    "source_url": "https://www.youtube.com/watch?v=iyGszyCv9ME"
+  },
   "guid:atv-alhaurin-youtube:yt:video:jEZTwO1vXPg": {
     "ai_attempts": 0,
     "content_hash": "315acbc00f1aba29d574306de667c3802c18b6f3",

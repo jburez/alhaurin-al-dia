@@ -1,15 +1,11 @@
 {
-  "actualizado": "2027-01-02T09:25:52.811Z",
-  "visitas24h": 10,
-  "paginasVistas24h": 10,
+  "actualizado": "2027-01-02T16:28:29.028Z",
+  "visitas24h": 7,
+  "paginasVistas24h": 7,
   "topPaginas": [
     {
       "ruta": "/farmacia-de-guardia/",
       "vistas": 7
-    },
-    {
-      "ruta": "/guia-util/farmacias/calendario/",
-      "vistas": 4
     },
     {
       "ruta": "/",
@@ -17,11 +13,15 @@
     },
     {
       "ruta": "/tiempo/",
-      "vistas": 3
+      "vistas": 4
     },
     {
-      "ruta": "/avisos/",
-      "vistas": 3
+      "ruta": "/guia-util/farmacias/calendario/",
+      "vistas": 4
+    },
+    {
+      "ruta": "/guia-util/farmacias/maria-teresa-quintela/",
+      "vistas": 2
     }
   ]
 }
